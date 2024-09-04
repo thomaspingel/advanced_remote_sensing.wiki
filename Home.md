@@ -1,1 +1,3 @@
-Welcome to the advanced_remote_sensing wiki!
+# Tracking Progress
+* Create a folder for the course to track your progress 
+* Copy the [master training Excel doc](https://docs.google.com/spreadsheets/d/15hTwJsfloX9F11w1HQ8nfhC74Cog1AoV/edit?usp=drive_link&ouid=108463106965611421704&rtpof=true&sd=true) at GD\NEIL\Training\NEIL Training.xlsx to your training directory and rename to "Lastname NEIL Training.xlsx".  Each tab represents a skill to practice in the lab.  You can work on more than one simultaneously!  More tabs will be opened throughout the semester.
