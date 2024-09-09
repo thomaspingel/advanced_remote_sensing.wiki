@@ -3,8 +3,9 @@ The Beta FPV Cetus Pro is a small drone we use for indoor flight training.  It i
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/c620abba-3262-4b55-b791-02e285e0b7d2">
 
 # Guide
-* Batteries and controllers charge with USB
-* Arming: Make sure throttle is down.  Flip "SA" button up to arm, down to disarm.
+* Batteries and controllers charge with USB.
+* Arming: Make sure throttle is down. Flip "SA" switch up to arm, down to disarm.
+* Speed: Speed is controlled with the 3-position "SC" switch. Down is slow, up is fast.
 
 # Resources
 * Controller setup and calibration: https://youtu.be/UBjvndOpHzQ
