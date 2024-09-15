@@ -1,3 +1,5 @@
+The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in the L1, L2, and L5 bands. They are capable of 2 cm accuracy. The RS2 and RS3 are generally used for surveying ground control points for UAV flight operations. The M2 is much smaller, and is often integrated with other devices such as drones or lidar. The Emlid GPS devices have several functions: First, they work as data loggers.  Anytime the units are on they will record raw data in Rinex 3.03 format (this is configurable). Second, they can both supply and receive corrections.  Any unit can function as a base or as a rover.  Corrections can be transmitted via WiFi, Bluetooth, serial adapter, LoRa radio signal, or cell network (with a SIM card / data plan).
+
 #### The lab has several RTK GPS devices, including:
 * One [Emlid Reach M2](https://emlid.com/reach/) unit.  These look much like the M+ units but have a larger, conical-ish antenna (the [HC871](https://www.tallysman.com/product/hc871-dual-band-helical-antenna/)).
 * Two [Emlid Reach RS2](https://emlid.com/reachrs2/) (antenna height is 134 mm above the base = 0.134 m)
