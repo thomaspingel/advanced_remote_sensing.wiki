@@ -10,7 +10,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Dr. Pingel owns two original [Emlid Reach module](https://docs.emlid.com/reach/) devices and an M2 unit.  There's [some discussion](https://community.emlid.com/t/right-tool-antenna-for-the-right-job-patch-versus-helical-on-m2-for-ground-use/28106) that a [Harxon/Swiftnav GPS500](https://www.swiftnav.com/resource-files/GNSS%20Antenna/v1.2/Specification/SwiftNav%20Mini%20Survey%20Antenna%20GPS500%20Specifications%20v1.2.pdf) might be better for ground work using the M2.
 
 #### First Time Setup
-* Power on the unit by long-pressing the button.  Unless a known WiFi network is in range, it will create its own network with name that starts with "Reach" (with four hexidecimal characters to indicate a unique ID).  Connect to that WiFi with your device (usually smartphone, but also works with a laptop).  The default password (not PIN) in emlidreach.  
+* Power on the unit by long-pressing the button.  Unless a known WiFi network is in range, it will create its own network with name that starts with "Reach" (with four hexidecimal characters to indicate a unique ID, e.g., "Reach:FA:6F").  Connect to that WiFi with your device (usually smartphone, but also works with a laptop).  The default password (not PIN) in emlidreach.  
 * Once connected, you can control the unit with the Emlid Flow app (Android or iPhone), or via a webserver at https://192.168.42.1.  
 * You'll use your phone as a hotspot, through which the Emlid can receive RTK corrections.  Set up your hotspot, and then navigate to the 
 
