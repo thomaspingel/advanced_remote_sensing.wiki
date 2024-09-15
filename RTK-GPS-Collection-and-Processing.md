@@ -4,8 +4,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * One [Emlid Reach M2](https://emlid.com/reach/) unit.  These look much like the M+ units but have a larger, conical-ish antenna (the [HC871](https://www.tallysman.com/product/hc871-dual-band-helical-antenna/)).
 * Two [Emlid Reach RS2](https://emlid.com/reachrs2/) (antenna height is 134 mm above the base = 0.134 m)
 * One [Emlid Reach RS3](https://emlid.com/reachrs3/) (antenna height is 134 mm above the base = 0.134 m)
-* Dr. Pingel owns two original [Emlid Reach module](https://docs.emlid.com/reach/) devices and an M2 unit
-* There's [some discussion](https://community.emlid.com/t/right-tool-antenna-for-the-right-job-patch-versus-helical-on-m2-for-ground-use/28106) that a [Harxon/Swiftnav GPS500](https://www.swiftnav.com/resource-files/GNSS%20Antenna/v1.2/Specification/SwiftNav%20Mini%20Survey%20Antenna%20GPS500%20Specifications%20v1.2.pdf) might be better for ground work using the M2.
+* Dr. Pingel owns two original [Emlid Reach module](https://docs.emlid.com/reach/) devices and an M2 unit.  There's [some discussion](https://community.emlid.com/t/right-tool-antenna-for-the-right-job-patch-versus-helical-on-m2-for-ground-use/28106) that a [Harxon/Swiftnav GPS500](https://www.swiftnav.com/resource-files/GNSS%20Antenna/v1.2/Specification/SwiftNav%20Mini%20Survey%20Antenna%20GPS500%20Specifications%20v1.2.pdf) might be better for ground work using the M2.
 
 #### Emlid GPS Use
 * For full documentation, read the <a href="https://docs.emlid.com/reachrs/quickstart/">quick start guides</a>.
