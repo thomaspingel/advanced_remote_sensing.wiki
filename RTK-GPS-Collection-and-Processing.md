@@ -9,6 +9,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 #### First Time Setup
 * Power on the unit.  Unless a known WiFi network is in range, it will create its own network.  Connect to that WiFi with your device (usually smartphone, but also works with a laptop).  The default password (not PIN) in emlidreach.  
 * Once connected, you can control the unit with the Emlid Flow app (Android or iPhone), or via a webserver at https://192.168.42.1.  
+* You'll use your phone as a hotspot, through which the Emlid can receive RTK corrections.  Set up your hotspot, and then navigate to the 
 
 You can access it by using the Emlid Flow app (for Android and iPhone) or via a 
 
