@@ -50,36 +50,6 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Hit "Show Result Files" to see the output data.  You'll like want the output CSV file.  Remember that these are still in the coordinate system of the CORS correction.
 
 
-#### Emlid GPS Use
-* For full documentation, read the <a href="https://docs.emlid.com/reachrs/quickstart/">quick start guides</a>.
-* The Emlid GPS devices have several functions:
-* First, they work as data loggers.  Anytime the units are on they will record raw data in Rinex 3.03 format (this is configurable).
-* Second, they can both supply and receive corrections.  Any unit can function as a base or as a rover.  Corrections can be transmitted via WiFi, Bluetooth, serial adapter, or LoRa radio signal.
-
-#### Connecting to a unit via WiFi
-* Emlid GPS units can be accessed through a web server that the unit itself will start/host.  The easiest way to interface is through a web browser, or with the [ReachView app](https://play.google.com/store/apps/details?id=com.reachview&hl=en_US) for phones/tablets.  If you've never configured it to use a WiFi network at your location, this will be the best way to communicate with the unit.
-* If no previous wifi network has been configured, or in range, <b>units will create their own WiFi hotspot</b> called something like "emlid.reach".  Connect to this wifi network via your computer or phone with the password "emlidreach".  To control the unit go to <a href="http://192.168.42.1" target="_blank">192.168.42.1</a> in a browser window, or use the ReachView software.  
-* <b>However, units will first try to connect to any preconfigured WiFi network</b>.  If this is the case, it will get an IP assigned to it by the network.  To control with the ReachView app, just make sure your phone is on the same wifi network as the Emlid GPS.  To access via a browser, you'll need to find out the IP address of the unit.  To find out what this is, you can first connect with Reachview and see the address there.  Or you can log into the router and find its IP address, or use a network scan utility.  Emlid recommends [Zenmap](https://nmap.org/zenmap/) for Windows, [nmap](https://nmap.org/) for Linux, or [fing](https://play.google.com/store/apps/details?id=com.overlook.android.fing&hl=en_US) for Android.  At home, for instance, your subnet might be something like 192.168.1.x, and the unit will get assigned an IP on that subnet like 192.168.1.62. 
-
-
-#### CORS Correction
-* Data from the units can be post-processed using a nearby Continuously Operating Reference Station (CORS).
-* For more information on how to do this, please [see this guide](https://github.com/thomaspingel/neil/wiki/Applying-a-CORS-correction-to-an-Emlid-Reach-RTK-GPS-unit-(PPK)).
-
-#### Real-Time Correction
-* Real Time Correction requires a nearby operating Reach unit or a connection to another correction service (e.g., [UNAVCO](https://www.unavco.org/instrumentation/networks/status/all/realtime)).  Reach units can send out corrections via serial connection (wired connector), Bluetooth, and directly as peers via WiFi, or by connecting to an NTRIP Caster (see below).  The M+, M2, RS+ and RS2 can also send out corrections via integrated LoRa radio (nominal 8 km range, [but can go farther](https://emlid.com/pushing-the-limits-of-lora/)).  Transmission via LoRa is limited by the bitrate, and so RTCM message frequency may need to be lowered from IP-based settings to effectively transmit the data.
-* In practice, it seems easiest to use LoRa when transmitting locally, and to use NTRIP when transmitting over a larger distance.
-* New York State DOT has a CORS network you can access for free once you register at [cors.dot.ny.gov](https://cors.dot.ny.gov/).
-    * Address: rtn.dot.ny.gov
-    * Port: 8080
-    * mount point: browseable but probably near_msm, or NYBH (port 8082, though this didn't work on testing).
-* A map of UNAVCO's RTK NTRIP stations [is here](https://www.unavco.org/instrumentation/networks/status/all/realtime).  Instructions for accessing the streams are [here](https://www.unavco.org/data/gps-gnss/real-time/real-time.html), and they require a username and password to connect.  
-    * Address: rtgpsout.unavco.org
-    * Port: 2101
-    * Mount point: browsable, but BLA1_RTCM3 is Blacksburg, P779_RTCM3 is Charlotte.  UNPM (in Puerto Morelos) is also available. 
-* The range of the NTRIP correction from the base station is limited (nominally 10 km for RS+ and 60 km for RS2 [[source](https://docs.emlid.com/reach/common/tutorials/placing-the-base/#ways-to-set-the-base)]).  
-* <b>If you're doing a correction in the field</b>, the unit will average over a period of time (configurable 2-30 minutes) and use this as its base location.  This will produce estimates that are relatively, but not absolutely accurate (in reference frame terms).  In the field, it's best to position the correction unit over a known point (e.g., from [OPUS](https://geodesy.noaa.gov/opusmap/)), or find the position ahead of time (> 2 hour observation that's then CORS corrected).
-
 #### Online Resources
 * <a href="https://webapp.geod.nrcan.gc.ca/geod/tools-outils/ppp.php?locale=en">Canada PPP Service</a>
 * NGS <a href="https://www.ngs.noaa.gov/opusmap/">OPUS</a>, <a href="https://www.ngs.noaa.gov/NGSDataExplorer/">Survey Benchmarks</a>, and <a href="https://www.ngs.noaa.gov/CORS/">CORS</A> (or via <a href="ftp://geodesy.noaa.gov/cors/rinex/2020">FTP</a> / <a href="https://github.com/thomaspingel/neil/wiki/Julian-Day-Tables">julian day</a>) stations, including the nearby <a href="ftp://geodesy.noaa.gov/cors/rinex/2020/094/ls04/">Roanoke</a> station 
