@@ -25,7 +25,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 <img src="https://github.com/user-attachments/assets/705f62fa-2ba8-44ef-b8a5-ef33810b8a4a" height="400">
 
 
-# RTK Use to Gather GCPs
+# RTK for GCPs
 * Start your phone hotspot that you have configured the Emlid to connect to.
 * Attach the Emlid to a 2 meter survey pole outdoors and start it up.  Wait a minute or so.  It should connect to your hotspot.  Verify this in your phone.
 * Start the Emlid Flow app.  Check the status to make sure you have a position and are receiving corrections.  If using the RS3, enable the IMU at this time if you wish to enable tilt compensation.  Verify that you are receiving FIXes and not FLOAT or SINGLE.
@@ -35,8 +35,8 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * If you used the NY State CORS network, your data are in EPSG 6319 (2D version is 6318).  For your SHP, you'll need to Define Projection in ArcGIS Pro to "repair" the location, since Emlid will assume it is WGS84 (EPSG 4979, or 4326 for 3D). 
 
 
-
-
+# PPK for GCPs
+* If RTK is not available or post-processing is required, download [Emlid Studio](https://emlid.com/emlid-studio/).   
 
 
 #### Emlid GPS Use
