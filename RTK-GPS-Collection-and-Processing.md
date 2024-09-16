@@ -21,6 +21,9 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
     * mount point: near_msm
 * Under "Logging" make sure that Raw Data is being logged at its full rate to RINEX 3.03, that Position track is set to LLH, that Base correction is set to RTCM3, and that recording is active.
 
+<img src="https://github.com/user-attachments/assets/705f62fa-2ba8-44ef-b8a5-ef33810b8a4a" width="400")
+
+
 # RTK Use
 
 
