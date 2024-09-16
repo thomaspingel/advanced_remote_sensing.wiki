@@ -30,8 +30,14 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Attach the Emlid to a 2 meter survey pole outdoors and start it up.  Wait a minute or so.  It should connect to your hotspot.  Verify this in your phone.
 * Start the Emlid Flow app.  Check the status to make sure you have a position and are receiving corrections.  If using the RS3, enable the IMU at this time if you wish to enable tilt compensation.  Verify that you are receiving FIXes and not FLOAT or SINGLE.
 * Click on survey.  Create a new project (+ in upper right).  Name the project.  If your corrections are coming in as WGS84/ITRF, then you can choose output coordinates.  If not (as is the case with the NY CORS corrections), you must leave this as-is.  Set pole height appropriately.  This is generally 2 meters.  Set survey settings to FIX ONLY and AVERAGING (10 sec).  Set TILT COMPENSATION for RS3 if desired.
-* Sample points
-Start the Emlid up o
+* Sample points.
+* When complete, project can be exported as CSV, SHP, KML, and many other formats.  CSV and SHP are recommended at a minimum.
+* If you used the NY State CORS network, your data are in EPSG 6319 (2D version is 6318).  For your SHP, you'll need to Define Projection in ArcGIS Pro to "repair" the location, since Emlid will assume it is WGS84 (EPSG 4979, or 4326 for 3D). 
+
+
+
+
+
 
 #### Emlid GPS Use
 * For full documentation, read the <a href="https://docs.emlid.com/reachrs/quickstart/">quick start guides</a>.
