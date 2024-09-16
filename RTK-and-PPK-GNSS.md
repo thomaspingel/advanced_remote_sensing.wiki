@@ -40,7 +40,8 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 
 # PPK for GCPs
 * If RTK is not available or post-processing is required, download [Emlid Studio](https://emlid.com/emlid-studio/).  Choose "Stop and Go with Emlid Flow" as your processing option.
-* You'll need the "Rover" RINEX file.  This is the file on the Emlid Reach under Logging -> Record Logs -> And the log that corresponds to the time you gathered data.  Download that and transfer it to your PC.  Unzip it.  You'll drag the "o" file (e.g., Reach_raw_20240204002129.24O) to the "Rover" box in Emlid Studio AND the "p" file (e.g., Reach_raw_20240204002129.24P) to the "Navigation" box.
+* You'll need the "Rover" RINEX file.  This is the file on the Emlid Reach under Logging -> Record Logs -> And the log that corresponds to the time you gathered data.  Download that and transfer it to your PC.  Unzip it.  You'll drag the "o" file (e.g., Reach_raw_20240204002129.24O) to the "Rover" box in Emlid Studio AND the "p" file (e.g., Reach_raw_20240204002129.24P) to the "Navigation" box. 
+    * You can also download log files via SFTP with user: reach, pw: emlidreach.
 * Download the CORS data.  This is most easily done by browsing the HTTP structure based on the 4-character station name ("NYBS" for Binghamton) and the date ([example](https://geodesy.noaa.gov/corsdata/rinex/2024/sep16/nybh/)).  Download these files.  Unzip and drag the "o" file (e.g., nybh260a.24o) to the "Base" box.
     * Dates correspond to UTC time.
     * Note that RINEX data are  initially collected at 1 hour intervals.  These are generally aggregated into single whole-UTC-day files the next day.  The hourlies are deleted after 2 days.  
