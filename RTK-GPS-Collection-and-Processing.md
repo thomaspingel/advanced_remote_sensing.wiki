@@ -41,8 +41,13 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * If RTK is not available or post-processing is required, download [Emlid Studio](https://emlid.com/emlid-studio/).  Choose "Stop and Go with Emlid Flow" as your processing option.
 * You'll need the "Rover" RINEX file.  This is the file on the Emlid Reach under Logging -> Record Logs -> And the log that corresponds to the time you gathered data.  Download that and transfer it to your PC.  Unzip it.  You'll drag the "o" file (e.g., Reach_raw_20240204002129.24O) to the "Rover" box in Emlid Studio AND the "p" file (e.g., Reach_raw_20240204002129.24P) to the "Navigation" box.
 * Download the CORS data.  This is most easily done by browsing the HTTP structure based on the 4-character station name ("NYBS" for Binghamton) and the date ([example](https://geodesy.noaa.gov/corsdata/rinex/2024/sep16/nybh/)).  Download these files.  Unzip and drag the "o" file (e.g., nybh260a.24o) to the "Base" box.
+    * Dates correspond to UTC time.
     * Note that RINEX data are  initially collected at 1 hour intervals.  These are generally aggregated into single whole-UTC-day files the next day.  The hourlies are deleted after 2 days.  
     * After 30 days the [data are downsampled to 30 seconds](https://beta.ngs.noaa.gov/CORS/data_policy.shtml) and daily values after 6 months, so get your data quickly!  Data should still be available via [NCEI](https://www.avl.class.noaa.gov/saa/products/search?datatype_family=CORS), but this is much more cumbersome.
+    * RINEX data can also be downloaded from the cors.dot.ny.gov site.  Usefully, the site can create "Virtual RINEX" files for specific intervals.
+* Hit Process to start processing this data.
+* Drag the project CSV file to "Project from Emlid Flow" box and hit Start.  The results will be mapped to the screen.  You'll likely want to keep only FIX values.  
+* Hit "Show Result Files" to see the output data.  You'll like want the output CSV file.  Remember that these are still in the coordinate system of the CORS correction.
 
 
 #### Emlid GPS Use
@@ -92,6 +97,24 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Neat API for calculating GEOID heights for NAD83 models: https://geodesy.noaa.gov/web_services/geoid.shtml, and [example](https://geodesy.noaa.gov/api/geoid/ght?lat=37.2340904&lon=-80.4135749&model=14).
 * https://www.xyht.com/surveying/the-new-datum-and-real-time-gnss-networks/
 * https://www.hackster.io/news/tinkerrtk-adds-centimeter-gps-accuracy-to-projects-with-open-source-modules-e2a22731da9b
+* https://www.youtube.com/watch?v=_DWJik9jUh4 (video walkthrough of the above)
+* <A href="https://docs.emlid.com/reach/common/tutorials/gps-post-processing/" target="_blank">Emlid Reach RTK Docs: Post Processing</a>
+* <A href="https://bad-elf.com/pages/post-processing-gnss-data-with-rtklib-introduction">Bad Elf: Post-Processing with GNSS Data with RTKLIB</a>
+* https://gpsd.gitlab.io/gpsd/ppp-howto.html
+* <a href="http://www.rtk2go.com/?fbclid=IwAR28Dsi1ZfuULRAmP3OEpcSwdLyeNTT3etxh1PNkaiL8ZJ_AtxshIivDKGs">NTRIP Casters for Precision Agriculture</a>
+* See also <a href="https://documents.cast.uark.edu/emlidreach/Guide3.html">Chad Hill's guide</a> from U Arkansas
+* https://community.emlid.com/t/ppk-point-extractor-software/12822
+* SNIP guide on datums: https://www.use-snip.com/kb/knowledge-base/converting-nad83-to-wgs84/
+* E38 Survey Solutions webinar on Emlid Studio: https://youtu.be/frZgX9MRbpg
+* Positions for all CORS sites in ITRF are here: https://geodesy.noaa.gov/corsdata/coord/coord_14/itrf2014_geo.comp.txt
+* In NAD83 https://geodesy.noaa.gov/corsdata/coord/coord_14/nad83_2011_geo.comp.txt
 
-# Academic References
-* Yong et al. 2021. [Instantaneous, Dual-Frequency, Multi-GNSS Precise RTK Positioning Using Google Pixel 4 and Samsung Galaxy S20 Smartphones for Zero and Short Baselines](https://doi.org/10.3390/s21248318).
+#### Academic References
+* Bertin et al. 2022. [Assessment of RTK Quadcopter and Structure-from-Motion Photogrammetry for Fine-Scale Monitoring of Coastal Topographic Complexity](https://doi.org/10.3390/rs14071679).
+* Bolkas. 2019. [Assessment of GCP number and separation distance for sUAS surveys with and without GNSS-PPK positioning](https://doi.org/10.1061/(ASCE)SU.1943-5428.0000283). [[ascelibrary.org](https://ascelibrary.org/doi/pdf/10.1061/%28ASCE%29SU.1943-5428.0000283?casa_token=2Hd3T-l6bVEAAAAA:RWtWc161fJfZBexB4GY7a3oq5Rh80jdC3l4Ph67yF7pYDmk4BIJoE-tYrsWzS2lEw1Pk8T7BIM1L)]
+* Eriksson. 2016. [RTK Positioning of UAS](https://hdl.handle.net/20.500.12380/246159).
+* Pingel et al. 2021. [Deriving Land and Water Surface Elevations in the Northeastern Yucatán Peninsula using PPK GPS and UAV-based Structure from Motion](https://dx.doi.org/10.1080/23754931.2021.1871937). [[archive](https://drive.google.com/file/d/1Anbcroyy7jTZeEQJOvRlCmoQJHQFu8RL/view?usp=sharing)]
+* Taddia et al. 2020. [Coastal mapping using DJI Phantom 4 RTK in PPK mode](https://doi.org/10.3390/drones4020009).
+* Tamastik et al. 2019. [UAV RTK-PPK Method - An optimal solution for mapping inaccessible forested areas?](https://doi.org/10.3390/rs11060721) 
+* Zhang et al. 2019. [Evaluating the potential of post-processing kinematic (PPK) geoferencing for UAV-based SfM](https://doi.org/10.5194/esurf-7-807-2019).
+
