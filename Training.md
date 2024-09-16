@@ -10,7 +10,7 @@
 
 # [RTK/PPK GNSS](https://github.com/thomaspingel/advanced_remote_sensing/wiki/RTK-and-PPK-GNSS)
 * Getting Started
-    * [Watch Dr. Pingel's introduction to RTK GPS](https://drive.google.com/file/d/1Qm2fTJY1X-Rn28qrUdCr4uuOK5Hx9u6p/view?usp=share_link).  [[PPTX](https://docs.google.com/presentation/d/1QiKZ-84w2JI-5BlpjAHprcU1Gny-Hp_Z/edit?usp=share_link&ouid=101980480072324211985&rtpof=true&sd=true)] 
+    * Listen to Dr. Pingel's lecture on RTK / PPK GNSS. 
     * Watch videos on [GPS / GNSS](https://www.youtube.com/watch?v=ldusExdni0A), [RTK GPS](https://www.youtube.com/watch?v=ieearzWTCZw), and [PPK GPS](https://www.youtube.com/watch?v=JDxMqNxmPUU).
     * Read the wiki page on [RTK and PPK GNSS](https://github.com/thomaspingel/advanced_remote_sensing/wiki/RTK-and-PPK-GNSS).
     * Our RTK GPS systems are made by Emlid, and they have a [quickstart guide](https://docs.emlid.com/reachrs/rtk-quickstart/) for you to read and [several YouTube videos](https://www.youtube.com/@Emlid/playlists).  E38 Survey Solutions sells Emlids, and they have a [great set of videos](https://www.youtube.com/@e38surveysolutions59/videos), too.  
