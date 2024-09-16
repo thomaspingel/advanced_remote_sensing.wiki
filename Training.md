@@ -15,7 +15,7 @@
     * Read the wiki page on [RTK and PPK GNSS](https://github.com/thomaspingel/advanced_remote_sensing/wiki/RTK-and-PPK-GNSS).
     * Our RTK GPS systems are made by Emlid, and they have a [quickstart guide](https://docs.emlid.com/reachrs/rtk-quickstart/) for you to read and [several YouTube videos](https://www.youtube.com/@Emlid/playlists).  E38 Survey Solutions sells Emlids, and they have a [great set of videos](https://www.youtube.com/@e38surveysolutions59/videos), too.  
     * Take the Quiz
-## First Measurements
-* With the [RTK GPS Collection and Processing](https://github.com/thomaspingel/neil/wiki/RTK-GPS-Collection-and-Processing) as your guide, collect your first points.  Take the GPS and survey pole out to capture the location of several manholes around the Old Johnson area.  Make sure you are receiving RTK corrections and you are collecting in FIX mode.  Dr. Pingel or someone already trained will take you for your first collection.  Save your points as a shapefile and/or CSV and email to Dr. Pingel for review (tpingel@binghamton.edu).  Go over the results with Dr. Pingel.
-* Now go out on your own to collect data 9 more times (10 total), collecting some of the same points, some different each time.  The same ones will help you get a sense of the variability of the unit.  
-* Next, use the device to tag locations of GCPs for a drone scan.  Repeat 5x flights.
+* First Measurements
+    * With the [RTK GPS Collection and Processing](https://github.com/thomaspingel/neil/wiki/RTK-GPS-Collection-and-Processing) as your guide, collect your first points.  Take the GPS and survey pole out to capture the location of several manholes around the Old Johnson area.  Make sure you are receiving RTK corrections and you are collecting in FIX mode.  Dr. Pingel or someone already trained will take you for your first collection.  Save your points as a shapefile and/or CSV and email to Dr. Pingel for review (tpingel@binghamton.edu).  Go over the results with Dr. Pingel.
+    * Now go out on your own to collect data 9 more times (10 total), collecting some of the same points, some different each time.  The same ones will help you get a sense of the variability of the unit.  
+   * Use the device to tag locations of GCPs for a drone scan.  Repeat 5x flights.
