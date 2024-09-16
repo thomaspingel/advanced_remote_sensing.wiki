@@ -87,5 +87,6 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Pingel et al. 2021. [Deriving Land and Water Surface Elevations in the Northeastern Yucatán Peninsula using PPK GPS and UAV-based Structure from Motion](https://dx.doi.org/10.1080/23754931.2021.1871937). [[archive](https://drive.google.com/file/d/1Anbcroyy7jTZeEQJOvRlCmoQJHQFu8RL/view?usp=sharing)]
 * Taddia et al. 2020. [Coastal mapping using DJI Phantom 4 RTK in PPK mode](https://doi.org/10.3390/drones4020009).
 * Tamastik et al. 2019. [UAV RTK-PPK Method - An optimal solution for mapping inaccessible forested areas?](https://doi.org/10.3390/rs11060721) 
+* Yong et al. 2021. [Instantaneous, Dual-Frequency, Multi-GNSS Precise RTK Positioning Using Google Pixel 4 and Samsung Galaxy S20 Smartphones for Zero and Short Baselines](https://doi.org/10.3390/s21248318).
 * Zhang et al. 2019. [Evaluating the potential of post-processing kinematic (PPK) geoferencing for UAV-based SfM](https://doi.org/10.5194/esurf-7-807-2019).
 
