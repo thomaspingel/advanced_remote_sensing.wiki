@@ -22,7 +22,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
     * Port: 8080              (Specific to your network)
     * Username / Password
     * mount point: near_msm   (Specific to your setup.  For NYS network, this uses whatever is closest.  You should be within 10 km for single-band units and 60 km for multi-band units like we have [[source](https://docs.emlid.com/reach/common/tutorials/placing-the-base/#ways-to-set-the-base)].)
-    * The datum is NAD83(2011) EPOCH 2010 MYCS2.  Heights produced from this network are related to the reference ellipsoid for NAD83, GRS80. [[source](https://cors.dot.ny.gov/SBC/Home/CustomMenuPage/27)]
+    * For NYS CORS, the datum is NAD83(2011) EPOCH 2010 MYCS2.  Heights produced from this network are related to the reference ellipsoid for NAD83, GRS80. [[source](https://cors.dot.ny.gov/SBC/Home/CustomMenuPage/27)]
 * Under "Logging" make sure that Raw Data is being logged at its full rate to RINEX 3.03, that Position track is set to LLH, that Base correction is set to RTCM3, and that recording is active.
 
 <img src="https://github.com/user-attachments/assets/705f62fa-2ba8-44ef-b8a5-ef33810b8a4a" height="400">
