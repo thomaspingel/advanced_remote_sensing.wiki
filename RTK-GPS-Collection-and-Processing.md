@@ -28,8 +28,9 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 # RTK Use to Gather GCPs
 * Start your phone hotspot that you have configured the Emlid to connect to.
 * Attach the Emlid to a 2 meter survey pole outdoors and start it up.  Wait a minute or so.  It should connect to your hotspot.  Verify this in your phone.
-* Start the Emlid Flow app.  Check the status to make sure you have a position and are receiving corrections.  If using the RS3, enable the IMU at this time if you wish to enable tilt compensation.
-* Click on survey.  Create a new project (+ in upper right).  Name the project
+* Start the Emlid Flow app.  Check the status to make sure you have a position and are receiving corrections.  If using the RS3, enable the IMU at this time if you wish to enable tilt compensation.  Verify that you are receiving FIXes and not FLOAT or SINGLE.
+* Click on survey.  Create a new project (+ in upper right).  Name the project.  If your corrections are coming in as WGS84/ITRF, then you can choose output coordinates.  If not (as is the case with the NY CORS corrections), you must leave this as-is.  Set pole height appropriately.  This is generally 2 meters.  Set survey settings to FIX ONLY and AVERAGING (10 sec).  Set TILT COMPENSATION for RS3 if desired.
+* Sample points
 Start the Emlid up o
 
 #### Emlid GPS Use
