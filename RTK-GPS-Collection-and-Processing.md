@@ -11,7 +11,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Dr. Pingel owns two original [Emlid Reach module](https://docs.emlid.com/reach/) devices and an M2 unit.  There's [some discussion](https://community.emlid.com/t/right-tool-antenna-for-the-right-job-patch-versus-helical-on-m2-for-ground-use/28106) that a [Harxon/Swiftnav GPS500](https://www.swiftnav.com/resource-files/GNSS%20Antenna/v1.2/Specification/SwiftNav%20Mini%20Survey%20Antenna%20GPS500%20Specifications%20v1.2.pdf) might be better for ground work using the M2.
 
 #### First Time Setup
-* Power on the unit by long-pressing the button.  Power-off is also a long-press.
+* Power on the unit by long-pressing the button.  Power-off is also a long-press.  If indoors, place the unit near a window.  The unit must either see satellites or be on a known Wi-Fi network when you start it.
 * Unless a known WiFi network is in range, it will create its own network with name that starts with "Reach" (with four hexidecimal characters to indicate a unique ID, e.g., "Reach:FA:6F").  Connect to that WiFi with your device (usually smartphone, but also works with a laptop).  The default password (not PIN) in emlidreach.  
 * Once connected, you can control the unit with the Emlid Flow app (Android or iPhone), or via a webserver at https://192.168.42.1.  
 * You'll use your phone as a hotspot, through which the Emlid can receive RTK corrections.  Set up your hotspot, and then navigate to the Wi-Fi configuration page and add your hotspot.  It will stop its own Wi-Fi network and connect to yours.  Refresh your connection.  If using a phone, Emlid Flow should find it right away, and indicate its IP address.  If using a computer, connect to your phone's hotspot, and then browse to the IP address indicated by Emlid Flow.  **NEVER CONFIGURE AN EMLID REACH TO USE A SCHOOL WI-FI HOTSPOT.**  Security settings on the school network make it difficult to control the unit.  
@@ -24,8 +24,12 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 <img src="https://github.com/user-attachments/assets/705f62fa-2ba8-44ef-b8a5-ef33810b8a4a" width="400")
 
 
-# RTK Use
-
+# RTK Use to Gather GCPs
+* Start your phone hotspot that you have configured the Emlid to connect to.
+* Attach the Emlid to a 2 meter survey pole outdoors and start it up.  Wait a minute or so.  It should connect to your hotspot.  Verify this in your phone.
+* Start the Emlid Flow app.  Check the status to make sure you have a position and are receiving corrections.  If using the RS3, enable the IMU at this time if you wish to enable tilt compensation.
+* Click on survey.
+Start the Emlid up o
 
 #### Emlid GPS Use
 * For full documentation, read the <a href="https://docs.emlid.com/reachrs/quickstart/">quick start guides</a>.
