@@ -10,15 +10,18 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Dr. Pingel owns two original [Emlid Reach module](https://docs.emlid.com/reach/) devices and an M2 unit.  There's [some discussion](https://community.emlid.com/t/right-tool-antenna-for-the-right-job-patch-versus-helical-on-m2-for-ground-use/28106) that a [Harxon/Swiftnav GPS500](https://www.swiftnav.com/resource-files/GNSS%20Antenna/v1.2/Specification/SwiftNav%20Mini%20Survey%20Antenna%20GPS500%20Specifications%20v1.2.pdf) might be better for ground work using the M2.
 
 #### First Time Setup
-* Power on the unit by long-pressing the button.  Unless a known WiFi network is in range, it will create its own network with name that starts with "Reach" (with four hexidecimal characters to indicate a unique ID, e.g., "Reach:FA:6F").  Connect to that WiFi with your device (usually smartphone, but also works with a laptop).  The default password (not PIN) in emlidreach.  
+* Power on the unit by long-pressing the button.  Power-off is also a long-press.
+* Unless a known WiFi network is in range, it will create its own network with name that starts with "Reach" (with four hexidecimal characters to indicate a unique ID, e.g., "Reach:FA:6F").  Connect to that WiFi with your device (usually smartphone, but also works with a laptop).  The default password (not PIN) in emlidreach.  
 * Once connected, you can control the unit with the Emlid Flow app (Android or iPhone), or via a webserver at https://192.168.42.1.  
 * You'll use your phone as a hotspot, through which the Emlid can receive RTK corrections.  Set up your hotspot, and then navigate to the Wi-Fi configuration page and add your hotspot.  It will stop its own Wi-Fi network and connect to yours.  Refresh your connection.  If using a phone, Emlid Flow should find it right away, and indicate its IP address.  If using a computer, connect to your phone's hotspot, and then browse to the IP address indicated by Emlid Flow.  **NEVER CONFIGURE AN EMLID REACH TO USE A SCHOOL WI-FI HOTSPOT.**  Security settings on the school network make it difficult to control the unit.  
 * Under "Correction input", configure the unit to connect to the [New York State Spatial Reference Network (CORS / Real Time Network)](https://www.cors.dot.ny.gov).  Once configured, take the unit to where it can see enough satellites to acquire a signal, and verify that corrections are coming in on the status screen.  Corrections won't be received if the unit doesn't know its position.
     * Address: rtn.dot.ny.gov
     * Port: 8080
-    * mount point: browseable but probably near_msm, or NYBH (port 8082, though this didn't work on testing).
+    * mount point: near_msm
+* Under "Logging" make sure that Raw Data is being logged at its full rate to RINEX 3.03, that Position track is set to LLH, that Base correction is set to RTCM3, and that recording is active.
 
-You can access it by using the Emlid Flow app (for Android and iPhone) or via a 
+# RTK Use
+
 
 #### Emlid GPS Use
 * For full documentation, read the <a href="https://docs.emlid.com/reachrs/quickstart/">quick start guides</a>.
