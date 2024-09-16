@@ -19,6 +19,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
     * Address: rtn.dot.ny.gov
     * Port: 8080
     * mount point: near_msm
+    * The datum is NAD83(2011) EPOCH 2010 MYCS2.  Heights produced from this network are related to the reference ellipsoid for NAD83, GRS80. [[source](https://cors.dot.ny.gov/SBC/Home/CustomMenuPage/27)]
 * Under "Logging" make sure that Raw Data is being logged at its full rate to RINEX 3.03, that Position track is set to LLH, that Base correction is set to RTCM3, and that recording is active.
 
 <img src="https://github.com/user-attachments/assets/705f62fa-2ba8-44ef-b8a5-ef33810b8a4a" height="400">
@@ -28,7 +29,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Start your phone hotspot that you have configured the Emlid to connect to.
 * Attach the Emlid to a 2 meter survey pole outdoors and start it up.  Wait a minute or so.  It should connect to your hotspot.  Verify this in your phone.
 * Start the Emlid Flow app.  Check the status to make sure you have a position and are receiving corrections.  If using the RS3, enable the IMU at this time if you wish to enable tilt compensation.
-* Click on survey.
+* Click on survey.  Create a new project (+ in upper right).  Name the project
 Start the Emlid up o
 
 #### Emlid GPS Use
