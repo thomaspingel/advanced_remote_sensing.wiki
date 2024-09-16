@@ -18,9 +18,10 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Once connected, you can control the unit with the Emlid Flow app (Android or iPhone), or via a webserver at https://192.168.42.1.  
 * You'll use your phone as a hotspot, through which the Emlid can receive RTK corrections.  Set up your hotspot, and then navigate to the Wi-Fi configuration page and add your hotspot.  It will stop its own Wi-Fi network and connect to yours.  Refresh your connection.  If using a phone, Emlid Flow should find it right away, and indicate its IP address.  If using a computer, connect to your phone's hotspot, and then browse to the IP address indicated by Emlid Flow.  **NEVER CONFIGURE AN EMLID REACH TO USE A SCHOOL WI-FI HOTSPOT.**  Security settings on the school network make it difficult to control the unit.  
 * Under "Correction input", configure the unit to connect to the [New York State Spatial Reference Network (CORS / Real Time Network)](https://www.cors.dot.ny.gov).  Once configured, take the unit to where it can see enough satellites to acquire a signal, and verify that corrections are coming in on the status screen.  Corrections won't be received if the unit doesn't know its position.
-    * Address: rtn.dot.ny.gov
-    * Port: 8080
-    * mount point: near_msm
+    * Address: rtn.dot.ny.gov (Or whatever your CORS network is)
+    * Port: 8080              (Specific to your network)
+    * Username / Password
+    * mount point: near_msm  (This uses whatever is closest.  You should be within 20 km for single-band units and 60 km for multi-band units like we have.)
     * The datum is NAD83(2011) EPOCH 2010 MYCS2.  Heights produced from this network are related to the reference ellipsoid for NAD83, GRS80. [[source](https://cors.dot.ny.gov/SBC/Home/CustomMenuPage/27)]
 * Under "Logging" make sure that Raw Data is being logged at its full rate to RINEX 3.03, that Position track is set to LLH, that Base correction is set to RTCM3, and that recording is active.
 
