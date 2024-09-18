@@ -51,8 +51,10 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Drag the project CSV file to "Project from Emlid Flow" box and hit Start.  The results will be mapped to the screen.  You'll likely want to keep only FIX values.  
 * Hit "Show Result Files" to see the output data.  You'll like want the output CSV file.  Remember that these are still in the coordinate system of the CORS correction.
 
+# Conversion between WGS84 and NAD83 (2011)
+* Soler describes the transformation between NAD83 (2011) and WGS84 (G1674) in [this NGS paper](https://www.ngs.noaa.gov/CORS/Articles/SolerWGS84(G1674)-to-NAD83(2011).pdf).  We recommend using the [Horizontal Time Dependent Positioning (HTDP) tool](https://geodesy.noaa.gov/TOOLS/Htdp/Htdp.shtml) if you need to do transformations of this kind.  It isn't easy!  Best to collect your data in NAD83 (2011) if you can.
 
-#### Online Resources
+# Online Resources
 * <a href="https://webapp.geod.nrcan.gc.ca/geod/tools-outils/ppp.php?locale=en">Canada PPP Service</a>
 * NGS <a href="https://www.ngs.noaa.gov/opusmap/">OPUS</a>, <a href="https://www.ngs.noaa.gov/NGSDataExplorer/">Survey Benchmarks</a>, and <a href="https://www.ngs.noaa.gov/CORS/">CORS</A> (or via <a href="ftp://geodesy.noaa.gov/cors/rinex/2020">FTP</a> / <a href="https://github.com/thomaspingel/neil/wiki/Julian-Day-Tables">julian day</a>) stations, including the nearby <a href="ftp://geodesy.noaa.gov/cors/rinex/2020/094/ls04/">Roanoke</a> station 
 * RTK2GO for creating/sharing NTRIP casters [<a href="http://monitor.use-snip.com/map">map</a>]
@@ -81,7 +83,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Positions for all CORS sites in ITRF are here: https://geodesy.noaa.gov/corsdata/coord/coord_14/itrf2014_geo.comp.txt
 * In NAD83 https://geodesy.noaa.gov/corsdata/coord/coord_14/nad83_2011_geo.comp.txt
 
-#### Academic References
+# Academic References
 * Bertin et al. 2022. [Assessment of RTK Quadcopter and Structure-from-Motion Photogrammetry for Fine-Scale Monitoring of Coastal Topographic Complexity](https://doi.org/10.3390/rs14071679).
 * Bolkas. 2019. [Assessment of GCP number and separation distance for sUAS surveys with and without GNSS-PPK positioning](https://doi.org/10.1061/(ASCE)SU.1943-5428.0000283). [[ascelibrary.org](https://ascelibrary.org/doi/pdf/10.1061/%28ASCE%29SU.1943-5428.0000283?casa_token=2Hd3T-l6bVEAAAAA:RWtWc161fJfZBexB4GY7a3oq5Rh80jdC3l4Ph67yF7pYDmk4BIJoE-tYrsWzS2lEw1Pk8T7BIM1L)]
 * Eriksson. 2016. [RTK Positioning of UAS](https://hdl.handle.net/20.500.12380/246159).
