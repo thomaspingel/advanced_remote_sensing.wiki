@@ -52,7 +52,7 @@ The Emlid RS2, RS3, and M2 are multi-band RTK/PPK GNSS receivers that operate in
 * Hit "Show Result Files" to see the output data.  You'll like want the output CSV file.  Remember that these are still in the coordinate system of the CORS correction.
 
 # Conversion between WGS84 and NAD83 (2011)
-* Soler describes the transformation between NAD83 (2011) and WGS84 (G1674) in [this NGS paper](https://www.ngs.noaa.gov/CORS/Articles/SolerWGS84(G1674)-to-NAD83(2011).pdf).  We recommend using the [Horizontal Time Dependent Positioning (HTDP) tool](https://geodesy.noaa.gov/TOOLS/Htdp/Htdp.shtml) if you need to do transformations of this kind.  It isn't easy!  Best to collect your data in NAD83 (2011) if you can.
+Soler describes the transformation between NAD83 (2011) and WGS84 (G1674) in [this NGS paper](https://www.ngs.noaa.gov/CORS/Articles/SolerWGS84(G1674)-to-NAD83(2011).pdf).  We recommend using the [Horizontal Time Dependent Positioning (HTDP) tool](https://geodesy.noaa.gov/TOOLS/Htdp/Htdp.shtml) if you need to do transformations of this kind.  It isn't easy!  Best to collect your data in NAD83 (2011) if you can.  Technically speaking, the WGS84 (EPSG 4326) commonly in use is a [dynamic coordinate system](https://gdal.org/en/latest/user/coordinate_epoch.html), meaning the same point taken years apart will have (slightly) different coordinates due to continental drift.  [This log](https://geodesy.noaa.gov/corsdata/coord/coord_14/itrf2014_geo.comp.txt) illustrates the velocity (Ve, Vn, Vu) of various reference stations.  NYBH is drifting at 3.9, -15.7, -0.3 mm per year (e/n/u).
 
 # Online Resources
 * <a href="https://webapp.geod.nrcan.gc.ca/geod/tools-outils/ppp.php?locale=en">Canada PPP Service</a>
