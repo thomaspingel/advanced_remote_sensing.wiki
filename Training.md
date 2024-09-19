@@ -1,15 +1,19 @@
 # TCP/IP
-* **Locate your own IP address.**
-* **Ping a computer to test whether you can talk to it.**
-* **Locate the IP address of the computer or sensor you need to talk to.**
-* Configure a static IP address to a private network, including its subnet mask, gateway, and potentially DNS servers.
-* SSH into a remote computer and perform some task.
-* SFTP (or FTP) into a server to download some data.
-* Talk to a sensor via its web interface or other dedicated program.
-* Use Wireshark or similar tool to log data from a specific sensor.
+* Level 1
+  * Watch Pingel's Lecture on TCP/IP for Remote Sensing
+  * Locate your own IP address.
+  * Ping a computer to test whether you can talk to it.
+  * Locate the IP address of the computer or sensor you need to talk to.
+  * Configure a static IP address to a private network, including its subnet mask, gateway, and potentially DNS servers.
+* Level 2
+  * SSH into a remote computer and perform some task.
+  * SFTP (or FTP) into a server to download some data.
+  * Talk to a sensor via its web interface or other dedicated program.
+* Level 3
+  * Use Wireshark or similar tool to log data from a specific sensor.
 
 # [RTK/PPK GNSS](https://github.com/thomaspingel/advanced_remote_sensing/wiki/RTK-and-PPK-GNSS)
-* Getting Started
+* Level 1
     * Listen to Dr. Pingel's lecture on RTK / PPK GNSS. 
     * Watch videos on [GPS / GNSS](https://www.youtube.com/watch?v=ldusExdni0A), [RTK GPS](https://www.youtube.com/watch?v=ieearzWTCZw), and [PPK GPS](https://www.youtube.com/watch?v=JDxMqNxmPUU).
     * Read the wiki page on [RTK and PPK GNSS](https://github.com/thomaspingel/advanced_remote_sensing/wiki/RTK-and-PPK-GNSS).
