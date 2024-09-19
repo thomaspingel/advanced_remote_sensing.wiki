@@ -38,6 +38,8 @@ This part is the most difficult of the process; once set up, it's generally quit
 * When complete, project can be exported as CSV, SHP, KML, and many other formats.  CSV and SHP are recommended at a minimum.
 * If you used the NY State CORS network, your data are in EPSG 6319 (2D version is 6318).  For your SHP, you'll need to Define Projection in ArcGIS Pro to "repair" the location, since Emlid will assume it is WGS84 (EPSG 4979, or 4326 for 3D). 
 
+<img src="https://github.com/user-attachments/assets/fc95bec4-fbb6-4e88-bce7-f830481e7885" width="800">
+
 
 # PPK for GCPs
 * If RTK is not available or post-processing is required, download [Emlid Studio](https://emlid.com/emlid-studio/).  Choose "Stop and Go with Emlid Flow" as your processing option.
