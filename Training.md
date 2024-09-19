@@ -4,12 +4,12 @@
   * Locate your own IP address.
   * Ping a computer to test whether you can talk to it.
   * Locate the IP address of the computer or sensor you need to talk to.
-  * Configure a static IP address to a private network, including its subnet mask, gateway, and potentially DNS servers.
 * Level 2
   * SSH into a remote computer and perform some task.
   * SFTP (or FTP) into a server to download some data.
   * Talk to a sensor via its web interface or other dedicated program.
 * Level 3
+  * Configure a static IP address to a private network, including its subnet mask, gateway, and potentially DNS servers.  Demonstrate that with this configuration you're able to successfully navigate the internet / ping a remote server using that connection.  Be sure to document your connection.  This will work most easily with a home Wi Fi system.
   * Use Wireshark or similar tool to log data from a specific sensor.
 
 # [RTK/PPK GNSS](https://github.com/thomaspingel/advanced_remote_sensing/wiki/RTK-and-PPK-GNSS)
