@@ -55,6 +55,9 @@ This part is the most difficult of the process; once set up, it's generally quit
 # Conversion between WGS84 and NAD83 (2011)
 Soler describes the transformation between NAD83 (2011) and WGS84 (G1674) in [this NGS paper](https://www.ngs.noaa.gov/CORS/Articles/SolerWGS84(G1674)-to-NAD83(2011).pdf).  We recommend using the [Horizontal Time Dependent Positioning (HTDP) tool](https://geodesy.noaa.gov/TOOLS/Htdp/Htdp.shtml) if you need to do transformations of this kind.  It isn't easy!  Best to collect your data in NAD83 (2011) if you can.  Technically speaking, the WGS84 (EPSG 4326) commonly in use is a [dynamic coordinate system](https://gdal.org/en/latest/user/coordinate_epoch.html), meaning the same point taken years apart will have (slightly) different coordinates due to continental drift.  [This log](https://geodesy.noaa.gov/corsdata/coord/coord_14/itrf2014_geo.comp.txt) illustrates the velocity (Ve, Vn, Vu) of various reference stations.  NYBH is drifting at 3.9, -15.7, -0.3 mm per year (e/n/u).
 
+<img src="https://github.com/user-attachments/assets/51cf0edc-81a3-435a-977f-61161243d015" width="800">
+
+
 # Online Resources
 * <a href="https://webapp.geod.nrcan.gc.ca/geod/tools-outils/ppp.php?locale=en">Canada PPP Service</a>
 * NGS <a href="https://www.ngs.noaa.gov/opusmap/">OPUS</a>, <a href="https://www.ngs.noaa.gov/NGSDataExplorer/">Survey Benchmarks</a>, and <a href="https://www.ngs.noaa.gov/CORS/">CORS</A> (or via <a href="ftp://geodesy.noaa.gov/cors/rinex/2020">FTP</a> / <a href="https://github.com/thomaspingel/neil/wiki/Julian-Day-Tables">julian day</a>) stations, including the nearby <a href="ftp://geodesy.noaa.gov/cors/rinex/2020/094/ls04/">Roanoke</a> station 
