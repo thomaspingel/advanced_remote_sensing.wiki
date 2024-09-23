@@ -18,8 +18,20 @@ A small, sub 250 gram drone useful for pilot development and FPV flying.  It can
 
 <img src="https://github.com/user-attachments/assets/fbdb9773-bd44-4047-8bd5-3d320225c3ca" width="400">
 
+# Preparing to fly
+* Download and install DJI Fly.  You'll need a DJI login (free).
+* Review the DJI RC Motion 2 controls: https://www.youtube.com/watch?v=0MjFLYnJKkQ
+
+<img width="448" alt="image" src="https://github.com/user-attachments/assets/5dc0a5b0-bfa6-4712-b846-24bf235c0732">
+
+
 ## Getting Started
-* DJI drones and controllers start with a short followed by a long press.
+* DJI drones and controllers start with a short followed by a long press on the power button.
+* Plug your phone to the goggles and start DJI Fly.
+* In order, turn on the controller, goggles, then drone.  Always be sure to turn on your controller before your drone!
+* The DJI RC Motion 2 controller uses the 
+* Press the "lock" button two times to arm.  Long-press to take off.
+
 
 
 ## Resources
