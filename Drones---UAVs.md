@@ -37,7 +37,14 @@ A small, sub 250 gram drone useful for pilot development and FPV flying.  It can
 * Mode button toggles Normal and Sport modes.
 * Shutter button: press once to take a photo, hold down to take video.  Press again to stop.
 * FN dial controls camera settings, viewable in goggles.  Press and hold to save setting.
+* Speed settings can be controlled in the Goggle menus.
 
+## Resources
+* DJI RC Motion 2 User Manual: https://dl.djicdn.com/downloads/DJI_RC_Motion_2/DJI_RC_Motion_2_User_Manual_EN.pdf
+
+# Pairing / Linking
+## DJI
+Controllers should be paired already, but if new controllers are needed you can initiate pairing on a graphical controller using a menu.  On the drone, turn it on, and then hold the power button for 5 seconds to complete pairing.  On the RC Motion 2, power on and hold the power button for 5 seconds to initiate pairing.  Googles are linked the same way.
 
 ## Resources
 * [DJI RC Motion 2 - First Use](https://youtu.be/0MjFLYnJKkQ) video tutorial
