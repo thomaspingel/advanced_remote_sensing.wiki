@@ -51,5 +51,5 @@
 
 # UAV Piloting / Drone Flying
 ## Level 1
-* Practice flying the Beta INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs) 
+* Practice flying the [Beta FPV](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#beta-fpv) INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs) 
 * Practice flying the DJI Avata INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs) 
