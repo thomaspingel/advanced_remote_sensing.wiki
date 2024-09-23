@@ -1,35 +1,23 @@
 Structure from Motion (SfM) is the process of taking sequential images, usually captured from an aircraft or drone, and using a comparison of keypoints within images to digitally reconstruct the environment in 3D.  Inputs to this process are generally georeferenced images, and outputs are generally point clouds, orthophotos and DEMs/DTMs/DSMs.  The technique has its basis in stereo-photogrammetry in which paired photographs were used to measure the environment and create topographic maps.  Sometimes multiple cameras are still used, but the motion of the camera essentially replicates the multiple views and so single cameras are often used to simplify the process and/or reduce carrying weight the drone.  The same technique can be applied to thermal imaging and to photographs taken terrestrially. 
 
-A recent project, [openaerialmap.org](https://map.openaerialmap.org), allows users to publish the orthoimagery they develop.
-
-Note: Open Photogrammetry Format (OPF) and Pix4D to NERF (pyopf)
-
 ### Background Information
-* As an overview, you may want to watch [this lecture by Dr. Pingel from the Geovisualization class](https://www.youtube.com/watch?v=aojA9YWIJgE) on photogrammetry and structure from motion.  Slides are here: [[pptx](https://drive.google.com/u/0/uc?id=1UAm-xiWTKP9iwXaMZDBsBy2FY_gG0sf8&export=download) [pdf](https://drive.google.com/file/d/1txK-lAiS5kS0YH3IK49b2-wt9ARQFPX1/view?usp=sharing)]
+* As an overview, you may want to watch Dr. Pingel's lectures on photogrammetry and structure from motion. 
 * [Here](https://info.vercator.com/blog/reality-capture-101-point-clouds-photogrammetry-and-lidar) is a quick refresher on LiDAR, photogrammetry, and how they relate.  
 * Two good academic articles to get started are this one by [Westoby et al. (2012)](https://doi.org/10.1016/j.geomorph.2012.08.021) and this one by [Elnter et al. (2016)](https://doi.org/10.5194/esurf-4-359-2016).
 
 ### Software Overview
-* We generally use Pix4Dmapper for most of our processing.  Pix4D has other products, including Pix4Dcloud, Pix4Dcapture for drone flight planning, and Pix4Dcatch for smartphone/tablet capture.
-* Microsoft ICE (now mostly discontinued) is good for very quick image stitching, but the results are not 3D models or orthophotos - just mosaics.
-* We're exploring the use of [RealityCapture](https://www.capturingreality.com/) and [nFrames SURE](https://www.nframes.com/) for merging SfM with lidar.  Lots of people use Agisoft Metashape, which has a [30-day free trial](https://www.agisoft.com/downloads/installer/) and [some tutorial videos](https://www.youtube.com/channel/UCPheXwPeFLnWHo8u4ksSH7w/playlists).
+* Binghamton has a license for Drone2Map, so students are encouraged to use it for SfM.
+* We have historically used Pix4Dmapper for most of our processing.  Pix4D has other products, including Pix4DMatic, Pix4Dcloud, Pix4Dcapture for drone flight planning, and Pix4Dcatch for smartphone/tablet capture.
+* WebODM is a good, open-source SfM product.
+* [RealityCapture](https://www.capturingreality.com/) is owned by Epic Games.  Use these [tutorials to get started](https://www.capturingreality.com/RealityCapture-Tutorials). 
 * [A full list of software is below](https://github.com/thomaspingel/neil/wiki/Photogrammetry-and-Structure-from-Motion-(SfM)#sfm-software).
 
-### Getting Started with Microsoft ICE
-* Although now discontinued, Microsoft's Image Composite Editor is a great way to learn the process of fusing multiple images together.  ICE is part of a large suite of Microsoft computer vision and image processing tools.  In fact, one of the oldest SfM applications was Microsoft's [Photosynth](https://www.ted.com/talks/blaise_aguera_y_arcas_how_photosynth_can_connect_the_world_s_images), based on [Noah Snavely's Bundler](https://www.cs.cornell.edu/~snavely/bundler/). The results aren't orthophotos and there is no 3D structure, but it's still a good way to get used to the process of fusing images together.  As a bonus, you get you see how projections can be used to modify the results.  What fun!
-* The old ICE download page is [here](https://www.microsoft.com/en-us/research/product/computational-photography-applications/image-composite-editor), but we have an archived copy [here](https://drive.google.com/file/d/1gDVMARaBidcX0HrSyWwWFFg-nbwZYvdt/view?usp=sharing).  To use ICE, it's as simple as dragging multiple images into the software.  Most of the defaults can simply be accepted.  Use your own images to assemble, or try with one of the sample SfM datasets listed below. Video tutorials: [youtu.be/YvaqgKvKTGk](https://bit.ly/3gqWDBh) and [youtu.be/_aK-Xue9bg4](https://bit.ly/3dnVuIJ), [Sample ICE reconstruction of drone flight](https://drive.google.com/open?id=1DcrsGEAGPJgJC4BpcaKnuIHwJUUK37_O)
-### Getting Started with ESRI products
-[Esri's Reality line of products] is built on other tools like Pix4D (Drone2Map) and nFrames SURE (Reality Studio).  Here are some resources:
-* [Community projects](https://community.esri.com/t5/arcgis-reality/ct-p/arcgis-reality)
-* [ArcGIS Reality Studio](https://www.esri.com/en-us/arcgis/products/arcgis-reality/products/arcgis-reality-studio) and [help](https://doc.arcgis.com/en/reality-studio/latest/help/what-is-reality-studio.htm)
-* [ArcGIS Reality for ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-reality/products/arcgis-reality-for-arcgis-pro) and [help](https://pro.arcgis.com/en/pro-app/latest/help/data/imagery/introduction-to-arcgis-reality-extension.htm)
-* [Aerial Mapping Resources](https://www.esri.com/en-us/arcgis/products/arcgis-reality/resources)
+# Esri's Drone2Map
+Esri's Drone2Map is a powerful software application designed to transform raw drone-captured imagery into high-quality geographic products, such as 2D orthomosaics, 3D meshes, digital elevation models (DEMs), and more. Built on Esri’s ArcGIS platform, it enables users to easily visualize and analyze drone data within the broader context of geographic information systems (GIS). With its intuitive interface, Drone2Map simplifies photogrammetry workflows, making it accessible to both beginners and professionals. The software supports real-time image processing, allowing users to assess the quality of their data while still in the field, ensuring that missions are completed efficiently. Its integration with ArcGIS Online and ArcGIS Pro makes it particularly suited for users seeking seamless data sharing and advanced spatial analysis capabilities.  See Dr. Pingel for the installer.  
 
-### Getting Started with RealityCapture
-* NEIL has an academic license for [RealityCapture](https://www.capturingreality.com/).  Use these [tutorials to get started](https://www.capturingreality.com/RealityCapture-Tutorials).  RC was recently purchased by Epic Games and is oriented primarily toward model generation, but has a number of excellent features including the incorporation / fusion of lidar data with photogrammetry.  Goose has a copy of RC that is installed and licensed.
+# WebODM
+WebODM (Web OpenDroneMap) is an open-source software platform designed for processing aerial imagery captured by drones into maps, 3D models, and other geographic data. It allows users to upload drone photos, which are then processed using photogrammetry techniques to generate orthophotos, point clouds, digital surface models (DSM), and 3D meshes. The platform is accessible via a web interface, making it user-friendly and easy to integrate into various workflows, whether for agriculture, construction, environmental monitoring, or other industries. WebODM also supports various plugins and integrates well with other GIS software, offering a flexible, scalable solution for drone-based mapping projects.
 
-### Getting Started with WebODM
-* Virginia Tech has an instance of [WebODM](https://www.opendronemap.org/) running that allows you to process SfM imagery through a web interface on a remote machine.  It's a great way to get started!  Sign up for access [here](https://4help.vt.edu/sp?id=sc_cat_item&sys_id=39a194c7db5688101420581848961941), and then begin accessing the service at [uavmapping.gis.vt.edu](https://uavmapping.gis.vt.edu).  Dr. Pingel has prepared a [tutorial on using WebODM at VT](https://youtu.be/ISNgHnbBHtk).
 
 ### Getting Started with Pix4D
 * We generally use [Pix4D](https://www.pix4d.com/) in the lab for reconstructions.  Other popular options are [Agisoft](https://www.agisoft.com/) and [OpenDroneMap](https://www.opendronemap.org/).  We've recently begun experimenting with [RealityCapture](https://www.capturingreality.com/) and nFrames' [SURE](https://www.nframes.com/), both of which will additionally fuse photogrammetry with lidar.  A complete list of software is given below.
