@@ -29,7 +29,7 @@
 ## Level 4
 * Set up a tripod over a service cover with an Emlid set to record for at least 15 minutes.  While doing so, collect a sample of 10 service covers in RTK mode using a second "rover" Emlid.  When done, pull the logs from the Emlids, and send the "base" log to OPUS for processing.  Use the OPUS response to get the position of the "base" service cover, and then use that coordinate with PPK to re-estimate the positions of your 10 service covers.  Compare the results of the OPUS PPK vs your RTK results.
 
-# Structure from Motion
+# [Structure from Motion](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Photogrammetry-and-Structure-from-Motion-(SfM))
 ## Level 1
 * Listen to Dr. Pingel's lectures on Structure from Motion photogrammetry.
 * Install Drone2Map
