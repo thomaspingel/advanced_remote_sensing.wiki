@@ -29,3 +29,22 @@
 ## Level 4
 * Set up a tripod over a service cover with an Emlid set to record for at least 15 minutes.  While doing so, collect a sample of 10 service covers in RTK mode using a second "rover" Emlid.  When done, pull the logs from the Emlids, and send the "base" log to OPUS for processing.  Use the OPUS response to get the position of the "base" service cover, and then use that coordinate with PPK to re-estimate the positions of your 10 service covers.  Compare the results of the OPUS PPK vs your RTK results.
 
+# Structure from Motion
+## Level 1
+* Listen to Dr. Pingel's lectures on Structure from Motion photogrammetry.
+* Install Drone2Map
+* Install WebODM
+* Run the images for Pix4D's Quarry dataset in Drone2Map using 3D settings.  Be sure to set options to export the 3D model SLPK and OBJ. Load orthophotos and 3D models into ArcGIS Pro.
+
+## Level 2 
+* Run the images for Pix4D's Quarry dataset in WebODM using 3D Model settings.  Inspect using the native interface.
+* If you have access to Pix4DMapper or Pix4DMatic, run the images for Pix4D's Quarry dataset in that software.  
+* Use two of RoomPlan, Scaniverse, SiteScape, 3D Scanner, Polycam, RealityScan, or Pix4Dcatch to capture a scene.
+* Inspect the output of SfM software (point clouds AND models) using CloudCompare.
+* Complete [Web Course on ArcGIS Drone2Map Basics](https://www.esri.com/training/catalog/64230211c03c5310fbd869dc/arcgis-drone2map-basics/?srsltid=AfmBOopJmbefGbbFzSAi2p_Yb2N5FcLTRS1h1iRpxMSntH5f9vOeqFZu).
+* Download three more [sample NEIL datasets](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Photogrammetry-and-Structure-from-Motion-(SfM)#sample-datasets) and reconstruct them.  Some of these are difficult and will not reconstruct easily.  This is normal!  These datasets will push you to work through common problems in reconstruction.  Show each reconstruction to Dr. Pingel before proceeding to the next.
+* Reconstruct the Old Johnson dataset in a software of your choice using GCPs that you collect with the RTK GPS.
+* Use a GoPro on a pole to capture a few hundred images of a small place of interest using pole photogrammetry techniques (camera oriented down, but don't get your feet).  Run these through Drone2Map, WebODM, or Pix4D Mapper or Matic.
+
+# Level 3
+* TBA, but this will involve original data collection, RTK/PPK correction, and GCP use.
