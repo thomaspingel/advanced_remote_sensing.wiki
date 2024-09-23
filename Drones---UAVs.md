@@ -36,7 +36,7 @@ A small, sub 250 gram drone useful for pilot development and FPV flying.  It can
 ## Other Controls
 * Mode button toggles Normal and Sport modes.
 * Shutter button: press once to take a photo, hold down to take video.  Press again to stop.
-* FN dial controls camera settings, viewable in goggles.
+* FN dial controls camera settings, viewable in goggles.  Press and hold to save setting.
 
 
 ## Resources
