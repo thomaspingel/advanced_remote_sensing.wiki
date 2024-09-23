@@ -7,8 +7,8 @@ Structure from Motion (SfM) is the process of taking sequential images, usually 
 
 ### Software Overview
 * Binghamton has a license for Drone2Map, so students are encouraged to use it for SfM.
-* We have historically used Pix4Dmapper for most of our processing.  Pix4D has other products, including Pix4DMatic, Pix4Dcloud, Pix4Dcapture for drone flight planning, and Pix4Dcatch for smartphone/tablet capture.
 * WebODM is a good, open-source SfM product.
+* We have historically used Pix4Dmapper for most of our processing.  Pix4D has other products, including Pix4DMatic, Pix4Dcloud, Pix4Dcapture for drone flight planning, and Pix4Dcatch for smartphone/tablet capture.
 * [RealityCapture](https://www.capturingreality.com/) is owned by Epic Games.  Use these [tutorials to get started](https://www.capturingreality.com/RealityCapture-Tutorials). 
 * [A full list of software is below](https://github.com/thomaspingel/neil/wiki/Photogrammetry-and-Structure-from-Motion-(SfM)#sfm-software).
 
