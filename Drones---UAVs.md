@@ -16,7 +16,7 @@ The Beta FPV Cetus Pro is a small drone we use for indoor flight training.  It i
 # DJI Avata
 A small, sub 250 gram drone useful for pilot development and FPV flying.  It cannot be used to fly between waypoints.
 
-<img src="https://github.com/user-attachments/assets/fbdb9773-bd44-4047-8bd5-3d320225c3ca" width="400">
+<img src="https://github.com/user-attachments/assets/fbdb9773-bd44-4047-8bd5-3d320225c3ca" width="800">
 
 ## Preparing to fly
 * Download and install DJI Fly.  You'll need a DJI login (free).
