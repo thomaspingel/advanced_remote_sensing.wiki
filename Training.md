@@ -46,5 +46,10 @@
 * Reconstruct the Old Johnson dataset in a software of your choice using GCPs that you collect with the RTK GPS.
 * Use a GoPro on a pole to capture a few hundred images of a small place of interest using pole photogrammetry techniques (camera oriented down, but don't get your feet).  Run these through Drone2Map, WebODM, or Pix4D Mapper or Matic.
 
-# Level 3
+## Level 3
 * TBA, but this will involve original data collection, RTK/PPK correction, and GCP use.
+
+# UAV Piloting / Drone Flying
+## Level 1
+* Practice flying the Beta INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs) 
+* Practice flying the DJI Avata INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs) 
