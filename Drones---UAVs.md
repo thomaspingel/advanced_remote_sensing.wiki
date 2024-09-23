@@ -30,7 +30,7 @@ A small, sub 250 gram drone useful for pilot development and FPV flying.  It can
 * Plug your phone to the goggles and start DJI Fly.
 * In order, turn on the controller, goggles, then drone.  Always be sure to turn on your controller before your drone!
 * Press the "lock" button two times to arm.  Long-press to take off to a height of 1.2 meters.  Long press again to land.
-* Pressing the Lock button once in flight freezes it in position; press again to release. Tilting the controller rotates the craft.  Trigger moves forward and back.  Joystick moves up and down, and left and right. Tilting forward back moves the camera gimbal up and down. Press and hold Mode button to initiate RTH.  If landing from altitude, use joystick to adjust position if needed.
+* Pressing the Lock button once in flight freezes it in position; press again to release. Tilting the controller rotates the craft.  Trigger moves forward and back.  Joystick moves up and down, and left and right. Tilting forward in flight moves the drone up or down.  It can also move the camera gimbal up and down. Press and hold Mode button to initiate RTH.  If landing from altitude, use joystick to adjust position if needed.
 
 
 ## Other Controls
