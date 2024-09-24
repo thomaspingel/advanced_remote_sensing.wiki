@@ -18,7 +18,7 @@
 * Watch videos on [GPS / GNSS](https://www.youtube.com/watch?v=ldusExdni0A), [RTK GPS](https://www.youtube.com/watch?v=ieearzWTCZw), and [PPK GPS](https://www.youtube.com/watch?v=JDxMqNxmPUU).
 * Read the wiki page on [RTK and PPK GNSS](https://github.com/thomaspingel/advanced_remote_sensing/wiki/RTK-and-PPK-GNSS).
 * Our RTK GPS systems are made by Emlid, and they have a [quickstart guide](https://docs.emlid.com/reachrs/rtk-quickstart/) for you to read and [several YouTube videos](https://www.youtube.com/@Emlid/playlists).  E38 Survey Solutions sells Emlids, and they have a [great set of videos](https://www.youtube.com/@e38surveysolutions59/videos), too - watch at least 1 of these.  
-* Run [some sample data](https://drive.google.com/file/d/1YrHJKorDNzNhBFVScYBv5g0emNUlnb2j/view?usp=sharing) provided by Dr. Pingel. [[video walkthrough](https://youtu.be/dG3tnjht7i0)]
+* Run [some sample data](https://drive.google.com/file/d/1vVV3xy0KyI-Faae6x-TpT-vhr4oH679t/view?usp=drive_link) provided by Dr. Pingel. [[video walkthrough](https://youtu.be/dG3tnjht7i0)]
 * Take the Quiz
 ## Level 2
 * With the [RTK GPS Collection and Processing](https://github.com/thomaspingel/neil/wiki/RTK-GPS-Collection-and-Processing) as your guide, collect your first points using RTK.  Take the GPS and survey pole out to capture the location of several service covers around the Old Johnson area.  Make sure you are receiving RTK corrections and you are collecting in FIX mode.  Dr. Pingel or someone already trained will take you for your first collection.  Save your points as a shapefile and/or CSV and email to Dr. Pingel for review (tpingel@binghamton.edu).  Go over the results with Dr. Pingel.
