@@ -1,6 +1,6 @@
 Terrestrial photogrammetry is a powerful tool to image small locations at sub-centimeter resolutions.  A variety of apps are available for scanning.  Mounting a camera (smartphone, GoPro or similar) to a pole allows the camera to be held several meters above the ground and can improve results, as does the use of a gimbal.  With the use of a dedicated camera such as a GoPro, regular off-the-shelf SfM techniques can be used for reconstruction (often with much better results), though somewhat more expertise is needed than with a typical ~100m drone scan.
 
-Dr. Pingel's lecture from Advanced Remote Sensing on Terrestrial and Pole Photogrammetry is [here](https://youtu.be/lX7W9WE9eY8)
+Dr. Pingel's lecture from Advanced Remote Sensing on Terrestrial and Pole Photogrammetry is [here](https://youtu.be/lX7W9WE9eY8).
 
 <img src="https://github.com/user-attachments/assets/6e9cbd7c-1111-4560-9e5b-6f1fdd9e32a1" height="500">
 <BR clear="all">
@@ -21,6 +21,8 @@ Pix4Dcatch ([Android](https://play.google.com/store/apps/details?id=com.pix4dcat
 Pole photogrammetry, a specialized technique of Structure from Motion (SfM), involves capturing images from an elevated camera mounted on a pole to create 3D models of objects or landscapes. By positioning the camera at different angles and heights, the method allows for more comprehensive coverage of hard-to-reach areas, such as roofs or archaeological sites. Using SfM algorithms, these multiple overlapping images are processed to reconstruct a detailed 3D model by identifying common points between them and calculating their spatial relationships. This approach offers an efficient and accessible way to conduct surveys in situations where drones or scaffolding might not be practical.
 
 AKA: Photogrammetry on a Stick, Near-Surface Photogrammetry, Terrestrial Structure from Motion, ULAPh (Ultra Low Altitude Photogrammetry), PAP (Pole Aerial Photography)
+
+A sample dataset for Owens Park in Blacksburg, VA is [here](https://drive.google.com/file/d/1QkjoPMxaVoGuWH_kn0bkx-4cc5G8fL0q/view?usp=sharing).
 
 ## Collection Protocol
 * Make sure camera batteries are fully charged and the date and time on the camera are set.  Make sure the SD card is inserted and has enough space for your project.
