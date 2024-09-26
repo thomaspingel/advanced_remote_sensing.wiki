@@ -1,9 +1,14 @@
-<img src="https://github.com/user-attachments/assets/6e9cbd7c-1111-4560-9e5b-6f1fdd9e32a1" height="500">
-<BR clear="all">
+Terrestrial photogrammetry is a powerful tool to image small locations at sub-centimeter resolutions.  A variety of apps are available for scanning.  Mounting a camera (smartphone, GoPro or similar) to a pole allows the camera to be held several meters above the ground and can improve results, as does the use of a gimbal.  With the use of a dedicate camera such as a GoPro, regular off-the-shelf SfM techniques can be used for reconstruction (often with much better results), though somewhat more expertise is needed than with a typical ~100m drone scan.
+
 Dr. Pingel's lecture from Advanced Remote Sensing on Terrestrial and Pole Photogrammetry is here: https://youtu.be/lX7W9WE9eY8
 
+<img src="https://github.com/user-attachments/assets/6e9cbd7c-1111-4560-9e5b-6f1fdd9e32a1" height="500">
+<BR clear="all">
+NEIL Alumna Johanna Arredondo using pole photogrammetry to collect trail data in Joshua Tree National Park.
+
+
 # Scanning Apps
-[Polycam](https://80.lv/articles/polycam-releases-an-updated-version-of-its-lidar-powered-scanning-app/), [Sitescape](https://www.sitescape.ai/), [RoomPlan](https://www.roadtovr.com/apple-roomplan-ar-mapping), [Scaniverse](https://scaniverse.com/), [3DScanner](https://apps.apple.com/us/app/3d-scanner-app/id1419913995) and [RealityScan](https://www.capturingreality.com/introducing-realityscan) are 3D scanning apps for Android, iPhone or both.  In the past, SiteScape has been most highly rated in our lab, although we're currently evaluating these for quality.  At one time, all of these were free although it's unclear what the current state is.  Most of these are best used to capture relatively small features (tens of meters).  
+[Polycam](https://80.lv/articles/polycam-releases-an-updated-version-of-its-lidar-powered-scanning-app/), [Sitescape](https://www.sitescape.ai/), [RoomPlan](https://www.roadtovr.com/apple-roomplan-ar-mapping), [Scaniverse](https://scaniverse.com/), [3DScanner](https://apps.apple.com/us/app/3d-scanner-app/id1419913995) and [RealityScan](https://www.capturingreality.com/introducing-realityscan) are 3D scanning apps for Android, iPhone or both.  In the past, SiteScape has been most highly rated in our lab, although we're currently evaluating these for quality.  Newer NeRF-based approaches like luma.ai have a similar collection type and use SfM for partial reconstruction.  At one time, all of these were free although it's unclear what the current state is.  Most of these are best used to capture relatively small features (tens of meters).  
 
 Starting with the iPhone 12 Pro and iPad of that year, a small, 64x64 lidar array was included. This has provided a number of opportunities for Indoor Mapping and Structure from Motion reconstruction. In general, it seems that the "heavy lifting" of reconstruction is done through SfM, with the lidar providing context. [Rami Tamimi showed that use of a gimbal](https://www.youtube.com/watch?v=faYZdcYsVUU) improves reconstruction over large areas.
 
