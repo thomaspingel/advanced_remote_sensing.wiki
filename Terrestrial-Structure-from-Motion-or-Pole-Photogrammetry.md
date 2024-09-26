@@ -31,7 +31,7 @@ AKA: Photogrammetry on a Stick, Near-Surface Photogrammetry, Terrestrial Structu
 * https://community.pix4d.com/t/gopro-on-a-pole/6942
 
 ## Academic References
-* Arredondo. 2023. [A comparative study of terrestrial photogrammetry and traditional X in trail conditions in Joshua Tree National Park](https://drive.google.com/file/d/198sClUtbGWT02ui32A2UOvgiPo-jXnXt/view?usp=sharing).
+* Arredondo. 2023. [A comparative study of terrestrial photogrammetry and traditional transect methods for monitoring trail conditions in Joshua Tree National Park](https://drive.google.com/file/d/198sClUtbGWT02ui32A2UOvgiPo-jXnXt/view?usp=sharing).
 * Balaguer-Puig et al. 2017. [Estimation of small-scale soil erosion in laboratory experiments with Structure from Motion photogrammetry](https://doi.org/10.1016/j.geomorph.2017.04.035).
 * Campbell et al. 2018. [Using Near-Surface Photogrammetry Assessment of Surface Roughness (NSPAS) to assess the effectiveness of erosion control treatments applied to slope forming materials from a mine site in West Africa](https://www.sciencedirect.com/science/article/pii/S0169555X18303246?casa_token=j_6vyL06kIIAAAAA:FSdzDk28fNTv5WAF-MdOhBZvxXikbB-RQQPsQD_PbMNdb_V8hxIEDd1YBwsLv_pGuYMKfed6c04).
 * Chandler and Buckley. 2016. [Structure from motion (SFM) photogrammetry vs terrestrial laser scanning](https://repository.lboro.ac.uk/articles/Structure_from_motion_SFM_photogrammetry_vs_terrestrial_laser_scanning/9457565/files/17080862.pdf).
