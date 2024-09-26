@@ -8,6 +8,9 @@ Starting with the iPhone 12 Pro and iPad of that year, a small, 64x64 lidar arra
 
 Pix4Dcatch ([Android](https://play.google.com/store/apps/details?id=com.pix4dcatch&hl=en_US), [iPhone](https://apps.apple.com/us/app/pix4dcatch-3d-scanner/id1511483044), and [Pix4Dcatch 2.0](https://www.pix4d.com/blog/PIX4Dcatch-2-0/)) is similar, but has the added benefit of not only being able to process data in the cloud, but of downloading full featured models, and even exporting models to run locally on Pix4DMatic.
 
+## Academic References
+* Luetzenburg et al. 2021. [Evaluation of the Apple iPhone 12 Pro LiDAR for an Application in Geosciences](https://www.nature.com/articles/s41598-021-01763-9.pdf).
+
 # Pole Photogrammetry
 Pole photogrammetry, a specialized technique of Structure from Motion (SfM), involves capturing images from an elevated camera mounted on a pole to create 3D models of objects or landscapes. By positioning the camera at different angles and heights, the method allows for more comprehensive coverage of hard-to-reach areas, such as roofs or archaeological sites. Using SfM algorithms, these multiple overlapping images are processed to reconstruct a detailed 3D model by identifying common points between them and calculating their spatial relationships. This approach offers an efficient and accessible way to conduct surveys in situations where drones or scaffolding might not be practical.
 
@@ -23,3 +26,18 @@ AKA: Photogrammetry on a Stick, Near-Surface Photogrammetry, Terrestrial Structu
 * If the area to be modeled is small (< 10 m) relative to GPS error (2-4 m, for GoPro GPS), the scene may not reconstruct at the correct scale and may be tilted.  In this case, having an object of known size to correct the scale in post processing is helpful.  It may be easier to delete the georeferencing information before running the model in Pix4D, as these incorrect estimates could confuse the reconstruction algorithm.
 * Over larger areas (e.g, Jack's beach project), drift in the reconstruction may make continuous alignment over the set of images difficult.  MTPs can be used in post to fix these, but using an RTK GPS or multiple (6-12), pre-surveyed *and present in images* ground control points (GCPs) will help image reconstruction.
 
+## Web Resources
+* https://community.pix4d.com/t/gopro-on-a-pole/6942
+
+## Academic References
+* Balaguer-Puig et al. 2017. [Estimation of small-scale soil erosion in laboratory experiments with Structure from Motion photogrammetry](https://doi.org/10.1016/j.geomorph.2017.04.035).
+* Campbell et al. 2018. [Using Near-Surface Photogrammetry Assessment of Surface Roughness (NSPAS) to assess the effectiveness of erosion control treatments applied to slope forming materials from a mine site in West Africa](https://www.sciencedirect.com/science/article/pii/S0169555X18303246?casa_token=j_6vyL06kIIAAAAA:FSdzDk28fNTv5WAF-MdOhBZvxXikbB-RQQPsQD_PbMNdb_V8hxIEDd1YBwsLv_pGuYMKfed6c04).
+* Chandler and Buckley. 2016. [Structure from motion (SFM) photogrammetry vs terrestrial laser scanning](https://repository.lboro.ac.uk/articles/Structure_from_motion_SFM_photogrammetry_vs_terrestrial_laser_scanning/9457565/files/17080862.pdf).
+* Del Pozo et al. 2020. [Novel Pole Photogrammetric System for Low-Cost Documentation of Archaeological Sites: The Case Study of “Cueva Pintada”](https://www.mdpi.com/2072-4292/12/16/2644).
+* Goncalves et al. 2016. [Pole Photogrammetry With an Action Camera for Fast and Accurate Surface Mapping](https://www.researchgate.net/profile/Jose-Goncalves-13/publication/307530594_POLE_PHOTOGRAMMETRY_WITH_AN_ACTION_CAMERA_FOR_FAST_AND_ACCURATE_SURFACE_MAPPING/links/5829a45008ae5095447346a7/POLE-PHOTOGRAMMETRY-WITH-AN-ACTION-CAMERA-FOR-FAST-AND-ACCURATE-SURFACE-MAPPING.pdf).
+* Kopysc. 2020. [The use of aerial lidar and structure from motion (SfM) photogrammetry data in analyzing the microtopographic changes on hiking trails on the example of Kielce (Poland)](http://cjees.ro/viewTopic.php?topicId=872).
+* Marteau et al. 2016. [Application of Structure‐from‐Motion photogrammetry to river restoration](https://onlinelibrary.wiley.com/doi/full/10.1002/esp.4086?casa_token=Bpm5ORjPnE4AAAAA%3AOoFikMFLThLFtFP-9Eg2LRDB3r0kiALpXIJq1pyJioEwVopO9Xh59bDid4JQfLU9Jq9EMJpNYRJVkyQ). #GoPro
+* Wang and Watanabe. 2019. [Impact of Recreational Activities on an Unmanaged Alpine Campsite: The Case of Kuro-Dake Campsite, Daisetsuzan National Park, Japan](https://doi.org/10.3390/environments6030034).
+* Wessling et al. 2013. [Structure from Motion for Systematic Single Surface Documentation of Archaeological Excavations](https://i.publiclab.org/system/images/photos/000/009/563/original/Weßling_2014.pdf)
+* Wi et al. 2017. [Combining Structure from Motion and close-range stereo photogrammetry to obtain scaled gravel bar DEMs](https://www.tandfonline.com/doi/abs/10.1080/01431161.2018.1530809?journalCode=tres20). #GoPro
+* Zehner et al. 2020. [Differences between terrestrial and airborne SFM and MVS photogrammetry applied for change detection within a sinkhole in Thuringia, Germany](http://eprints.bice.rm.cnr.it/20667/1/Proceedings_Geomorphometry_2020_compressed.pdf#page=211).
