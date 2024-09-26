@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/6e9cbd7c-1111-4560-9e5b-6f1fdd9e32a1" height="400">
+<img src="https://github.com/user-attachments/assets/6e9cbd7c-1111-4560-9e5b-6f1fdd9e32a1" height="500">
 <BR clear="all">
 Dr. Pingel's lecture from Advanced Remote Sensing on Terrestrial and Pole Photogrammetry is here: https://youtu.be/lX7W9WE9eY8
 
