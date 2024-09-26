@@ -4,7 +4,8 @@ The Beta FPV Cetus Pro is a small drone we use for indoor flight training.  It i
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/c620abba-3262-4b55-b791-02e285e0b7d2">
 
 <img src="https://github.com/user-attachments/assets/19518c29-dca2-4656-888e-e26f43d5e7a4" width="600">
-Beta FPV Controller ([Mode 2](https://drones.stackexchange.com/questions/186/what-are-modes-of-a-transmitter-controller) style)
+<BR clear="all">
+
 
 ## Getting Started
 * This drone is for INDOOR USE only.  It CAN fly outside, but is easily lost.
@@ -14,7 +15,9 @@ Beta FPV Controller ([Mode 2](https://drones.stackexchange.com/questions/186/wha
 * Speed: Speed is controlled with the 3-position "SC" switch. Down is slow, up is fast.
 
 ## Battery charging
-* Batteries are small 1S, single-cell, nominally 3.3 volts per cell.  They charge via a USB-C charger
+* Batteries are small 1S, single-cell, nominally 3.3 volts per cell.  They charge via a USB-C charger.
+* Place used batteries in the used controller until they can be charged. 
+* Charging batteries should not be left unattended.
 
 ## Resources
 * Controller setup and calibration: https://youtu.be/UBjvndOpHzQ
