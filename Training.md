@@ -56,7 +56,7 @@
 * Run the sample pole photogrammetry dataset for Owens Park using Pix4DMapper or other SfM software. Pix4DMapper strongly recommended.
 * Use a GoPro on a pole to capture a few hundred images of a small place of interest using pole photogrammetry techniques (camera oriented down, but don't get your feet).  Run these through Drone2Map, WebODM, or Pix4D Mapper or Matic.  Pix4DMapper is strongly recommended.
 
-# UAV Piloting / Drone Flying
+# [UAV Piloting / Drone Flying](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs)
 ## Level 1
 * Practice flying the [Beta FPV](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#beta-fpv) INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs) 
 * Practice flying the [DJI Avata](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#dji-avata) INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs) 
