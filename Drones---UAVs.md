@@ -25,6 +25,7 @@ The Beta FPV Cetus Pro is a small drone we use for indoor flight training.  It i
 
 ## Resources
 * Controller setup and calibration: https://youtu.be/UBjvndOpHzQ
+    * Long press Setup button on the back to enter calibration mode.  Set throttle to middle and press setup again.  Rotate the sticks several times through their maximum travel.  Center the throttle and press setup again to save.  Power off and back on.
 * Manuals: https://support.betafpv.com/hc/en-us/articles/900007036063-Manual-for-Cetus-FPV-Kit
 
 # DJI Avata
