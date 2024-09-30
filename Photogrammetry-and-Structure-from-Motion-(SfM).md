@@ -19,13 +19,13 @@ Esri's Drone2Map is a powerful software application designed to transform raw dr
 WebODM (Web OpenDroneMap) is an open-source software platform designed for processing aerial imagery captured by drones into maps, 3D models, and other geographic data. It allows users to upload drone photos, which are then processed using photogrammetry techniques to generate orthophotos, point clouds, digital surface models (DSM), and 3D meshes. The platform is accessible via a web interface, making it user-friendly and easy to integrate into various workflows, whether for agriculture, construction, environmental monitoring, or other industries. WebODM also supports various plugins and integrates well with other GIS software, offering a flexible, scalable solution for drone-based mapping projects.  
 
 
-### Getting Started with Pix4D
+# Getting Started with Pix4D
 * We generally use [Pix4D](https://www.pix4d.com/) in the lab for reconstructions.  Other popular options are [Agisoft](https://www.agisoft.com/) and [OpenDroneMap](https://www.opendronemap.org/).  We've recently begun experimenting with [RealityCapture](https://www.capturingreality.com/) and nFrames' [SURE](https://www.nframes.com/), both of which will additionally fuse photogrammetry with lidar.  A complete list of software is given below.
 * Pix4D is available for [download as a trial](https://support.pix4d.com/hc/en-us/articles/202557299-Software-Download-and-Installation), but is also installed on all lab machines and in the Wallace 101 lab.  Since Pix4D is a [resource-intensive application](https://support.pix4d.com/hc/en-us/articles/115003928846-Hardware-case-study), you'll generally want to have a good multi-core processor, at least 32 GB of RAM, and an Nvidia graphics card. The trial is fully featured and lasts for two weeks.  Otherwise, you'll need a Pix4D account.  CNRE hosts a license (to which NEIL contributes), and has a login and password, but this can't be shared with students directly for security reasons.
 * Pix4D has a number of [excellent sample datasets](https://support.pix4d.com/hc/en-us/articles/360000235126-Example-projects-real-photogrammetry-data) and tutorials for getting started available on YouTube.  [This playlist for learning Pix4D Desktop is a good place to start](https://youtube.com/playlist?list=PL8ZbncaV3f_anQs_DoyKUxmNDApxM0HT8).
 * As a first project, use Pix4D to make a reconstruction of a sample dataset like the [quarry](https://drive.google.com/file/d/1CukEaP98Ffv9zo2cmrosG0t-D0ADxRK3/view?usp=sharing) or [a house outside of Blacksburg](https://drive.google.com/file/d/18rz1KrGvHo-Flht7bgjHPFzQVJpXg9LB/view?usp=sharing). Open and visualize the point cloud in CloudCompare, the mesh in one of the Windows 3D viewers, and the orthophoto in ArcGIS. Watch these video tutorials to help you along: [[Part 1](https://www.youtube.com/watch?v=uwJp8ki4ZtM)] [[Part 2](https://youtu.be/e9MdFc8KwWY)] [[Part 3](https://youtu.be/2LE40eA-AVo)]. 
 
-### Sample Datasets
+# Sample Datasets
 | Dataset | # | Size | Vehicle | Description |
 | ------- | - | ---- | ------- | ----------- |
 | [Pix4D Quarry](https://drive.google.com/file/d/1QqWcg7ku7ZWLh7omzIKvE4ts3dPco3CU/view?usp=sharing) | 127 | 0.5 GB | Pix4D | A sample dataset provided by Pix4D for demonstrations and benchmarking. |
@@ -41,10 +41,10 @@ WebODM (Web OpenDroneMap) is an open-source software platform designed for proce
 | [GoPro 11 Dataset](https://drive.google.com/file/d/1mfqo7HLjRqrMHHL0Wji3N32Q6_EtPYMa/view?usp=sharing) | 111 | 600 MB | GoPro 11 | Single grid nadir |
 | [Multispectral Dataset](https://www.webpages.uidaho.edu/vakanski/Multispectral_Images_Dataset.html) | | | Parrot Sequoia | U of Idaho |
  
-### Bad Camera Models
+# Bad Camera Models
 * Many Pix4D camera models are bad, and we've compiled a list of corrected models and a calibration procedure [here](https://github.com/thomaspingel/neil/wiki/Camera-Calibration).
 
-### Pix4D Settings
+# Pix4D Settings
 * There really isn't a single group of settings that will work in all cases.  Pix4D has templates for Mapping and Modeling that are often good starts.  You can also create your own.
 * We've found that for many application, the **3D Models** template works best for Step 1, but with Geometrically Verified Matching enabled (2nd tab) and Rematching enabled (3rd tab).  An image of these settings [is here](https://github.com/thomaspingel/neil/blob/master/images/pix4d.step1_settings.png).  
 * We've found that the **3D Maps** template works best for Step 2, but with exporting a LAZ file instead of LAS (files merged to one), Classify Point Cloud enabled, Image Scale set to Full, 3D Textured Mesh disabled (unless needed).  An image of these settings [is here](https://github.com/thomaspingel/neil/blob/master/images/pix4d.step2_settings.png).
@@ -53,7 +53,7 @@ WebODM (Web OpenDroneMap) is an open-source software platform designed for proce
 * [This page](https://support.pix4d.com/hc/en-us/articles/360044439272-Densify-PIX4Dmatic) gives a good overview of different settings.  This applies to Pix4Dmatic, which as far as we can tell is mostly just a faster implementation.
 
 
-### Collective Wisdom
+# Collective Wisdom
 * Good data collection is key to an easy reconstruction.  Plan your mission carefully to collect a double-grid if possible, ideally at more than one height and at different camera angles.  Conventional wisdom suggests that putting the camera at slightly off-nadir (10-20 degrees) is preferable. Sources: [1](https://support.pix4d.com/hc/en-us/articles/202557459-Step-1-Before-Starting-a-Project-1-Designing-the-Image-Acquisition-Plan-a-Selecting-the-Image-Acquisition-Plan-Type), [2](https://dronelife.com/2016/03/31/4-steps-making-3d-model-drone/).  People generally recommend to collect data at around noon to minimize shadows and shadow movement, or under overcast conditions.   
 * A good resource when planning collection is the [Drone Mapping Worksheet](https://docs.google.com/spreadsheets/d/1Kzh125hVXvI8DJQuSqGvr_7pEc6wVBKl/edit?usp=sharing&ouid=101980480072324211985&rtpof=true&sd=true) by Nathan Eick, often posted to the [Drone Mapping Group on Facebook](https://www.facebook.com/groups/DroneMappingNation).
 * Plan to collect several Ground Control Points (GCPs) over the study area with RTK GPS.  Either place targets, or collect points in the natural environment.  If the latter, manholes generally make readily identifiable features in the air, but any small, high-contrast, **flat** object can work.  Be sure to take careful notes about the position of the GCP to avoid misidentification later.  A photo with a camera phone makes for a good backup.  If placing target or making marks, make sure this is done prior to image collection.
@@ -67,12 +67,12 @@ WebODM (Web OpenDroneMap) is an open-source software platform designed for proce
      * **For Step 3**, default settings are generally fine, but if using photogrammetry on a stick, you may want to set the resolution to a fixed value rather than use the defaults, as the default GSD value could be under 1 cm.
      * It's kind to turn resources down a few clicks if you're using a shared computer, or if you want your computer to be responsive during the run.
 
-### Troubleshooting
+# Troubleshooting
 * **Doming or curvature** in a reconstruction usually happens when the camera model is wrong, and can be addressed by fixing the camera model, adding GCPs or MTPs, and setting the vertical height accuracy to a precise (low) value.  This is a complex issue and we have a [whole wiki page about this](https://github.com/thomaspingel/neil/wiki/SfM-Doming-or-Curvature-Prevention-and-Correction).
 * **Ghosting** happens when keypoints break into sets of matching images, with the result being several "versions" of the surface.  We've found this is most easily addressed with the addition of Manual Tie Points (MTPs).  A few MTPs spread out over your project as a "check" is often a good idea, even if you're using RTK GPS. When MTPs are useful, you'll notice that the placement of them is difficult - images are poorly registered, so the "suggested" locations of MTPs in yet-unmarked images is often significantly off.  As the reconstruction improves, the suggested locations should be much closer or even exactly on target.  For this reason, you should chose MTP locations in images where you'll be able to 100% correctly identify them in other images.
 [[Video example](https://youtu.be/cglIwXxCydQ)]
 
-### Pix4D Resources
+# Pix4D Resources
 Pix4D has a wide variety of resources to support its use, including a [YouTube Channel](https://www.youtube.com/channel/UCXHBqjCbv1wj_-itfvpVNIA), [excellent documentation](https://support.pix4d.com/hc/en-us/categories/200228639-Desktop), and an [active knowledge base / forum](https://community.pix4d.com/).  Some individual videos and articles we've found useful:
 * [Accurate Georeferencing in Pix4D](https://youtu.be/DxiO4DZHtNA)
 * [Do more GCPs equal more accurate drone maps?](https://www.pix4d.com/blog/GCP-accuracy-drone-maps).
@@ -90,7 +90,7 @@ Selecting-the-Image-Acquisition-Plan-Type)
 * [Designing the Image Acquisition Plan](https://support.pix4d.com/hc/en-us/articles/202557459-Step-1-Before-Starting-a-Project-1-Designing-the-Image-Acquisition-Plan-a-Selecting-the-Image-Acquisition-Plan-Type)
 
 
-### SfM Software
+# SfM Software
 * Historical
      * [Photosynth](https://en.wikipedia.org/wiki/Photosynth) (2006)
 * Commercial
@@ -116,12 +116,12 @@ Selecting-the-Image-Acquisition-Plan-Type)
      * [Python VisualSFM](https://gist.github.com/patriciogonzalezvivo/0cc2d0fb6e9af9040eff)
      * [TeleSculptor](https://telesculptor.org/) and [Examples](https://github.com/Kitware/TeleSculptor/tree/master/examples)
 
-### Non-Academic Articles
+# Non-Academic Articles
 * https://hackaday.com/2022/10/02/in-a-way-3d-scanning-is-over-a-century-old/
 * https://towardsdatascience.com/the-ultimate-guide-to-3d-reconstruction-with-photogrammetry-56155516ddc4
 * Video: [The Chips that See: Rise of the Image Sensor](https://www.youtube.com/watch?v=4dX2IsZDBfg)
 
-### References
+# References
 * Alexiou et al. 2021. [Comparing high accuracy t-lidar and UAV-SfM derived point clouds for geomorphological change detection](https://doi.org/10.3390/ijgi10060367). [[archive](https://drive.google.com/file/d/10yxTGuLdxvuJenbiDPqqjIochsPFbQdV/view?usp=sharing)]
 * Alfio et al. 2021. [Influence of Image TIFF Format and JPEG Compression Level in the Accuracy of the 3D Model and Quality of the Orthophoto in
 UAV Photogrammetry](https://doi.org/10.3390/jimaging6050030).
