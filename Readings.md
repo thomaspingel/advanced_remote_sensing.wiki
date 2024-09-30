@@ -69,3 +69,30 @@ For each reading, provide a summary and feedback (~300 words). In separate, expl
 	* Wessling et al. 2013. [Structure from Motion for Systematic Single Surface Documentation of Archaeological Excavations](https://i.publiclab.org/system/images/photos/000/009/563/original/Weßling_2014.pdf)
 	* Wi et al. 2017. [Combining Structure from Motion and close-range stereo photogrammetry to obtain scaled gravel bar DEMs](https://www.tandfonline.com/doi/abs/10.1080/01431161.2018.1530809?journalCode=tres20). #GoPro
 	* Zehner et al. 2020. [Differences between terrestrial and airborne SFM and MVS photogrammetry applied for change detection within a sinkhole in Thuringia, Germany](http://eprints.bice.rm.cnr.it/20667/1/Proceedings_Geomorphometry_2020_compressed.pdf#page=211).
+
+# Readings 3 - Structure from Motion
+* Background
+	* [The Structure from Motion Pipeline](https://www.youtube.com/watch?v=zIPl895ZV-o)
+	* Stretcha et al. 2014. [The Chillon Project - Aerial / Terrestrial and indoor integration](The Chillon Project - Aerial / Terrestrial and indoor integration).
+* Required
+    * Eltner et al. 2016. [Image-based surface reconstruction in geomorphometry – merits, limits and developments](https://doi.org/10.5194/esurf-4-359-2016). [[archive](https://drive.google.com/file/d/1VREAKhqrwbjsxD13_d6ZCL0r64RDGrcq/view?usp=sharing)]
+    * Zhang et al. 2024. [A Review on Unmanned Aerial Vehicle Remote Sensing: Platforms, Sensors, Data Processing Methods, and Applications](https://doi.org/10.3390/drones7060398).
+* Related
+	* Chirico et al. 2020. [Evaluating Elevation Change Thresholds between Structure-from-Motion DEMs Derived from Historical Aerial Photos and 3DEP LiDAR Data](https://doi.org/10.3390/rs12101625).
+    * Fernandez. 2018. Monitoring snow depth change across a range of landscapes with ephemeral snowpacks using SfM.
+	* Flener et al. 2013. Seamless mapping of river channels at high resolution using mobile lidar and UAV-photography.
+	* Fonstad et al. 2013. [Topographic structure from motion - a new development in photogrammetric measurement](https://drive.google.com/open?id=1HEgXfkwLtDUHyZ-bKSE8qV9TAE6Tx6zD).
+	* Isibue and Pingel. 2020. [Unmanned aerial vehicle based measurement of urban forests](https://doi.org/10.1016/j.ufug.2019.126574).
+    * James et al. 2020. [Mitigating systematic error in topographic models for geomorphic change detection: accuracy, precision and considerations beyond off‐nadir imagery](https://onlinelibrary.wiley.com/doi/full/10.1002/esp.4878).	
+	* Lovitt, Rahmann, and McDermid. 2017. Assessing the value of UAV photogrammetry for characterizing terrain in complex peatlands.
+	* Lucieer, de Jong, and Turner. 2013. Mapping landslide displacements using SfM.
+	* Mancini et al. 2013. Using UAV for high-resolution reconstruction of topography.
+	* Meyer and Skiles. 2019. Assessing the ability of structure from motion to map high resolution snow surface elevations in complex terrain.
+    * Obanawa and Sakanoue. 2021. [Conditions of Aerial Photography to Reduce Doming Effect](https://doi.org/10.1109/IGARSS39084.2020.9324666).
+	* Pingel et al. 2021. [Deriving Land and Water Surface Elevations in the Northeastern Yucatán Peninsula Using PPK GPS and UAV-Based Structure from Motion](https://doi.org/10.1080/23754931.2021.1871937).
+	* Telli et al. 2023. [A Comprehensive Review of Recent Research Trends on Unmanned Aerial Vehicles (UAVs)](https://doi.org/10.3390/drones7060398)
+    * Vautherin et al. 2016. [Photogrammetric accuracy and modeling of rolling shutter cameras](https://www.researchgate.net/profile/Christoph-Strecha/publication/307530935_PHOTOGRAMMETRIC_ACCURACY_AND_MODELING_OF_ROLLING_SHUTTER_CAMERAS/links/5c8bd57c299bf14e7e7e531b/PHOTOGRAMMETRIC-ACCURACY-AND-MODELING-OF-ROLLING-SHUTTER-CAMERAS.pdf).
+	* Wang and Watanabe. 2019. [Impact of Recreational Activities on an Unmanaged Alpine Campsite: The Case of Kuro-Dake Campsite, Daisetsuzan National Park, Japan](https://doi.org/10.3390/environments6030034).
+	* Westoby et al. 2012. [Structure-from-Motion photogrammetry: A low-cost, effective tool for geoscience applications](https://doi.org/10.1016/j.geomorph.2012.08.021). [[archive](https://drive.google.com/file/d/1aAAipVnTYMvrtaoN8sI7N5fsHj7DjRI0/view?usp=sharing)]
+    * Zhao et al. 2024. [TCLC-GS - Tighly coupled lidar-camera gaussian splanning for surrounding autonomous driving scenes](https://arxiv.org/abs/2404.02410).
+    * Zhang et al. 2024. [A Review on Unmanned Aerial Vehicle Remote Sensing: Platforms, Sensors, Data Processing Methods, and Applications](https://doi.org/10.3390/drones7060398).
