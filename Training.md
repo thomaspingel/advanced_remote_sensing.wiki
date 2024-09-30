@@ -34,7 +34,7 @@
 * Listen to Dr. Pingel's lectures on Structure from Motion photogrammetry.
 * Run the images for Pix4D's Quarry dataset in Drone2Map using 3D settings.  Be sure to set options to export the 3D model SLPK and OBJ. Load orthophotos and 3D models into ArcGIS Pro.
 * Run the images for Pix4D's Quarry dataset in WebODM using 3D Model settings.  Inspect using the native interface.
-* Run the images for Pix4D's Quarry dataset in WebODM using 3D Model settings.  Inspect using the native interface.
+* Run the images for Pix4D's Quarry dataset in Pix4DMapper using 3D Model settings.  Inspect using the native interface.
 
 ## Level 2 
 * If you have access to Pix4DMapper or Pix4DMatic, run the images for Pix4D's Quarry dataset in that software.  
@@ -49,6 +49,7 @@
 
 
 # [Terrestrial and Pole Photogrammetry](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Terrestrial-Structure-from-Motion-or-Pole-Photogrammetry)
+## Level 1
 * Complete Level 1 of Structure from Motion
 * Watch [Dr. Pingel's Lecture on Terrestrial and Pole Photogrammetry](https://youtu.be/lX7W9WE9eY8)
 * Use two of RoomPlan, Scaniverse, SiteScape, 3D Scanner, Polycam, RealityScan, or Pix4Dcatch to capture a scene.
