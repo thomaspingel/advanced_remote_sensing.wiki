@@ -1,6 +1,6 @@
 # [TCP/IP](https://github.com/thomaspingel/advanced_remote_sensing/wiki/TCP-IP)
 ## Level 1
-* Watch Pingel's Lecture on TCP/IP for Remote Sensing
+* Watch [Dr. Pingel's Lecture on TCP/IP for Remote Sensing](https://youtu.be/xMle868NktM)
 * Locate your own IP address.
 * Ping a computer to test whether you can talk to it.
 * Locate the IP address of the computer or sensor you need to talk to.
