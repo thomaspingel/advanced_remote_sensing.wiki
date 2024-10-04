@@ -38,7 +38,6 @@
 * Run the images for Pix4D's Quarry dataset in Pix4DMapper using 3D Model settings.  Inspect using the native interface.
 
 ## Level 2 
-* If you have access to Pix4DMapper or Pix4DMatic, run the images for Pix4D's Quarry dataset in that software.  
 * Inspect the output of SfM software (point clouds AND models) using CloudCompare.
 * Complete [Web Course on ArcGIS Drone2Map Basics](https://www.esri.com/training/catalog/64230211c03c5310fbd869dc/arcgis-drone2map-basics/?srsltid=AfmBOopJmbefGbbFzSAi2p_Yb2N5FcLTRS1h1iRpxMSntH5f9vOeqFZu).
 * Download three more [sample NEIL datasets](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Photogrammetry-and-Structure-from-Motion-(SfM)#sample-datasets) and reconstruct them.  Some of these are difficult and will not reconstruct easily.  This is normal!  These datasets will push you to work through common problems in reconstruction.  Show each reconstruction to Dr. Pingel before proceeding to the next.
