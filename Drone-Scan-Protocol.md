@@ -11,8 +11,6 @@ Flying a UAV a serious responsibility. Operators should have an FAA Part 107 Rem
 * Fly under 400 feet above ground level (AGL).  Never fly over people or moving vehicles not participating in the drone operation.  Always keep the drone in visual line of sight.  Do not fly within several miles of an airport.
 * A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  **You must do this if you are planning to fly without direct supervision of a licensed Part 107 pilot.**
 
-  Studen
-
 # Planning
 * Check flight restrictions using [Aloft](https://air.aloft.ai/) online or via an app.
 * Use [SkyVector](https://skyvector.com/?ll=42.21021083771453,-76.07743834803051&chart=301&zoom=3), [VFRMap](https://vfrmap.com/), or [download official sectionals from the FAA](https://www.faa.gov/air_traffic/flight_info/aeronav/productcatalog/vfrcharts/sectional/).
