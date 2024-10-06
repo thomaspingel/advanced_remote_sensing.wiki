@@ -11,12 +11,14 @@ Flying a UAV a serious responsibility. Operators should have an FAA Part 107 Rem
 * Fly under 400 feet above ground level (AGL).  
 * Never fly over people or moving vehicles not participating in the drone operation.  
 * Always keep the drone in visual line of sight.  
-* Do not fly within several miles of an airport.
-* Do not fly at night.
+* Do not fly within several miles of an airport without special permission.
+* Do not fly at night unless you have this endorsement on your Part 107.
 * Never interfere with and avoid any manned aircraft.
-* Drones above .55 lbs (250 grams) must be registered with the FAA.
-* Your drone must have an operating Remote ID.
-* A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  **You must do this if you are planning to fly without direct supervision of a licensed Part 107 pilot.**  Part 107 pilots will (or should) know the nuances to the rules above.
+* Drones above .55 lbs (250 grams) must be registered with the FAA and must have an operating Remote ID.
+* You must have your Part 107 certification and proof of drone registration on your person when flying.
+* To fly on the Binghamton University campus requires special permission from the office of EHS.  Permission takes 5 business days to secure.
+* A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  To operate independently with the supervision of a Part 107 Remote Pilot, you must understand these rules.  You can start [here](https://www.faa.gov/uas/recreational_flyers)
+  **You must do this if you are planning to fly without direct supervision of a licensed Part 107 pilot.**  Part 107 pilots will (or should) know the nuances to the rules above.
 
 # Planning
 * Check flight restrictions using [Aloft](https://air.aloft.ai/) online or via an app.
@@ -24,7 +26,7 @@ Flying a UAV a serious responsibility. Operators should have an FAA Part 107 Rem
 * If operating in restricted airspace, [you'll need to get clearance to fly](https://www.aloft.ai/help/submitting-your-first-laanc-request/#:~:text=Request%20a%20LAANC%20Authorization&text=Drop%20the%20pin%20at%20the,areas%20where%20LAANC%20is%20available.).  You can do this through the Aloft app or [here](https://www.aloft.ai/download/).  
 
 <img src="https://github.com/user-attachments/assets/a9c786aa-3637-4aa9-ba85-ff6369fbbc70">
-A portion of the sectional chart for the Binghamton area.  The Tri-Cities airport has a [thick magenta line indicating that class E airspace **starts at** 700 feet AGL](https://www.dronepilotgroundschool.com/kb/how-do-you-know-when-class-e-airspace-starts-at-700-feet-agl-vs-1200-feet-agl/).  Underneath the class E airspace is Class G or "uncontrolled" airspace.  The magenta line also goes around the busier Binghamton Airport, but the Binghamton Airport also includes a dashed-blue line indicating [Class D airspace](https://pilotinstitute.com/airspace-explained/#class-d-airspace) which extends all the way to the ground.  You would need to establish two-way radio communication with the tower and file a LAANC to fly in this airspace.
+A portion of the sectional chart for the Binghamton area.  The Tri-Cities airport has a [thick magenta line indicating that class E airspace **starts at** 700 feet AGL](https://www.dronepilotgroundschool.com/kb/how-do-you-know-when-class-e-airspace-starts-at-700-feet-agl-vs-1200-feet-agl/).  Underneath the class E airspace is Class G or "uncontrolled" airspace.  The magenta line also goes around the busier Binghamton Airport, but the Binghamton Airport also includes a dashed-blue line indicating [Class D airspace](https://pilotinstitute.com/airspace-explained/#class-d-airspace) which extends all the way to the ground.  You would need to establish two-way radio communication with the tower and file a LAANC to fly in this airspace.  In addition to this, operators near Binghamton University should be aware of the helipad operated near the UHS hospital north of campus and be mindful of helicopter operations in the area.
 
 
 
