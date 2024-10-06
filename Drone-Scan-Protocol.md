@@ -42,8 +42,8 @@ A portion of the sectional chart for the Binghamton area.  The Tri-Cities airpor
     * [RTK GPS](https://github.com/thomaspingel/advanced_remote_sensing/wiki/RTK-and-PPK-GNSS) connects to someone's Hotspot?  It pulls down corrections from an NTRIP server?
     * Weather:
         * What's the expected wind (including gusts), visibility, and temperature?
-        * [Windy.com](https://www.windy.com/37.253/-80.435?33.193,-80.420,5,m:eHgadU5).
-        * [METARs](https://www.aviationweather.gov/metar/data?ids=kbcb&format=decoded&date=&hours=0&taf=on)
+        * [Windy.com](https://www.windy.com/42.089/-75.968?42.074,-75.968,13,m:eHgadU5).
+        * [METARs](https://aviationweather.gov/data/metar/?id=KBGM&hours=0&decoded=yes&include_taf=yes)
 
 
 
@@ -52,20 +52,20 @@ A portion of the sectional chart for the Binghamton area.  The Tri-Cities airpor
 * Batteries
 * Spare Propellers
 * SD Card
-* Take-off Pad
+* Landing Pad
 * A chair?
 
 # Pre-Flight Checklist
-* [Check the wind speed](https://www.windy.com/37.230/-80.414/wind?37.211,-80.414,13,m:eHdadU7).  We avoid flying if sustained wind speed is greater than 8 kts and gusts are greater than 18 kts, but know your limits as a pilot and don't fly out of your comfort zone.  Better to cancel and fly another day than risk your aircraft. Under no circumstances should you fly if the windspeed is greater than 10 kts or gusts are greater than 25 kts.
+* [Check the wind speed](https://www.windy.com/42.088/-75.968/wind?42.065,-75.981,13,m:eHdadU7).  We avoid flying if sustained wind speed is greater than 8 kts and gusts are greater than 18 kts, but know your limits as a pilot and don't fly out of your comfort zone.  Better to cancel and fly another day than risk your aircraft. Under no circumstances should you fly if the windspeed is greater than 10 kts or gusts are greater than 25 kts.
 * Propellers are sound.  No cracks, missing pieces, large dings.
 * Disable flight restriction lock if necessary.
      * When you get to an area where drone unlocking is required, then you point both joysticks down like you are going to arm the drone. Then a message will pop up that you are in a no fly zone, which you can override by putting in the phone number of the device that is attached to the controller and putting the code into the app when you get it.
-* Check RTL height is set correctly.  Recommended: 15 m in drone cage, 50 m outside.  Must be set higher than highest obstacle + safety margin + GPS error.
-* Check maximum height is set correctly.  Recommended: 122 m, but could change based on surroundings and mission requirements.
-* Check balance. Are batteries and payload centered?
+* Check RTL height is set correctly.  Recommended: 50 m outside.  Must be set higher than highest obstacle + safety margin + GPS error.
+* Check maximum height is set correctly.  Recommended: 120 m, but could change based on surroundings and mission requirements.
+* If flying a custom drone, check balance. Are batteries and payload centered?
 
 # Post-Launch Check
-* Quickly put the drone through a quick flight check.  Go to a height of 10 feet and aggressively move forward, back, left, right, up, down.  Does it respond correctly? 
+* Quickly put the drone through a quick flight check.  Go to a height of 15-20 feet and aggressively move forward, back, left, right, up, down, yaw left and right.  Does it respond correctly? 
 
 # Before you leave
 * Inspect the drone for damage or wear to propellers.
