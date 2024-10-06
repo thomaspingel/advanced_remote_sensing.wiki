@@ -19,7 +19,9 @@ Flying a UAV a serious responsibility. Operators should have an FAA Part 107 Rem
 * To fly on the Binghamton University campus [requires special permission from the office of EH&S](https://www.binghamton.edu/operations/policies/policy-419.html).  Permission takes 5 business days to secure.  
 * **A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  To operate independently with the supervision of a Part 107 Remote Pilot, you must understand these rules.  You can start [here](https://www.faa.gov/uas/recreational_flyers) to learn to fly as a recreational pilot.  You must pass the [online TRUST exam](https://www.faa.gov/uas/recreational_fliers/knowledge_test_updates) and carry proof that you have done so.  Students are encouraged to get their official Part 107 Remote Pilot certification.**
 
-# Planning
+# Gathering Data
+
+## Planning
 * Check flight restrictions using [Aloft](https://air.aloft.ai/) online or via an app.
 * Use [SkyVector](https://skyvector.com/?ll=42.21021083771453,-76.07743834803051&chart=301&zoom=3), [VFRMap](https://vfrmap.com/), or [download official sectionals from the FAA](https://www.faa.gov/air_traffic/flight_info/aeronav/productcatalog/vfrcharts/sectional/).
 * If operating in restricted airspace, [you'll need to get clearance to fly](https://www.aloft.ai/help/submitting-your-first-laanc-request/#:~:text=Request%20a%20LAANC%20Authorization&text=Drop%20the%20pin%20at%20the,areas%20where%20LAANC%20is%20available.).  You can do this through the Aloft app or [here](https://www.aloft.ai/download/).  
@@ -31,7 +33,7 @@ A portion of the sectional chart for the Binghamton area.  The Tri-Cities airpor
 
 
 
-# Night Before / Prep
+## Night Before / Prep
 * Check again for firmware upgrades on your drone.
 * DJI drones will not operate if in a restricted airspace.  Disable flight restriction lock if necessary with [DJI's self-unlock website](https://www.dji.com/flysafe/self-unlock).
 * Charge:
@@ -47,7 +49,7 @@ A portion of the sectional chart for the Binghamton area.  The Tri-Cities airpor
 
 
 
-# Packing
+## Packing
 * Your Part 107 card
 * Batteries
 * Spare Propellers
@@ -55,7 +57,7 @@ A portion of the sectional chart for the Binghamton area.  The Tri-Cities airpor
 * Landing Pad
 * A chair?
 
-# Pre-Flight Checklist
+## Pre-Flight Checklist
 * [Check the wind speed](https://www.windy.com/42.088/-75.968/wind?42.065,-75.981,13,m:eHdadU7).  We avoid flying if sustained wind speed is greater than 8 kts and gusts are greater than 18 kts, but know your limits as a pilot and don't fly out of your comfort zone.  Better to cancel and fly another day than risk your aircraft. Under no circumstances should you fly if the windspeed is greater than 10 kts or gusts are greater than 25 kts.
 * Propellers are sound.  No cracks, missing pieces, large dings.
 * Disable flight restriction lock if necessary.
@@ -64,28 +66,31 @@ A portion of the sectional chart for the Binghamton area.  The Tri-Cities airpor
 * Check maximum height is set correctly.  Recommended: 120 m, but could change based on surroundings and mission requirements.
 * If flying a custom drone, check balance. Are batteries and payload centered?
 
-# Post-Launch Check
+## Post-Launch Check
 * Quickly put the drone through a quick flight check.  Go to a height of 15-20 feet and aggressively move forward, back, left, right, up, down, yaw left and right.  Does it respond correctly? 
 
-# Before you leave
+## Before you leave
 * Inspect the drone for damage or wear to propellers.
 * Consider pulling the SD card and inspecting the imagery, particularly if the field location is distance or reflying another day would be difficult.
 * Log all relevant info to the [flight log](https://docs.google.com/spreadsheets/d/1QClPYz6VufAmiqBSvGi6DAKw2SFBNoSjNHqPNwa5lWA/edit?usp=sharing).
 
-# Post Flight
+## Post Flight
 * Charge any used batteries to 65% (storage charge)
 * Pull the imagery and process the data as noted below ASAP after the flight.  Immediately after is best, within 24 hours is good practice.
 
-# Pix4D
-* After the flight, you'll copy the imagery from the drone to the PC.  You'll use one of the PCs in the lab (Maverick or Goose).  
+# Processing the Data
+
+* After the flight, you'll copy the imagery from the drone to the PC.  
 * While you can access images by plugging the drone into the PC via USB, it's better to remove the SD Card, and copy the files over from there.  The micro SD cards can be read in some computers directly, or [via an SD card adapter](https://user-images.githubusercontent.com/4192863/217573858-80aadec2-a3bb-485e-a6a3-adba366900c3.png).
 * [A very quick walkthrough is here](https://drive.google.com/file/d/1VaDLjVKguAYsVs7PI-JjrxUfWhbOoFu4/view?usp=share_link).
-## Project Setup
+
+### Project Setup
 * Set up your folder in d:\projects\pix4d\yyyymmdd_location_drone.  Create two subfolders here, a "data" and "pix4d" subfolder.  Put images into a data/images subfolder.  Use underscores instead of spaces.  If you have multiple flights from the same day, separate these into folders by number (data/images/1,data/images/2,data/images/3, etc.).
      * For example, d:\projects\pix4d\20230208_blacksburgPark_mavic2\data\images.
      * Although your images are likely in subfolders in the SD card, you want to pull them over in a "flattened" directory.  BE SURE YOU ARE COPYING AND NOT MOVING.  It's best to keep everything on the SD Card intact as a backup.
 * Set up your Pix4D project following the prompts.  You'll generally want to make sure that you're using the Mapping Profile.  
      * Save the project to the folder above.  For a name, use the location and an underscore-number if processing different flights separately.  For instance, d:\projects\pix4d\20230208_blacksburgPark_mavic\pix4d\2blacksburgPark_1.p4d, d:\projects\pix4d\20230208_blacksburgPark_mavic\pix4d\2blacksburgPark_2.p4d
+
 ## Project Settings
 * **Select the 3D Mapping profile** - Most of these settings are good.  For an extended discussion of the settings, see [this discussion](https://github.com/thomaspingel/neil/wiki/Photogrammetry-and-Structure-from-Motion-(SfM)#pix4d-settings).
 * Note for intermediate users: Pix4D assumes a WGS84 lat/lon geotag input, an EGM 96 GEOID (i.e., orthometric heights), and will produce WGS84 / UTM output.  THESE MAY ALL BE INCORRECT so you should review these carefully.  We advise to set to ellipsoidal height of 0 for both input images and GCPs, and set the output height to an elevation above the ellipsoid for the site you're working on.  You can estimate this by using the NOAA Geodesy API ([example](https://geodesy.noaa.gov/api/geoid/ght?lat=37.24319371&lon=-80.40814062&model=14)).  The park at Blacksburg at which we often fly has a geoid height of -31.878.  A full discussion of this issue is [here](https://github.com/thomaspingel/neil/wiki/Coordinate-Reference-Systems-(CRS),-Projections,-Datums,-Ellipsoids,-and-Geoids) for more information.  
