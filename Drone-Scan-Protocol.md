@@ -17,7 +17,7 @@ Flying a UAV a serious responsibility. Operators should have an FAA Part 107 Rem
 * Drones above .55 lbs (250 grams) must be registered with the FAA and must have an operating Remote ID.
 * You must have your Part 107 certification and proof of drone registration on your person when flying.
 * To fly on the Binghamton University campus requires special permission from the office of EHS.  Permission takes 5 business days to secure.
-* A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  To operate independently with the supervision of a Part 107 Remote Pilot, you must understand these rules.  You can start [here](https://www.faa.gov/uas/recreational_flyers) to learn to fly as a recreational pilot.  You must pass the [online TRUST exam](https://www.faa.gov/uas/recreational_fliers/knowledge_test_updates) and carry proof that you have done so.  Students are encouraged to get their official Part 107 Remote Pilot certification.
+* **A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  To operate independently with the supervision of a Part 107 Remote Pilot, you must understand these rules.  You can start [here](https://www.faa.gov/uas/recreational_flyers) to learn to fly as a recreational pilot.  You must pass the [online TRUST exam](https://www.faa.gov/uas/recreational_fliers/knowledge_test_updates) and carry proof that you have done so.  Students are encouraged to get their official Part 107 Remote Pilot certification.**
 
 # Planning
 * Check flight restrictions using [Aloft](https://air.aloft.ai/) online or via an app.
