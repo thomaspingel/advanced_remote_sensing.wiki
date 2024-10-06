@@ -20,10 +20,10 @@ Flying a UAV a serious responsibility. Operators should have an FAA Part 107 Rem
 * **A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  To operate independently with the supervision of a Part 107 Remote Pilot, you must understand these rules.  You can start [here](https://www.faa.gov/uas/recreational_flyers) to learn to fly as a recreational pilot.  You must pass the [online TRUST exam](https://www.faa.gov/uas/recreational_fliers/knowledge_test_updates) and carry proof that you have done so.  Students are encouraged to get their official Part 107 Remote Pilot certification.**
 
 # Planning
-* If flying on campus, [apply for a permit](https://www.binghamton.edu/operations/policies/policy-419.html) from the EH&S office.  Permission takes 5 business days.
 * Check flight restrictions using [Aloft](https://air.aloft.ai/) online or via an app.
 * Use [SkyVector](https://skyvector.com/?ll=42.21021083771453,-76.07743834803051&chart=301&zoom=3), [VFRMap](https://vfrmap.com/), or [download official sectionals from the FAA](https://www.faa.gov/air_traffic/flight_info/aeronav/productcatalog/vfrcharts/sectional/).
 * If operating in restricted airspace, [you'll need to get clearance to fly](https://www.aloft.ai/help/submitting-your-first-laanc-request/#:~:text=Request%20a%20LAANC%20Authorization&text=Drop%20the%20pin%20at%20the,areas%20where%20LAANC%20is%20available.).  You can do this through the Aloft app or [here](https://www.aloft.ai/download/).  
+* If flying on the Binghamton University campus, [apply for a permit](https://www.binghamton.edu/operations/policies/policy-419.html) from the EH&S office.  Permission takes 5 business days.
 
 <img src="https://github.com/user-attachments/assets/a9c786aa-3637-4aa9-ba85-ff6369fbbc70">
 A portion of the sectional chart for the Binghamton area.  The Tri-Cities airport has a [thick magenta line indicating that class E airspace **starts at** 700 feet AGL](https://www.dronepilotgroundschool.com/kb/how-do-you-know-when-class-e-airspace-starts-at-700-feet-agl-vs-1200-feet-agl/).  Underneath the class E airspace is Class G or "uncontrolled" airspace.  The magenta line also goes around the busier Binghamton Airport, but the Binghamton Airport also includes a dashed-blue line indicating [Class D airspace](https://pilotinstitute.com/airspace-explained/#class-d-airspace) which extends all the way to the ground.  You would need to establish two-way radio communication with the tower and file a LAANC to fly in this airspace.  In addition to this, operators near Binghamton University should be aware of the helipad operated near the UHS hospital north of campus and be mindful of helicopter operations in the area.
@@ -53,9 +53,7 @@ A portion of the sectional chart for the Binghamton area.  The Tri-Cities airpor
 * Your Part 107 card
 * Batteries
 * Spare Propellers
-* Appropriate cord to connect phone to controller
 * SD Card
-* Gimbal / Camera
 * Take-off Pad
 * A chair?
 
