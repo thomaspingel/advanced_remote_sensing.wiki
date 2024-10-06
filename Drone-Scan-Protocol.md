@@ -8,7 +8,7 @@ We often used drones and cameras to create 3D models of buildings and places.  T
 Flying a UAV a serious responsibility. Operators should have an FAA Part 107 Remote Pilot certification or be someone who is that is ready to take over control of the aircraft.  University students without a Part 107 can still fly for educational and research uses under the rules that govern recreational drone operations ([49 U.S.C. § 44809](https://www.govinfo.gov/content/pkg/USCODE-2020-title49/pdf/USCODE-2020-title49-subtitleVII-partA-subpartiii-chap448-sec44809.pdf)).
 
 # Basic rules
-* Fly under 400 feet above ground level (AGL).  Never fly over people or moving vehicles not participating in the drone operation.  Always keep the drone in visual line of sight.
+* Fly under 400 feet above ground level (AGL).  Never fly over people or moving vehicles not participating in the drone operation.  Always keep the drone in visual line of sight.  Do not fly within several miles of an airport.
 * A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  **You must do this if you are planning to fly without direct supervision of a licensed Part 107 pilot.**
 
   Studen
