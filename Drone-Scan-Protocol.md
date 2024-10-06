@@ -13,6 +13,7 @@ Flying a UAV a serious responsibility. Operators should have an FAA Part 107 Rem
 * Always keep the drone in visual line of sight.  
 * Do not fly within several miles of an airport.
 * Do not fly at night.
+* Never interfere with and avoid any manned aircraft.
 * A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  **You must do this if you are planning to fly without direct supervision of a licensed Part 107 pilot.**  Part 107 pilots will (or should) know the nuances to the rules above.
 
 # Planning
