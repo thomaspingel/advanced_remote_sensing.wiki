@@ -1,16 +1,13 @@
-https://support.pix4d.com/hc/en-us/articles/202557459-Step-1-Before-Starting-a-Project-1-Designing-the-Image-Acquisition-Plan-a-Selecting-the-Image-Acquisition-Plan-Type-PIX4Dmapper
-
 # Learning to scan
 We often used drones and cameras to create 3D models of buildings and places.  This page details the protocol for conducting such a scan.  However, before you can participate in a drone scan, you should be familiar with (if leading the scan) or in the process of becoming familiar with (if assisting) the following topics:
-* [RTK GPS](https://github.com/thomaspingel/neil/wiki/RTK-GPS-Collection-and-Processing) - Which we'll use to establish ground control points (GCPs) used to make sure the scan is accurately geolocated.
-* [Drones](https://github.com/thomaspingel/neil/wiki/Drones-(or-UAV,-UAS)) - So you know the rules of flying and the technology involved
-* [Structure from Motion Photogrammetry](https://github.com/thomaspingel/neil/wiki/Photogrammetry-and-Structure-from-Motion-(SfM)) - So you know the theory and practice behind making a 3D model and orthophoto from a mission.
+* [RTK GPS](https://github.com/thomaspingel/advanced_remote_sensing/wiki/RTK-and-PPK-GNSS) - Which we'll use to establish ground control points (GCPs) used to make sure the scan is accurately geolocated.
+* [Drones](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs) - So you know the rules of flying and the technology involved
+* [Structure from Motion Photogrammetry](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Photogrammetry-and-Structure-from-Motion-(SfM)) - So you know the theory and practice behind making a 3D model and orthophoto from a mission.
 
 # Planning
 * Check flight restrictions using [Aloft](https://air.aloft.ai/) online or via an app.
-    * Older: [B4UFLY](https://www.faa.gov/uas/getting_started/b4ufly), either [on the web](https://b4ufly.aloft.ai/?lat=37.2&long=-80.4) or as an app ([iOS](https://apps.apple.com/us/app/b4ufly/id992427109?ls=1) or [Android](https://play.google.com/store/apps/details?id=gov.faa.b4ufly2&form=MY01SV&OCID=MY01SV)).
 * Use [SkyVector](https://skyvector.com/?ll=13.584056700240437,144.7711029256723&chart=301&zoom=1), [VFRMap](https://vfrmap.com/), or [download official sectionals from the FAA](https://www.faa.gov/air_traffic/flight_info/aeronav/productcatalog/vfrcharts/sectional/).
-* If operating in restricted airspace, [you'll need to get clearance to fly](https://www.aloft.ai/help/submitting-your-first-laanc-request/#:~:text=Request%20a%20LAANC%20Authorization&text=Drop%20the%20pin%20at%20the,areas%20where%20LAANC%20is%20available.).  You can do this through the B4UFLY app or [here](https://www.aloft.ai/download/).  
+* If operating in restricted airspace, [you'll need to get clearance to fly](https://www.aloft.ai/help/submitting-your-first-laanc-request/#:~:text=Request%20a%20LAANC%20Authorization&text=Drop%20the%20pin%20at%20the,areas%20where%20LAANC%20is%20available.).  You can do this through the Aloft app or [here](https://www.aloft.ai/download/).  
 
 
 # Night Before / Prep
