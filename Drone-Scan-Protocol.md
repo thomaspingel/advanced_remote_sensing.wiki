@@ -16,10 +16,11 @@ Flying a UAV a serious responsibility. Operators should have an FAA Part 107 Rem
 * Never interfere with and avoid any manned aircraft.
 * Drones above .55 lbs (250 grams) must be registered with the FAA and must have an operating Remote ID.
 * You must have your Part 107 certification and proof of drone registration on your person when flying.
-* To fly on the Binghamton University campus requires special permission from the office of EHS.  Permission takes 5 business days to secure.
+* To fly on the Binghamton University campus [requires special permission from the office of EH&S](https://www.binghamton.edu/operations/policies/policy-419.html).  Permission takes 5 business days to secure.  
 * **A full discussion of the rules of flying is well-beyond the scope of a small bulleted point list!  It takes a few weeks of study to learn the rules.  To operate independently with the supervision of a Part 107 Remote Pilot, you must understand these rules.  You can start [here](https://www.faa.gov/uas/recreational_flyers) to learn to fly as a recreational pilot.  You must pass the [online TRUST exam](https://www.faa.gov/uas/recreational_fliers/knowledge_test_updates) and carry proof that you have done so.  Students are encouraged to get their official Part 107 Remote Pilot certification.**
 
 # Planning
+* If flying on campus, [apply for a permit](https://www.binghamton.edu/operations/policies/policy-419.html) from the EH&S office.  Permission takes 5 business days.
 * Check flight restrictions using [Aloft](https://air.aloft.ai/) online or via an app.
 * Use [SkyVector](https://skyvector.com/?ll=42.21021083771453,-76.07743834803051&chart=301&zoom=3), [VFRMap](https://vfrmap.com/), or [download official sectionals from the FAA](https://www.faa.gov/air_traffic/flight_info/aeronav/productcatalog/vfrcharts/sectional/).
 * If operating in restricted airspace, [you'll need to get clearance to fly](https://www.aloft.ai/help/submitting-your-first-laanc-request/#:~:text=Request%20a%20LAANC%20Authorization&text=Drop%20the%20pin%20at%20the,areas%20where%20LAANC%20is%20available.).  You can do this through the Aloft app or [here](https://www.aloft.ai/download/).  
