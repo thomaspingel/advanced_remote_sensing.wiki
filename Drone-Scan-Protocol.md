@@ -9,7 +9,8 @@ We often used drones and cameras to create 3D models of buildings and places.  T
 * Use [SkyVector](https://skyvector.com/?ll=42.21021083771453,-76.07743834803051&chart=301&zoom=3), [VFRMap](https://vfrmap.com/), or [download official sectionals from the FAA](https://www.faa.gov/air_traffic/flight_info/aeronav/productcatalog/vfrcharts/sectional/).
 * If operating in restricted airspace, [you'll need to get clearance to fly](https://www.aloft.ai/help/submitting-your-first-laanc-request/#:~:text=Request%20a%20LAANC%20Authorization&text=Drop%20the%20pin%20at%20the,areas%20where%20LAANC%20is%20available.).  You can do this through the Aloft app or [here](https://www.aloft.ai/download/).  
 
-<img src="https://github.com/user-attachments/assets/52fbd11d-4174-4e5c-9ddd-c17169a5e740">
+<img src="https://github.com/user-attachments/assets/a9c786aa-3637-4aa9-ba85-ff6369fbbc70"
+
 
 
 # Night Before / Prep
