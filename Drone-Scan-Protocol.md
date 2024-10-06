@@ -10,7 +10,7 @@ We often used drones and cameras to create 3D models of buildings and places.  T
 * If operating in restricted airspace, [you'll need to get clearance to fly](https://www.aloft.ai/help/submitting-your-first-laanc-request/#:~:text=Request%20a%20LAANC%20Authorization&text=Drop%20the%20pin%20at%20the,areas%20where%20LAANC%20is%20available.).  You can do this through the Aloft app or [here](https://www.aloft.ai/download/).  
 
 <img src="https://github.com/user-attachments/assets/a9c786aa-3637-4aa9-ba85-ff6369fbbc70">
-A portion of the sectional chart for the Binghamton area.  The Tri-Cities airport has a [thick magenta line indicating that class E airspace starts at 700 feet AGL](https://www.dronepilotgroundschool.com/kb/how-do-you-know-when-class-e-airspace-starts-at-700-feet-agl-vs-1200-feet-agl/).
+A portion of the sectional chart for the Binghamton area.  The Tri-Cities airport has a [thick magenta line indicating that class E airspace **starts at** 700 feet AGL](https://www.dronepilotgroundschool.com/kb/how-do-you-know-when-class-e-airspace-starts-at-700-feet-agl-vs-1200-feet-agl/).  Underneath the class E airspace is Class G or "uncontrolled" airspace.  The magenta line also goes around the busier Binghamton Airport, but the Binghamton Airport also includes a dashed-blue line indicating [Class D airspace](https://pilotinstitute.com/airspace-explained/#class-d-airspace) which extends all the way to the ground.  You would need to establish two-way radio communication with the tower and file a LAANC to fly in this airspace.
 
 
 
