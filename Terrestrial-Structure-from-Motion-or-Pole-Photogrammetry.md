@@ -24,7 +24,7 @@ AKA: Photogrammetry on a Stick, Near-Surface Photogrammetry, Terrestrial Structu
 
 ## Sample Datasets
 * A sample dataset for Owens Park in Blacksburg, VA is [here](https://drive.google.com/file/d/1QkjoPMxaVoGuWH_kn0bkx-4cc5G8fL0q/view?usp=sharing).
-* A second set collected by Advanced Remote Sensing students is [here](https://drive.google.com/file/d/1nYzKz94Rw9IohTfLwcb1Pjm88uq0EhrR/view?usp=sharing), along with a [walkthrough for processing in PIX4Dmapper](https://youtu.be/bmukBQf0vXw).  Be sure to use the camera model shown here.
+* A second set collected by Advanced Remote Sensing students is [here](https://drive.google.com/file/d/1nYzKz94Rw9IohTfLwcb1Pjm88uq0EhrR/view?usp=sharing), along with a [walkthrough for processing in PIX4Dmapper](https://youtu.be/bmukBQf0vXw).  Be sure to use the camera model shown [here](https://github.com/thomaspingel/advanced_remote_sensing/blob/main/hero_11.png).
 
 ## Collection Protocol
 * Make sure camera batteries are fully charged and the date and time on the camera are set.  Make sure the SD card is inserted and has enough space for your project.
