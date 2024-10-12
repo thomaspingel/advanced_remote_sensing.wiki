@@ -23,6 +23,7 @@ Pole photogrammetry, a specialized technique of Structure from Motion (SfM), inv
 AKA: Photogrammetry on a Stick, Near-Surface Photogrammetry, Terrestrial Structure from Motion, ULAPh (Ultra Low Altitude Photogrammetry), PAP (Pole Aerial Photography)
 
 A sample dataset for Owens Park in Blacksburg, VA is [here](https://drive.google.com/file/d/1QkjoPMxaVoGuWH_kn0bkx-4cc5G8fL0q/view?usp=sharing).
+A second set collected by Advanced Remote Sensing students is here, along with a [walkthrough for processing in PIX4Dmapper](https://youtu.be/bmukBQf0vXw).
 
 ## Collection Protocol
 * Make sure camera batteries are fully charged and the date and time on the camera are set.  Make sure the SD card is inserted and has enough space for your project.
