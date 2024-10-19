@@ -65,6 +65,13 @@ Controllers should be paired already, but if new controllers are needed you can 
 * [DJI RC Motion 2 - First Use](https://youtu.be/0MjFLYnJKkQ) video tutorial
 * [A Beginner's Guide to DJI Avata](https://support.dji.com/help/content?customId=en-us03400006874&spaceId=34&re=US&lang=en&documentType=artical&paperDocType=paper)
 
+# Autel Evo II V3
+Autel produces small consumer drones commensurate with DJI's Mavic drones.  We use the [Autel Evo II V3](https://www.autelpilot.com/collections/autel-evo-ii-v3) for training, which includes smart controller for mission planning.  The Autel features a 1 inch CMOS imaging sensor, 40 minutes of flight time, 15 km transmission range, and 360° obstacle avoidance.
+## Operation
+* Power on the controller and drone with a single long-press of the power button.
+* Arm the drone by pushing both sticks in and down.
+* The charging hub can charge four batteries and the controller simultaneously.  The LED indicates the charge mode, and the button at the top changes the mode.  Blue is parallel charging mode meaning it will charge the lowest battery first then charge two batteries (at half rate) at a time until both are 100%. When it is green it is in Sequential charging mode which means it will start charging the battery with the highest level first then move to the next one. [[source](https://autelpilots.com/threads/battery-hub-charger-green-blue-indicator.8034/)]
+
 # Academic References
 * Giordan et al. 2018. [Review article: The use of remotely piloted aircraft systems (RPASs) for natural hazards monitoring and management](https://doi.org/10.5194/nhess-18-1079-2018). [[academia.edu](https://www.academia.edu/37707617/Review_article_The_use_of_remotely_piloted_aircraft_systems_RPASs_for_natural_hazards_monitoring_and_management?email_work_card=title)]
 * Isibue and Pingel. 2020. [Unmanned aerial vehicle based measurement of urban forests](https://doi.org/10.1016/j.ufug.2019.126574). [[archive](https://drive.google.com/file/d/180YxPQ3GMDhOd6RI43iV8jxNe2p7NP-n/view?usp=sharing)]
