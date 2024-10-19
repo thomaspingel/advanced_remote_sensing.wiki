@@ -72,5 +72,5 @@
 * Fly two autonomous SfM missions with supervision.
 * Fly three autonomous SfM missions on your own.
 
-# Level 3
+## Level 3
 * Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
