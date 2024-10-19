@@ -29,6 +29,8 @@ WebODM (Web OpenDroneMap) is an open-source software platform designed for proce
 | Dataset | # | Size | Vehicle | Description |
 | ------- | - | ---- | ------- | ----------- |
 | [Pix4D Quarry](https://drive.google.com/file/d/1QqWcg7ku7ZWLh7omzIKvE4ts3dPco3CU/view?usp=sharing) | 127 | 0.5 GB | Pix4D | A sample dataset provided by Pix4D for demonstrations and benchmarking. |
+| [Binghamton East Gym Soccer Field]() | 48 | 815 MB | Autel Evo II Pro V3 | Single grid nadir + GCPs |
+| [Binghamton East Gym Soccer Field](https://drive.google.com/file/d/1JIXiuYrw4BMJHmVtZCOv9NCj_eRfhcJe/view?usp=sharing) | 142 | 855 MB | Mavic 3T | Single grid nadir + GCPs |
 | [Bishop House 1](https://drive.google.com/file/d/1Q8x-kDUGueh_3k_4FZa4IBt23xCkzA1f/view?usp=sharing) | 172 | 2.2 GB | Mavic 2 | A double-grid mission at property near Blacksburg, VA. |
 | [Bishop House 2](https://drive.google.com/file/d/1QF0chbeLDPSEZ_W5UTNZf0k1O3KDbSf7/view?usp=sharing) | 430 | 1.0 GB | Iris+ / GoPro 4 | A double-grid mission flown at a property near Blacksburg, VA.
 | [Capers Island](https://drive.google.com/file/d/1QQe7mUzs5KHoqBFfI58iGDsVibw4bEMr/view?usp=sharing) | 179 | 0.9 GB | Mavic 2 | A single-grid flight over a beach in South Carolina |
@@ -40,8 +42,6 @@ WebODM (Web OpenDroneMap) is an open-source software platform designed for proce
 | [Old Johnson](https://drive.google.com/file/d/16jNiolSDuuThWbjCsHy6L4iDdV0HFs8A/view?usp=sharing) | 668 | 3.81 GB | Mavic 3T | Double grid nadir and 8-point obliques of area around Old Johnson at Binghamton University |
 | [GoPro 11 Dataset](https://drive.google.com/file/d/1mfqo7HLjRqrMHHL0Wji3N32Q6_EtPYMa/view?usp=sharing) | 111 | 600 MB | GoPro 11 | Single grid nadir |
 | [Multispectral Dataset](https://www.webpages.uidaho.edu/vakanski/Multispectral_Images_Dataset.html) | | | Parrot Sequoia | U of Idaho |
-| [Binghamton East Gym Soccer Field]() | 48 | 815 MB | Autel Evo II Pro V3 | Single grid nadir + GCPs |
-| [Binghamton East Gym Soccer Field](https://drive.google.com/file/d/1JIXiuYrw4BMJHmVtZCOv9NCj_eRfhcJe/view?usp=sharing) | 142 | 855 MB | Mavic 3T | Single grid nadir + GCPs |
 
 
 # Bad Camera Models
