@@ -29,11 +29,12 @@ WebODM (Web OpenDroneMap) is an open-source software platform designed for proce
 | Dataset | # | Size | Vehicle | Description |
 | ------- | - | ---- | ------- | ----------- |
 | [Pix4D Quarry](https://drive.google.com/file/d/1QqWcg7ku7ZWLh7omzIKvE4ts3dPco3CU/view?usp=sharing) | 127 | 0.5 GB | Pix4D | A sample dataset provided by Pix4D for demonstrations and benchmarking. |
-| [Binghamton East Gym Soccer Field]() | 48 | 815 MB | Autel Evo II Pro V3 | Single grid nadir + GCPs |
+| [Binghamton East Gym Soccer Field](https://drive.google.com/file/d/1JInY9tMXMDvTQv4jx7xHMOTEFzobBxZ6/view?usp=sharing) | 48 | 815 MB | Autel Evo II Pro V3 | Single grid nadir + GCPs |
 | [Binghamton East Gym Soccer Field](https://drive.google.com/file/d/1JIXiuYrw4BMJHmVtZCOv9NCj_eRfhcJe/view?usp=sharing) | 142 | 855 MB | Mavic 3T | Single grid nadir + GCPs |
 | [Bishop House 1](https://drive.google.com/file/d/1Q8x-kDUGueh_3k_4FZa4IBt23xCkzA1f/view?usp=sharing) | 172 | 2.2 GB | Mavic 2 | A double-grid mission at property near Blacksburg, VA. |
 | [Bishop House 2](https://drive.google.com/file/d/1QF0chbeLDPSEZ_W5UTNZf0k1O3KDbSf7/view?usp=sharing) | 430 | 1.0 GB | Iris+ / GoPro 4 | A double-grid mission flown at a property near Blacksburg, VA.
 | [Capers Island](https://drive.google.com/file/d/1QQe7mUzs5KHoqBFfI58iGDsVibw4bEMr/view?usp=sharing) | 179 | 0.9 GB | Mavic 2 | A single-grid flight over a beach in South Carolina |
+| [Binghamton East Gym Soccer Field - Alana]() | 161| 2.5 GB | Autel Evo II V3 | Double grid + GCPs, 15m vertical error |
 | [Franklin County Tornado](https://drive.google.com/file/d/1QbkeDh0PydK9za9xK-Hs42lHQUuRoVzh/view?usp=sharing) | 123 | 1.2 GB | Mavic 2 | A small section of tornado damage from the Franklin County Tornado (April 2019) |
 | [NIU](https://drive.google.com/file/d/1Qf8Ey_POPJ2lZFTUGBtITEZ5xprm5jPr/view?usp=sharing) | 293 | 0.5 GB | Iris+ / GoPro 4 | A small section of the NIU campus, flown with the Iris+ and GoPro Hero 4 | 116 | 
 | [Old Middle School Tree](https://drive.google.com/file/d/1Qr_Ue82iplE3jCFpD1hLliUFvtkvjvSg/view?usp=sharing) | 116 | 2.0 GB | Mavic 2 | A detailed scan of an oak tree at the old Blacksburg Middle School |
