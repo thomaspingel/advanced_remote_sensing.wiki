@@ -59,5 +59,5 @@
 # 5. [UAV Piloting / Drone Flying](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs)
 ## Level 1
 * 5.1.1 Practice flying the [DJI Avata](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#dji-avata) INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs) OR Practice flying the [Beta FPV](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#beta-fpv) INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs)
-* 5.1.2 Complete the Recreational UAS Safety Test (TRUST).  Credit for this if you have already done this in another class or have your Part 107.
+* 5.1.2 Complete the free FAA [Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) exam that enables you to fly drones recreationally or for research purposes.  Credit for this if you have already done this in another class or have your Part 107.
 * 5.1.3 Fly a supervised autonomous Structure from Motion mission
