@@ -50,7 +50,7 @@
 * With supervision, collect and run 2 more SfM datasets yourself using the Autel Evo II V3.  GCPs are not required.
 
 # Level 4
-*  Fly 10 missions to collect and process your own 3D models using one of the lab drones.  At least seven of these must use RTK GPS to collected ground control points (GCPs).  [The 3D Scanning Protocol is here](https://github.com/thomaspingel/neil/wiki/Drone-Scan-Protocol). 
+*  Fly 10 missions to collect and process your own 3D models.  At least seven of these must use RTK GPS to collected ground control points (GCPs).  [The 3D Scanning Protocol is here](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drone-Scan-Protocol). 
 
 # 4. [Terrestrial and Pole Photogrammetry](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Terrestrial-Structure-from-Motion-or-Pole-Photogrammetry)
 ## Level 1
