@@ -64,3 +64,14 @@ Controllers should be paired already, but if new controllers are needed you can 
 ## Resources
 * [DJI RC Motion 2 - First Use](https://youtu.be/0MjFLYnJKkQ) video tutorial
 * [A Beginner's Guide to DJI Avata](https://support.dji.com/help/content?customId=en-us03400006874&spaceId=34&re=US&lang=en&documentType=artical&paperDocType=paper)
+
+# Academic References
+* Giordan et al. 2018. [Review article: The use of remotely piloted aircraft systems (RPASs) for natural hazards monitoring and management](https://doi.org/10.5194/nhess-18-1079-2018). [[academia.edu](https://www.academia.edu/37707617/Review_article_The_use_of_remotely_piloted_aircraft_systems_RPASs_for_natural_hazards_monitoring_and_management?email_work_card=title)]
+* Isibue and Pingel. 2020. [Unmanned aerial vehicle based measurement of urban forests](https://doi.org/10.1016/j.ufug.2019.126574). [[archive](https://drive.google.com/file/d/180YxPQ3GMDhOd6RI43iV8jxNe2p7NP-n/view?usp=sharing)]
+* Nesbit and Hugenholtz. 2019. [Enhancing UAV-SfM 3D model accuracy in high-relief landscapes by incorporating oblique images](https://doi.org/10.3390/rs11030239). [[archive](https://drive.google.com/file/d/1VHCBe4dS6JahjBSUevftM-vIA4BD_UpN/view?usp=sharing).]
+* Pingel et al. 2021. [Deriving Land and Water Surface Elevations in the Northeastern Yucatán Peninsula Using PPK GPS and UAV-Based Structure from Motion](https://doi.org/10.1080/23754931.2021.1871937). [[archive](https://drive.google.com/file/d/17qeAU4Am-MctLvwdR87KEVSOKidPjYj9/view?usp=sharing)]
+* Prior et al. 2021. [Estimating Floodplain Vegetative Roughness Using Drone-Based Laser Scanning and Structure from Motion Photogrammetry](https://doi.org/10.3390/rs13132616).
+* Rogers et al. 2020. [Comparing the spatial accuracy of DSMs from four unoccupied aerial systems - photogrammetry vs lidar](https://doi.org/10.3390/rs12172806). [[archive](https://drive.google.com/file/d/1Ui0RBRfcc1uH1HWOzlG9OVm8U9Tu2VNj/view?usp=sharing)]
+* Resop, Lehmann, Hession. 2019. [Drone laser scanning for modeling riverscape topography and vegetation - comparison with traditional lidar].
+* Stark et al. 2021. [From consumer to enterprise grade: How the choice of four UAS impacts point cloud quality](https://doi.org/10.1002/esp.5142).
+
