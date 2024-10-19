@@ -40,7 +40,10 @@ WebODM (Web OpenDroneMap) is an open-source software platform designed for proce
 | [Old Johnson](https://drive.google.com/file/d/16jNiolSDuuThWbjCsHy6L4iDdV0HFs8A/view?usp=sharing) | 668 | 3.81 GB | Mavic 3T | Double grid nadir and 8-point obliques of area around Old Johnson at Binghamton University |
 | [GoPro 11 Dataset](https://drive.google.com/file/d/1mfqo7HLjRqrMHHL0Wji3N32Q6_EtPYMa/view?usp=sharing) | 111 | 600 MB | GoPro 11 | Single grid nadir |
 | [Multispectral Dataset](https://www.webpages.uidaho.edu/vakanski/Multispectral_Images_Dataset.html) | | | Parrot Sequoia | U of Idaho |
- 
+| [Binghamton East Gym Soccer Field]() | 48 | 815 MB | Autel Evo II Pro V3 | Single grid nadir + GCPs |
+| [Binghamton East Gym Soccer Field](https://drive.google.com/file/d/1JIXiuYrw4BMJHmVtZCOv9NCj_eRfhcJe/view?usp=sharing) | 142 | 855 MB | Mavic 3T | Single grid nadir + GCPs |
+
+
 # Bad Camera Models
 * Many Pix4D camera models are bad, and we've compiled a list of corrected models and a calibration procedure [here](https://github.com/thomaspingel/neil/wiki/Camera-Calibration).
 
