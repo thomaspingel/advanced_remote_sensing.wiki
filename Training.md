@@ -58,6 +58,13 @@
 
 # 5. [UAV Piloting / Drone Flying](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs)
 ## Level 1
-* 5.1.1 Practice flying the [DJI Avata](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#dji-avata) INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs) OR Practice flying the [Beta FPV](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#beta-fpv) INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs)
+* 5.1.1 Practice flying the [DJI Avata](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#dji-avata) INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs).
 * 5.1.2 Complete the free FAA [Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) exam that enables you to fly drones recreationally or for research purposes ([direct link](https://uavcoach.com/faa-recreational-drone-training/).  Credit for this if you have already done this in another class or have your Part 107.
-* 5.1.3 Fly a supervised autonomous Structure from Motion mission, including planning and safety briefing.
+* 5.1.3 Receive individual flight and safety briefly for outdoor flying from Dr. Pingel.
+* 5.1.4 Fly a supervised manual flight with the Evo II Pro V3 or similar drone.
+* 5.1.5 With supervision, program and fly your first autonomous Structure from Motion mission.
+
+## Level 2
+* Fly two autonomous SfM missions with supervision.
+* Fly three autonomous SfM missions on your own.
+
