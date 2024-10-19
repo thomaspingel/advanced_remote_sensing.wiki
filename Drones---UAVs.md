@@ -3,7 +3,7 @@ Check the weather carefully when planning your flight!  Some favorite sites and 
 * Pingel recommends [windy.com](https://www.windy.com) which has apps as well. 
 * You can get [METAR](https://en.wikipedia.org/wiki/METAR)s and [TAF](https://en.wikipedia.org/wiki/Terminal_aerodrome_forecast)s from the [NWS Aviation Weather Center](https://aviationweather.gov/).  You can [browse these graphically](https://aviationweather.gov/gfa/#cwa). 
 * The [NWS forecast discussion](https://forecast.weather.gov/product.php?site=BGM&issuedby=BGM&product=AFD&format=CI&version=1&glossary=1&highlight=off) for your area is also a great place to get a text but highly detailed aviation forecast.
-* Sarah Macey recommends https://www.aviationweather.gov, https://foreflight.com/products/foreflight-mobile/weather/, and [Weather Underground](https://www.wunderground.com/) as well.
+* Sarah Macey recommends [foreflight.com](https://foreflight.com/products/foreflight-mobile/weather) and [Weather Underground](https://www.wunderground.com/).
 * Jack recommends looking at the forecast models at [Tropical Tidbits](https://www.tropicaltidbits.com/analysis/models/) directly.
 
 # Drones
