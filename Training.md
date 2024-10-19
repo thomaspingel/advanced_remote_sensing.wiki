@@ -42,7 +42,7 @@
 * 3.2.1 Inspect the output of SfM software (point clouds AND models) using CloudCompare.
 * 3.2.2 Complete [Web Course on ArcGIS Drone2Map Basics](https://www.esri.com/training/catalog/64230211c03c5310fbd869dc/arcgis-drone2map-basics/?srsltid=AfmBOopJmbefGbbFzSAi2p_Yb2N5FcLTRS1h1iRpxMSntH5f9vOeqFZu).
 * 3.2.3 Download three more [sample NEIL datasets](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Photogrammetry-and-Structure-from-Motion-(SfM)#sample-datasets) and reconstruct them.  Some of these are difficult and will not reconstruct easily.  This is normal!  These datasets will push you to work through common problems in reconstruction.  Show each reconstruction to Dr. Pingel before proceeding to the next.
-* 3.2.4 Reconstruct the Old Johnson dataset in a software of your choice using GCPs that you collect with the RTK GPS.
+* 3.2.4 Reconstruct the [Old Johnson (small) dataset](https://drive.google.com/file/d/1MNiKa0pkTLZVBvGNxak03dVGPS46dm5Z/view?usp=sharing) in a software of your choice using GCPs that you collect with the RTK GPS.
 
 ## Level 3
 * Collect SfM imagery using the Autel Evo II V3 or DJI Mavic 3T, including at least 5 GCPs, and successfully complete a SfM reconstruction in Pix4DMapper, WebODM, or Drone2Map.
