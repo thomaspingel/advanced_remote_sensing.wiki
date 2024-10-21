@@ -74,3 +74,19 @@
 
 ## Level 3
 * Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
+
+# Lidar
+
+## Level 1
+* Download lidar (a single tile or small area is fine!) from each of these, and visualize in CloudCompare and ArcGIS Pro (**as both a Map and a Scene**).  Remember that you can't bring in LAZ files into ArcGIS Pro, you have to convert first using Convert LAS
+  * NOAA’s Data Access Viewer: https://coast.noaa.gov/dataviewer
+  * The National Map Downloader: https://apps.nationalmap.gov/downloader
+  * The National Map Lidar Explorer: https://apps.nationalmap.gov/lidar-explorer
+  * Direct Download: [[General](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/)] [[Example](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/VA_FEMA-NRCS_SouthCentral_2017_D17/VA_South_Central_B1_2017/LAZ/USGS_LPC_VA_FEMA-NRCS_SouthCentral_2017_D17_17SNB50501900.laz)]
+  * Interagency Elevation Inventory: https://coast.noaa.gov/inventory
+* Demonstrate use of the following lidar visualization platforms:
+  * Entwine
+  * Potree
+  * COPC Viewer
+  * ArcGIS Online
+
