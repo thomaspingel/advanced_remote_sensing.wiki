@@ -78,6 +78,9 @@
 # Lidar
 
 ## Level 1
+* Follow along with and do the following for an area other than the Binghamton University campus.  
+   * Downloading lidar data from NOAA and visualizing it in CloudCompare: https://youtu.be/S7XRm3GERfA
+   * 
 * Download lidar (a single tile or small area is fine!) from each of these, and visualize in CloudCompare and ArcGIS Pro (**as both a Map and a Scene**).  Remember that you can't bring in LAZ files into ArcGIS Pro, you have to convert first using Convert LAS
   * NOAA’s Data Access Viewer: https://coast.noaa.gov/dataviewer
   * The National Map Downloader: https://apps.nationalmap.gov/downloader
