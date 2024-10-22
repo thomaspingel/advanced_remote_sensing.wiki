@@ -85,6 +85,6 @@ Follow along with and do the following for an area other than the Binghamton Uni
 * 6.1.3 Bringing LAS files into ArcGIS Pro Maps and Scenes: https://youtu.be/T-hQN8V8cko
 * 6.1.4 Downloading Lidar Data from the National Map and Trimming Out Noise in CloudCompare: https://youtu.be/PkOyVAV_ZQk
 * 6.1.5 Converting from LAZ to LAS to load in ArcGIS Pro & Defining a Projection to Fix Spatial Referencing Error: https://youtu.be/mEXixJTusGg
-* 6.1.6 Watch videos on the [Interagency Elevation Inventory](https://youtu.be/95lwXJY0f4E) and the Eptium / COPC Viewer.
+* 6.1.6 Watch videos on the [Interagency Elevation Inventory](https://youtu.be/95lwXJY0f4E) and the [Eptium / COPC Viewer](https://youtu.be/D3r9nQjZ8EY).
  
 
