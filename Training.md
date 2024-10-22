@@ -68,28 +68,23 @@
 * 5.1.4 Fly a supervised manual flight with the Evo II Pro V3 or similar drone.
 * 5.1.5 With supervision, program and fly your first autonomous Structure from Motion mission.
 
+
 ## Level 2
-* Fly two autonomous SfM missions with supervision.
-* Fly three autonomous SfM missions on your own.
+* 5.2.1 Fly two autonomous SfM missions with supervision.
+* 5.2.2 Fly three autonomous SfM missions on your own.
 
 ## Level 3
-* Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
+* 5.2.3 Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
 
-# Lidar
+# 6. Lidar
 
 ## Level 1
-* Follow along with and do the following for an area other than the Binghamton University campus.  
-   * Downloading lidar data from NOAA and visualizing it in CloudCompare: https://youtu.be/S7XRm3GERfA
-   * 
-* Download lidar (a single tile or small area is fine!) from each of these, and visualize in CloudCompare and ArcGIS Pro (**as both a Map and a Scene**).  Remember that you can't bring in LAZ files into ArcGIS Pro, you have to convert first using Convert LAS
-  * NOAA’s Data Access Viewer: https://coast.noaa.gov/dataviewer
-  * The National Map Downloader: https://apps.nationalmap.gov/downloader
-  * The National Map Lidar Explorer: https://apps.nationalmap.gov/lidar-explorer
-  * Direct Download: [[General](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/)] [[Example](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/VA_FEMA-NRCS_SouthCentral_2017_D17/VA_South_Central_B1_2017/LAZ/USGS_LPC_VA_FEMA-NRCS_SouthCentral_2017_D17_17SNB50501900.laz)]
-  * Interagency Elevation Inventory: https://coast.noaa.gov/inventory
-* Demonstrate use of the following lidar visualization platforms:
-  * Entwine
-  * Potree
-  * COPC Viewer
-  * ArcGIS Online
+Follow along with and do the following for an area other than the Binghamton University campus.  
+* 6.1.1 Watch lecture on Introduction to Lidar - Getting and Visualizing Lidar Data
+* 6.1.2 Downloading lidar data from NOAA and visualizing it in CloudCompare: https://youtu.be/S7XRm3GERfA
+* 6.1.3 Bringing LAS files into ArcGIS Pro Maps and Scenes: https://youtu.be/T-hQN8V8cko
+* 6.1.4 Downloading Lidar Data from the National Map and Trimming Out Noise in CloudCompare: https://youtu.be/PkOyVAV_ZQk
+* 6.1.5 Converting from LAZ to LAS to load in ArcGIS Pro & Defining a Projection to Fix Spatial Referencing Error: https://youtu.be/mEXixJTusGg
+* 6.1.6 Watch videos on the Interagency Elevation Inventory and the Eptium / COPC Viewer.
+ 
 
