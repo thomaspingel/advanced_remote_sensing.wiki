@@ -80,7 +80,7 @@
 
 ## Level 1
 Follow along with and do the following for an area other than the Binghamton University campus.  
-* 6.1.1 Watch lecture on Introduction to Lidar - Getting and Visualizing Lidar Data
+* 6.1.1 Watch lecture on [Introduction to Lidar - Getting and Visualizing Lidar Data](https://youtu.be/B-uqZdIqJQ4)
 * 6.1.2 Downloading lidar data from NOAA and visualizing it in CloudCompare: https://youtu.be/S7XRm3GERfA
 * 6.1.3 Bringing LAS files into ArcGIS Pro Maps and Scenes: https://youtu.be/T-hQN8V8cko
 * 6.1.4 Downloading Lidar Data from the National Map and Trimming Out Noise in CloudCompare: https://youtu.be/PkOyVAV_ZQk
