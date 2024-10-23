@@ -45,12 +45,12 @@
 * 3.2.4 Reconstruct the [Old Johnson (small) dataset](https://drive.google.com/file/d/1MNiKa0pkTLZVBvGNxak03dVGPS46dm5Z/view?usp=sharing) in a software of your choice using GCPs that you collect with the RTK GPS.
 
 ## Level 3
-* Collect SfM imagery using the Autel Evo II V3 or DJI Mavic 3T, including at least 5 GCPs, and successfully complete a SfM reconstruction in Pix4DMapper, WebODM, or Drone2Map.
-* Explore the [Pix4D GSD Calculator](https://support.pix4d.com/hc/en-us/articles/202560249), [Mapping Calculator](https://docs.google.com/spreadsheets/d/1YCMy5qNsMezGboiJlCgxcvcY2Lj3FWPv/edit?usp=sharing&ouid=108463106965611421704&rtpof=true&sd=true), AND basic geometry/trig GSD calculations (Excel GSD = (2 * h * tan(radians(fov/2))) / pixels). 
-* With supervision, collect and run 2 more SfM datasets yourself using the Autel Evo II V3.  GCPs are not required.
+* 3.3.1 Collect SfM imagery using the Autel Evo II V3 or DJI Mavic 3T, including at least 5 GCPs, and successfully complete a SfM reconstruction in Pix4DMapper, WebODM, or Drone2Map.
+* 3.3.2 Explore the [Pix4D GSD Calculator](https://support.pix4d.com/hc/en-us/articles/202560249), [Mapping Calculator](https://docs.google.com/spreadsheets/d/1YCMy5qNsMezGboiJlCgxcvcY2Lj3FWPv/edit?usp=sharing&ouid=108463106965611421704&rtpof=true&sd=true), AND basic geometry/trig GSD calculations (Excel GSD = (2 * h * tan(radians(fov/2))) / pixels). 
+* 3.3.3 With supervision, collect and run 2 more SfM datasets yourself using the Autel Evo II V3.  GCPs are not required.
 
 # Level 4
-*  Fly 10 missions to collect and process your own 3D models.  At least seven of these must use RTK GPS to collected ground control points (GCPs).  [The 3D Scanning Protocol is here](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drone-Scan-Protocol). 
+*  3.4.1 Fly 10 missions to collect and process your own 3D models.  At least seven of these must use RTK GPS to collected ground control points (GCPs).  [The 3D Scanning Protocol is here](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drone-Scan-Protocol). 
 
 # 4. [Terrestrial and Pole Photogrammetry](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Terrestrial-Structure-from-Motion-or-Pole-Photogrammetry)
 ## Level 1
