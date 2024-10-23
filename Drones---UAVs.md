@@ -78,6 +78,10 @@ Autel produces small consumer drones commensurate with DJI's Mavic drones.  We u
 * Arm the drone by pushing both sticks in and down.
 * The charging hub can charge four batteries and the controller simultaneously.  The LED indicates the charge mode, and the button at the top changes the mode.  Blue is parallel charging mode meaning it will charge the lowest battery first then charge two batteries (at half rate) at a time until both are 100%. When it is green it is in Sequential charging mode which means it will start charging the battery with the highest level first then move to the next one. [[source](https://autelpilots.com/threads/battery-hub-charger-green-blue-indicator.8034/)]
 
+## Mavic 3T
+* RGB Camera Specs: DFOV 84%, 4000x3000 (12 MP), 1/2 CMOS sensor
+* Thermal Camera Specs: DFOV 61%, 640x512 (0.3 MP)
+
 # Academic References
 * Giordan et al. 2018. [Review article: The use of remotely piloted aircraft systems (RPASs) for natural hazards monitoring and management](https://doi.org/10.5194/nhess-18-1079-2018). [[academia.edu](https://www.academia.edu/37707617/Review_article_The_use_of_remotely_piloted_aircraft_systems_RPASs_for_natural_hazards_monitoring_and_management?email_work_card=title)]
 * Isibue and Pingel. 2020. [Unmanned aerial vehicle based measurement of urban forests](https://doi.org/10.1016/j.ufug.2019.126574). [[archive](https://drive.google.com/file/d/180YxPQ3GMDhOd6RI43iV8jxNe2p7NP-n/view?usp=sharing)]
