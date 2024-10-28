@@ -90,4 +90,5 @@ Follow along with and do the following for an area other than the Binghamton Uni
  
 ## Level 2
 * Download lidar-derived DEMs (1 m) from the National Map and demonstrate visualization of them in ArcGIS Pro using hillshade, multidirectional hillshade vertical exaggeration, and slope mapping (0 to 45 degrees).
-* Download a lidar tile (BU central tile here).  Use CloudCompare to clean the noise and ArcGIS Pro to define the projection using the metadata as a guide.  Use ArcGIS to generate 
+* Download a lidar tile (BU central tile [here](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/NY_FEMAR2_Central_2018_D19/NY_FEMAR2_Central_5_2018/LAZ/USGS_LPC_NY_FEMAR2_Central_2018_D19_e1633n2293.laz)).  Use CloudCompare to clean the noise and ArcGIS Pro to define the projection using [the metadata](https://thor-f5.er.usgs.gov/ngtoc/metadata/waf/elevation/lidar_point_cloud/laz/NY_FEMAR2_Central_5_2018/USGS_LPC_NY_FEMAR2_Central_2018_D19_e1633n2293.xml) as a guide.  Use ArcGIS to generate a DSM.
+* Visualize the DSM using 
