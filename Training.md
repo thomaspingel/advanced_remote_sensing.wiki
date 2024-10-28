@@ -92,6 +92,7 @@ Follow along with and do the following for an area other than the Binghamton Uni
 * Download lidar-derived DEMs (1 m) from the National Map and demonstrate visualization of them in ArcGIS Pro using hillshade, multidirectional hillshade vertical exaggeration, and slope mapping (0 to 45 degrees).
 * Download a lidar tile (BU central tile [here](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/NY_FEMAR2_Central_2018_D19/NY_FEMAR2_Central_5_2018/LAZ/USGS_LPC_NY_FEMAR2_Central_2018_D19_e1633n2293.laz)).  Use CloudCompare to clean the noise and ArcGIS Pro to define the projection using [the metadata](https://thor-f5.er.usgs.gov/ngtoc/metadata/waf/elevation/lidar_point_cloud/laz/NY_FEMAR2_Central_5_2018/USGS_LPC_NY_FEMAR2_Central_2018_D19_e1633n2293.xml) as a guide.  Use ArcGIS to generate a DSM.
 * Visualize the DSM using hillshade, multidirectional hillshade, and both types of slope shading (VE-based about 2.3x and regular slope, but viusalized 0 to 45 degrees).
+* Create a DSM using CloudCompare.
 * Create a DTM in ArcGIS Pro by applying a filter for just ground points (class 2).  You will need to run Classify LAS Ground first; default options are fine for now.
 * Create a canopy height model (CHM) by using Raster Calculator to subtract the DTM from the DSM.
 * Locate building footprint data for the area (Microsoft, Google, NY State all have versions), and use Zonal Statistics to Table with the CHM data to create extruded building footprints in a ArcGIS Pro Scene layer.
