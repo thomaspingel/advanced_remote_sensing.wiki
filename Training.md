@@ -88,4 +88,6 @@ Follow along with and do the following for an area other than the Binghamton Uni
 * 6.1.6 Download data from the National Map Lidar Explorer: https://youtu.be/TJvA-u_yeS0
 * 6.1.7 Watch videos on the [Interagency Elevation Inventory](https://youtu.be/95lwXJY0f4E) and the [Eptium / COPC Viewer](https://youtu.be/D3r9nQjZ8EY).
  
-
+## Level 2
+* Download lidar-derived DEMs (1 m) from the National Map and demonstrate visualization of them in ArcGIS Pro using hillshade, multidirectional hillshade vertical exaggeration, and slope mapping (0 to 45 degrees).
+* Download a lidar tile (BU central tile here).  Use CloudCompare to clean the noise and ArcGIS Pro to define the projection using the metadata as a guide.  Use ArcGIS to generate 
