@@ -9,23 +9,32 @@
 #### Training
 * [Setting the elevation as a scalar field](https://youtu.be/WP7LfL9sFCQ) (i.e., colormapping based on elevation / z-value)
 * [Applying a shader to a model](https://youtu.be/w4fcdAE-l3A)
-* [Creating an animation](https://youtu.be/aqfoYPzqUoE)
+* [Manually cleaning a point cloud using the Segment tool](https://youtu.be/hy8GwGPwLcg)
+* [Outlier removal with the Statistical Outlier Removal (SOR) filter](https://youtu.be/xyx19bCjtaA)
 * [Creating a raster / DSM](https://youtu.be/dqY3K7QpQq4)
+* [Creating an animation](https://youtu.be/aqfoYPzqUoE)
+* [Ground filtering](https://www.cloudcompare.org/doc/wiki/index.php?title=CSF_(plugin))
+* [Creating a 2.5D mesh](https://youtu.be/jfhkmWak_0w)
+* [Classification correction](https://youtu.be/ZiZAkq7JKvQ) - [[Old Version](https://youtu.be/UKGUBdTKpy4)]
 * [Clipping to a shapefile polygon](https://youtu.be/GdUdmt7fzGY)
+* [Box extraction and Point Measurement Tool](https://youtu.be/aH_vRi3tM-M)
+
+# What else can I do?
+* [Visualizing a raster DEM in CloudCompare](https://youtu.be/EXFn6vO-ijE)
+* [Loading a GeoTiff / Raster as a Point Cloud](https://youtu.be/VZe4555NXN4)
+* [Adding Images as Meshes](https://youtu.be/aIafroo-Eqk)
+* [Aligning a non-georeferenced point cloud to a georeferenced one](https://youtu.be/U5HdpoWo1KI)
+* [Interpolating a scalar field from one cloud to another](https://youtu.be/KLrCutg2oIo)
 * [Clipping to multiple buildings](https://youtu.be/7343YBHJvSw)
 * [Leveling a point cloud by fitting a plane](https://youtu.be/sdshpEyI-g8)
-* [Manually cleaning a point cloud using the Segment tool](https://youtu.be/hy8GwGPwLcg)
-* [Visualizing a raster DEM in CloudCompare](https://youtu.be/EXFn6vO-ijE)
 * [Filtering out sky values using the Filter by Value option](https://youtu.be/t_l6XUYytxc)
-* [Loading a GeoTiff / Raster as a Point Cloud](https://youtu.be/VZe4555NXN4)
-* [Aligning a non-georeferenced point cloud to a georeferenced one](https://youtu.be/U5HdpoWo1KI)
-* [Manual classification](https://youtu.be/ZiZAkq7JKvQ) [old version](https://youtu.be/UKGUBdTKpy4)
-* [Adding Images as Meshes](https://youtu.be/aIafroo-Eqk)
-* [Interpolating a scalar field from one cloud to another](https://youtu.be/KLrCutg2oIo)
 
-#### Useful features
+# Advanced features to read about
 * [Alignment via Iterative Closest Point algorithm](https://www.cloudcompare.org/doc/wiki/index.php?title=ICP)
 * [Animation generation](https://www.cloudcompare.org/doc/wiki/index.php?title=Animation_(plugin))
 * [Command line mode](https://www.cloudcompare.org/doc/wiki/index.php?title=Command_line_mode)
-* [Ground filtering](https://www.cloudcompare.org/doc/wiki/index.php?title=CSF_(plugin))
+
+# Other tutorials to try
 * [Change detection with M2C2 tools](https://www.youtube.com/watch?v=xJql7h8M2_o)
+
+
