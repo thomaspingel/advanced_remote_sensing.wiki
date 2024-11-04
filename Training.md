@@ -96,3 +96,9 @@ Follow along with and do the following for an area other than the Binghamton Uni
 * Create a DTM in ArcGIS Pro by applying a filter for just ground points (class 2).  You will need to run Classify LAS Ground first; default options are fine for now.
 * Create a canopy height model (CHM) by using Raster Calculator to subtract the DTM from the DSM.
 * Locate building footprint data for the area (Microsoft, Google, NY State all have versions), and use Zonal Statistics to Table with the CHM data to create extruded building footprints in a ArcGIS Pro Scene layer.
+
+## Level 3 -  CloudCompare
+* Follow along and complete with your own data the [Training exercises in CloudCompare](https://github.com/thomaspingel/advanced_remote_sensing/wiki/CloudCompare#training).  The support videos for each item will help you.
+* Watch the videos, providing some notes and comments on each for all of the [What Else Can I Do? CloudCompare videos](https://github.com/thomaspingel/advanced_remote_sensing/wiki/CloudCompare#what-else-can-i-do).
+* Read about and comment on [listed items from the CloudCompare Wiki](https://github.com/thomaspingel/advanced_remote_sensing/wiki/CloudCompare#advanced-features-to-read-about).
+
