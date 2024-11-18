@@ -107,5 +107,7 @@ Follow along with and do the following for an area other than the Binghamton Uni
 * Run and compare the efficacy of several methods of lidar ground classification using ArcGIS (both legacy and recent) and CloudCompare's Cloth Simulation Filter (CSF).
 * Use CloudCompare's segment tool not to segment but to repair classifications in a lidar data set.  Compare this to ArcGIS methods to reassign classifications.
 * Run a SfM project using Drone2Map, carefully demonstrating the use of correct horizontal and vertical datums (you'll want to install the Advanced [Coordinate System Data](https://drive.google.com/drive/folders/1fnck6SErpjIoZ0cH1iglWBb5BrdMlHM9?usp=sharing) Package).  Set the input coordinate system of your input data correctly (for the Autel, WGS84 both horizontal and vertical; for the DJI receiving RTK, NAD83(2011) / ellipsoidal height).  For the output/project coordinate system, NAD83(2011) - UTM 18N and NAVD88.  You must project your GCPs into the output coordinate system before use (see the lecture notes).
+* Examine the [Old Johnson UAV Lidar Dataset](https://drive.google.com/file/d/1pWpihSuro8nwVwRe7JMfKsnvZ7vp53eC/view?usp=sharing) in CloudCompare, and comment on its quality. 
+* Use the tool in ArcGIS Pro to classify the buildings on a lidar tile of campus. 
 
 
