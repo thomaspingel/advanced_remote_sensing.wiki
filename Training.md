@@ -89,25 +89,25 @@ Follow along with and do the following for an area other than the Binghamton Uni
 * 6.1.7 Watch videos on the [Interagency Elevation Inventory](https://youtu.be/95lwXJY0f4E) and the [Eptium / COPC Viewer](https://youtu.be/D3r9nQjZ8EY).
  
 ## Level 2
-* Download lidar-derived DEMs (1 m) from the National Map and demonstrate visualization of them in ArcGIS Pro using hillshade, multidirectional hillshade vertical exaggeration, and slope mapping (0 to 45 degrees).
-* Download a lidar tile (BU central tile [here](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/NY_FEMAR2_Central_2018_D19/NY_FEMAR2_Central_5_2018/LAZ/USGS_LPC_NY_FEMAR2_Central_2018_D19_e1633n2293.laz)).  Use CloudCompare to clean the noise and ArcGIS Pro to define the projection using [the metadata](https://thor-f5.er.usgs.gov/ngtoc/metadata/waf/elevation/lidar_point_cloud/laz/NY_FEMAR2_Central_5_2018/USGS_LPC_NY_FEMAR2_Central_2018_D19_e1633n2293.xml) as a guide.  Use ArcGIS to generate a DSM.
-* Visualize the DSM using hillshade, multidirectional hillshade, and both types of slope shading (VE-based about 2.3x and regular slope, but viusalized 0 to 45 degrees).
-* Create a DSM using CloudCompare.
-* Create a DTM in ArcGIS Pro by applying a filter for just ground points (class 2).  You will need to run Classify LAS Ground first; default options are fine for now.
-* Create a canopy height model (CHM) by using Raster Calculator to subtract the DTM from the DSM.
-* Locate building footprint data for the area (Microsoft, Google, NY State all have versions), and use Zonal Statistics to Table with the CHM data to create extruded building footprints in a ArcGIS Pro Scene layer.
+* 6.2.1 Download lidar-derived DEMs (1 m) from the National Map and demonstrate visualization of them in ArcGIS Pro using hillshade, multidirectional hillshade vertical exaggeration, and slope mapping (0 to 45 degrees).
+* 6.2.2 Download a lidar tile (BU central tile [here](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/NY_FEMAR2_Central_2018_D19/NY_FEMAR2_Central_5_2018/LAZ/USGS_LPC_NY_FEMAR2_Central_2018_D19_e1633n2293.laz)).  Use CloudCompare to clean the noise and ArcGIS Pro to define the projection using [the metadata](https://thor-f5.er.usgs.gov/ngtoc/metadata/waf/elevation/lidar_point_cloud/laz/NY_FEMAR2_Central_5_2018/USGS_LPC_NY_FEMAR2_Central_2018_D19_e1633n2293.xml) as a guide.  Use ArcGIS to generate a DSM.
+* 6.2.3 Visualize the DSM using hillshade, multidirectional hillshade, and both types of slope shading (VE-based about 2.3x and regular slope, but viusalized 0 to 45 degrees).
+* 6.2.4 Create a DSM using CloudCompare.
+* 6.2.5 Create a DTM in ArcGIS Pro by applying a filter for just ground points (class 2).  You will need to run Classify LAS Ground first; default options are fine for now.
+* 6.2.6 Create a canopy height model (CHM) by using Raster Calculator to subtract the DTM from the DSM.
+* 6.2.7 Locate building footprint data for the area (Microsoft, Google, NY State all have versions), and use Zonal Statistics to Table with the CHM data to create extruded building footprints in a ArcGIS Pro Scene layer.
 
 ## Level 3 -  CloudCompare
-* Follow along and complete with your own data the [Training exercises in CloudCompare](https://github.com/thomaspingel/advanced_remote_sensing/wiki/CloudCompare#training).  The support videos for each item will help you.
-* Watch the videos, providing some notes and comments on each for all of the [What Else Can I Do? CloudCompare videos](https://github.com/thomaspingel/advanced_remote_sensing/wiki/CloudCompare#what-else-can-i-do).
-* Read about and comment on [listed items from the CloudCompare Wiki](https://github.com/thomaspingel/advanced_remote_sensing/wiki/CloudCompare#advanced-features-to-read-about).
+* 6.3.1 Follow along and complete with your own data the [Training exercises in CloudCompare](https://github.com/thomaspingel/advanced_remote_sensing/wiki/CloudCompare#training).  The support videos for each item will help you.
+* 6.3.2 Watch the videos, providing some notes and comments on each for all of the [What Else Can I Do? CloudCompare videos](https://github.com/thomaspingel/advanced_remote_sensing/wiki/CloudCompare#what-else-can-i-do).
+* 6.3.3 Read about and comment on [listed items from the CloudCompare Wiki](https://github.com/thomaspingel/advanced_remote_sensing/wiki/CloudCompare#advanced-features-to-read-about).
 
 ## Level 4 - Overlay and Classification
-* Demonstrate a correctly overlaid lidar + SfM reconstruction in CloudCompare using _manual_ translation and the [NGS online calculator API](https://geodesy.noaa.gov/web_services/geoid.shtml) to determine the correct value ([example API call](https://geodesy.noaa.gov/api/geoid/ght?lat=37.2340904&lon=-80.4135749&model=14)).  Only vertical placement needs to be adjusted (no need to try to correct doming or tilting, if present).
-* Run and compare the efficacy of several methods of lidar ground classification using ArcGIS (both legacy and recent) and CloudCompare's Cloth Simulation Filter (CSF).
-* Use CloudCompare's segment tool not to segment but to repair classifications in a lidar data set.  Compare this to ArcGIS methods to reassign classifications.
-* Run a SfM project using Drone2Map, carefully demonstrating the use of correct horizontal and vertical datums (you'll want to install the Advanced [Coordinate System Data](https://drive.google.com/drive/folders/1fnck6SErpjIoZ0cH1iglWBb5BrdMlHM9?usp=sharing) Package).  Set the input coordinate system of your input data correctly (for the Autel, WGS84 both horizontal and vertical; for the DJI receiving RTK, NAD83(2011) / ellipsoidal height).  For the output/project coordinate system, NAD83(2011) - UTM 18N and NAVD88.  You must project your GCPs into the output coordinate system before use (see the lecture notes).
-* Examine the [Old Johnson UAV Lidar Dataset](https://drive.google.com/file/d/1pWpihSuro8nwVwRe7JMfKsnvZ7vp53eC/view?usp=sharing) in CloudCompare, and comment on its quality. 
-* Use the tool in ArcGIS Pro to classify the buildings on a lidar tile of campus. 
+* 6.4.1 Demonstrate a correctly overlaid lidar + SfM reconstruction in CloudCompare using _manual_ translation and the [NGS online calculator API](https://geodesy.noaa.gov/web_services/geoid.shtml) to determine the correct value ([example API call](https://geodesy.noaa.gov/api/geoid/ght?lat=37.2340904&lon=-80.4135749&model=14)).  Only vertical placement needs to be adjusted (no need to try to correct doming or tilting, if present).
+* 6.4.2 Run and compare the efficacy of several methods of lidar ground classification using ArcGIS (both legacy and recent) and CloudCompare's Cloth Simulation Filter (CSF).
+* 6.4.3 Use CloudCompare's segment tool not to segment but to repair classifications in a lidar data set.  Compare this to ArcGIS methods to reassign classifications.
+* 6.4.4 Run a SfM project using Drone2Map, carefully demonstrating the use of correct horizontal and vertical datums (you'll want to install the Advanced [Coordinate System Data](https://drive.google.com/drive/folders/1fnck6SErpjIoZ0cH1iglWBb5BrdMlHM9?usp=sharing) Package).  Set the input coordinate system of your input data correctly (for the Autel, WGS84 both horizontal and vertical; for the DJI receiving RTK, NAD83(2011) / ellipsoidal height).  For the output/project coordinate system, NAD83(2011) - UTM 18N and NAVD88.  You must project your GCPs into the output coordinate system before use (see the lecture notes).
+* 6.4.5 Examine the [Old Johnson UAV Lidar Dataset](https://drive.google.com/file/d/1pWpihSuro8nwVwRe7JMfKsnvZ7vp53eC/view?usp=sharing) in CloudCompare, and comment on its quality. 
+* 6.4.6 Use the tool in ArcGIS Pro to classify the buildings on a lidar tile of campus. 
 
 
