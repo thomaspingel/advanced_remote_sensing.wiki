@@ -106,9 +106,10 @@ Follow along with and do the following for an area other than the Binghamton Uni
 ## Level 4 - Overlay and Classification
 * 6.4.1 Demonstrate a correctly overlaid lidar + SfM reconstruction in CloudCompare using _manual_ translation and the [NGS online calculator API](https://geodesy.noaa.gov/web_services/geoid.shtml) to determine the correct value ([example API call](https://geodesy.noaa.gov/api/geoid/ght?lat=37.2340904&lon=-80.4135749&model=14)).  Only vertical placement needs to be adjusted (no need to try to correct doming or tilting, if present).
 * 6.4.2 Run and compare the efficacy of several methods of lidar ground classification using ArcGIS (both legacy and recent) and CloudCompare's Cloth Simulation Filter (CSF).
-* 6.4.3 Use CloudCompare's segment tool not to segment but to repair classifications in a lidar data set.  Compare this to ArcGIS methods to reassign classifications.
+* 6.4.3.1 Use CloudCompare's segment tool not to segment but to repair classifications in a lidar data set.
+* 6.5.3.2 Compare this to ArcGIS methods (Classification tab -> Select, etc.) to reassign classifications.
 * 6.4.4 Run a SfM project using Drone2Map, carefully demonstrating the use of correct horizontal and vertical datums (you'll want to install the Advanced [Coordinate System Data](https://drive.google.com/drive/folders/1fnck6SErpjIoZ0cH1iglWBb5BrdMlHM9?usp=sharing) Package).  Set the input coordinate system of your input data correctly (for the Autel, WGS84 both horizontal and vertical; for the DJI receiving RTK, NAD83(2011) / ellipsoidal height).  For the output/project coordinate system, NAD83(2011) - UTM 18N and NAVD88.  You must project your GCPs into the output coordinate system before use (see the lecture notes).
 * 6.4.5 Examine the [Old Johnson UAV Lidar Dataset](https://drive.google.com/file/d/1pWpihSuro8nwVwRe7JMfKsnvZ7vp53eC/view?usp=sharing) in CloudCompare, and comment on its quality. 
 * 6.4.6 Use the "Classify LAS Building" tool in ArcGIS Pro to classify the buildings on a lidar tile of campus and qualitatively analyze the result.
-
+* 6.4.7 Use the "Set LAS class code using Features" to use building footprint data previously sourced to classify buildings on campus.
 
