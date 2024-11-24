@@ -33,7 +33,7 @@
 # 3. [Structure from Motion](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Photogrammetry-and-Structure-from-Motion-(SfM))
 ## Level 1
 * 3.1.1 Listen to Dr. Pingel's lectures on Structure from Motion photogrammetry.
-* 3.1.2 Run the images for Pix4D's Quarry dataset in Drone2Map using 3D settings.  Be sure to set options to export the 3D model SLPK and OBJ. Load orthophotos and 3D models into ArcGIS Pro.
+* 3.1.2 Run the images for Pix4D's Quarry dataset in Drone2Map using 3D settings.  [[Walthrough](https://youtu.be/N8AlxP5BwcA)]  Be sure to set options to export the 3D model SLPK and OBJ. Load orthophotos and 3D models into ArcGIS Pro.
 * 3.1.3 Run the images for Pix4D's Quarry dataset in WebODM using 3D Model settings.  Inspect using the native interface.
 * 3.1.4 Run the images for Pix4D's Quarry dataset in Pix4DMapper using 3D Model settings.  Inspect using the native interface.  A no-nonsense 6-minute walkthrough is [here](https://youtu.be/D3aNgMGnw8I) (no audio).  Narrated walkthrough [[1](https://www.youtube.com/watch?v=uwJp8ki4ZtM)] [[2](https://youtu.be/e9MdFc8KwWY)] [[3](https://youtu.be/2LE40eA-AVo)]. 
 * 3.1.5 * Watch [all 18 training videos on this playlist from Pix4D](https://youtube.com/playlist?list=PL8ZbncaV3f_anQs_DoyKUxmNDApxM0HT8).
