@@ -113,3 +113,15 @@ Follow along with and do the following for an area other than the Binghamton Uni
 * 6.4.6 Use the "Classify LAS Building" tool in ArcGIS Pro to classify the buildings on a lidar tile of campus and qualitatively analyze the result.
 * 6.4.7 Use the "Set LAS class code using Features" to use building footprint data previously sourced to classify buildings on campus.
 
+# 7. Deep Learning
+# Level 1 - Using Existing Models
+* 7.1.1 Read the article on [Deep Learning models in arcgis.learn](https://www.esri.com/arcgis-blog/products/api-python/analytics/deep-learning-models-in-arcgis-learn)
+* 7.1.2 Install the Deep Learning Framework
+* 7.1.3.1 Download, deploy, and evaluate a [pre-trained model from the Living Atlas](https://livingatlas.arcgis.com/en/browse/?q=pretrained%20models#q=pretrained+models&d=2) (not SAM)
+* 7.1.3.2 Download, deploy, and evaluate a [second pre-trained model from the Living Atlas](https://livingatlas.arcgis.com/en/browse/?q=pretrained%20models#q=pretrained+models&d=2) (not SAM)
+* 7.1.3.3 Download, deploy, and evaluate a [third pre-trained model from the Living Atlas](https://livingatlas.arcgis.com/en/browse/?q=pretrained%20models#q=pretrained+models&d=2) (not SAM)
+* 7.1.4 Download, deploy, and evaluate the [Segment Anything Model (SAM)](https://www.arcgis.com/home/item.html?id=9b67b441f29f4ce6810979f5f0667ebe)
+* 7.1.5 Download, deploy, and evaluate the [Text SAM model](https://www.arcgis.com/home/item.html?id=8df3bf4167bc4c7b967f677f8b362ec3)
+
+# Level 2
+* 7.2.1 - Train a deep learning model 
