@@ -124,4 +124,17 @@ Follow along with and do the following for an area other than the Binghamton Uni
 * 7.1.5 Download, deploy, and evaluate the [Text SAM model](https://www.arcgis.com/home/item.html?id=8df3bf4167bc4c7b967f677f8b362ec3)
 
 # Level 2
-* 7.2.1 - Train a deep learning model 
+* 7.2.1 - Review [the basic steps to train a deep learning model in ArcGIS Pro](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Deep-Learning#the-basic-process)
+* 7.2.2 - Complete the [tutorial on training a deep learning model in ArcGIS Pro](https://learn.arcgis.com/en/projects/use-deep-learning-to-assess-palm-tree-health/)
+* 7.2.3 - Download, deploy, and evaluate a [third pre-trained model from the Living Atlas](https://livingatlas.arcgis.com/en/browse/?q=pretrained%20models#q=pretrained+models&d=2) for point cloud classification
+* 7.2.4 - Train your own deep model to detect objects in imagery.
+* 7.2.5 - Train your own model to classify pixels in imagery.
+
+# Level 3
+* 7.3.1 - Use [Pixel Editor](https://pro.arcgis.com/en/pro-app/latest/help/analysis/image-analyst/pixel-editor-in-arcgis-pro.htm) to clean a raster classified from a deep learning run.
+* 7.3.2 - Code a complete Deep Learning training and classification with ArcPy
+* 7.3.3 - Install and demonstrate the [USGS Doodler](https://dbuscombe-usgs.github.io/doodle_labeller/) package
+* 7.3.4 - Set up a complete training and classification run using only core Python (not ArcGIS Pro)
+
+
+
