@@ -116,7 +116,7 @@ Follow along with and do the following for an area other than the Binghamton Uni
 # 7. Deep Learning
 # Level 1 - Using Existing Models
 * 7.1.1 Read the article on [Deep Learning models in arcgis.learn](https://www.esri.com/arcgis-blog/products/api-python/analytics/deep-learning-models-in-arcgis-learn)
-* 7.1.2 Install the Deep Learning Framework
+* 7.1.2 Install the [ArcGIS Deep Learning Framework](https://github.com/Esri/deep-learning-frameworks/blob/master/README.md)
 * 7.1.3.1 Download, deploy, and evaluate a [pre-trained model from the Living Atlas](https://livingatlas.arcgis.com/en/browse/?q=pretrained%20models#q=pretrained+models&d=2) (not SAM)
 * 7.1.3.2 Download, deploy, and evaluate a [second pre-trained model from the Living Atlas](https://livingatlas.arcgis.com/en/browse/?q=pretrained%20models#q=pretrained+models&d=2) (not SAM)
 * 7.1.3.3 Download, deploy, and evaluate a [third pre-trained model from the Living Atlas](https://livingatlas.arcgis.com/en/browse/?q=pretrained%20models#q=pretrained+models&d=2) (not SAM)
