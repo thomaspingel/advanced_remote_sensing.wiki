@@ -115,6 +115,7 @@ Follow along with and do the following for an area other than the Binghamton Uni
 
 # 7. Deep Learning
 # Level 1 - Using Existing Models
+* Note: You can operate on imagery basemap layers in ArcGIS, just remember to set (in the Environment) to only run on the current display.  Good layers to use include Bing imagery, Esri's imagery layers, and [Google Satellite data](http://www.google.cn/maps/vt?lyrs=s@189&gl=cn&x={col}&y={row}&z={level}) (which you can add via Add Data / From Path at the linked URL).  You can also use this [orthoimagery layer of Binghamton University campus](https://gis-core.maps.arcgis.com/home/item.html?id=4ab0e7ddd17547039fca812b34eb0504) (also added to ArcGIS Pro via Add Data / From Path)
 * 7.1.1 Read the article on [Deep Learning models in arcgis.learn](https://www.esri.com/arcgis-blog/products/api-python/analytics/deep-learning-models-in-arcgis-learn)
 * 7.1.2 Install the [ArcGIS Deep Learning Framework](https://github.com/Esri/deep-learning-frameworks/blob/master/README.md)
 * 7.1.3.1 Download, deploy, and evaluate a [pre-trained model from the Living Atlas](https://livingatlas.arcgis.com/en/browse/?q=pretrained%20models#q=pretrained+models&d=2) (not SAM)
