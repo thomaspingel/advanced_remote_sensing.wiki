@@ -6,4 +6,4 @@
 5. [UAV Piloting](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Training#5-uav-piloting--drone-flying) [[Training](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Training#5-uav-piloting--drone-flying)]
 6. [Drone Scan Protocol](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drone-Scan-Protocol) [[Training](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Training#level-3-2)]
 7. [Lidar](https://github.com/thomaspingel/advanced_remote_sensing/wiki/lidar) [[Training](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Training#6-lidar)]
-8. [Deep Learning]() [[Training]()]
+8. [Deep Learning](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Deep-Learning) [[Training](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Training#7-deep-learning)]
