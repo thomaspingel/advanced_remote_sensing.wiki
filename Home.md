@@ -5,4 +5,5 @@
 4. [Terrestrial and Pole Photogrammetry](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Terrestrial-Structure-from-Motion-or-Pole-Photogrammetry) and [[Training](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Training#4-terrestrial-and-pole-photogrammetry)]
 5. [UAV Piloting](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Training#5-uav-piloting--drone-flying) [[Training](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Training#5-uav-piloting--drone-flying)]
 6. [Drone Scan Protocol](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drone-Scan-Protocol) [[Training](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Training#level-3-2)]
-7. Lidar [[Training]()]
+7. [Lidar]() [[Training]()]
+8. [Deep Learning]() [[Training]()]
