@@ -75,7 +75,21 @@
 
 ## Level 3
 * 5.3.1 Fly an additional 5 autonomous SfM missions on your own.
-* 5.3.2 Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
+* 5.3.2 Complete the training course at [mzeroa.com](https://mzeroa.com//frontend/#/courses/1/lessons).
+ * 5.3.2.1 Regulations
+ * 5.3.2.2 Airspace
+ * 5.3.2.3 Weather
+ * 5.2.2.4 Loading and Performance
+ * 5.2.2.5 Crew Resource Management
+ * 5.2.2.6 Airport / Field Ops
+ * 5.2.2.7 Radio Frequencies
+ * 5.2.2.8 Emergency Procedures
+ * 5.2.2.9 Real World Operations
+ * 5.2.2.10 Boot Camp
+ * 5.2.2.11 The Part 107 Exam
+ * 5.2.2.12 Review
+ * 5.2.2.13 Final Exam
+* 5.3.3 Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
 
 # 6. Lidar
 
