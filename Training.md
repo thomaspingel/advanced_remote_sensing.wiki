@@ -63,19 +63,19 @@
 
 # 5. [UAV Piloting / Drone Flying](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs)
 ## Level 1
-* 5.1.1 Practice flying the [DJI Avata](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#dji-avata) INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs).
+* 5.1.1 Practice flying the [DJI Avata](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs#dji-avata) or the DJI Neo INDOORS and complete the Basic Test of Piloting Skill (box flight including heading change with two intermediate landings and take-offs).
 * 5.1.2 Complete the free FAA [Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) exam that enables you to fly drones recreationally or for research purposes ([direct link](https://uavcoach.com/faa-recreational-drone-training/).  Credit for this if you have already done this in another class or have your Part 107.
 * 5.1.3 Receive individual flight and safety briefly for outdoor flying from Dr. Pingel.
 * 5.1.4 Fly a supervised manual flight with the Autel Evo II Pro V3 or similar drone.
 * 5.1.5 With supervision, program and fly your first autonomous Structure from Motion mission.
 
-
 ## Level 2
 * 5.2.1 Fly two autonomous SfM missions with supervision.
-* 5.2.2 Fly three autonomous SfM missions on your own.
+* 5.2.2 Fly five autonomous SfM missions on your own.
 
 ## Level 3
-* 5.2.3 Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
+* 5.3.1 Fly an additional 5 autonomous SfM missions on your own.
+* 5.3.2 Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
 
 # 6. Lidar
 
