@@ -6,49 +6,6 @@ Check the weather carefully when planning your flight!  Some favorite sites and 
 * Sarah Macey recommends [foreflight.com](https://foreflight.com/products/foreflight-mobile/weather) and [Weather Underground](https://www.wunderground.com/).
 * Jack recommends looking at the forecast models at [Tropical Tidbits](https://www.tropicaltidbits.com/analysis/models/) directly.
 
-# Drones
-## Beta FPV
-The Beta FPV Cetus Pro is a small drone we use for indoor flight training.  It is moderately difficult to fly, and so trains the pilot to react to drifting and yawing of the drone, and flying "first person".
-
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/c620abba-3262-4b55-b791-02e285e0b7d2">
-
-<img src="https://github.com/user-attachments/assets/19518c29-dca2-4656-888e-e26f43d5e7a4" width="600">
-<BR clear="all">
-
-
-### Getting Started
-* This drone is for INDOOR USE only.  It CAN fly outside, but is easily lost.
-* Batteries and controllers charge with USB.  Batteries only last a few minutes.
-* Before arming: Make sure throttle is down and all switches (SA to SD) are back/down.  This is common to all transmitters of this type.
-* To arm: Flip "SA" switch up to arm, down to disarm.
-* Speed: Speed is controlled with the 3-position "SC" switch. Down is slow, up is fast.
-
-<img src="https://github.com/user-attachments/assets/95edcd3e-e0a1-41f3-b736-53c76be405c2" width="600">
-
-
-### Battery charging
-* Batteries are small 1S, single-cell, nominally 3.3 volts per cell.  They charge via a USB-C charger.
-* Place used batteries in the used controller until they can be charged. 
-* Charging batteries should not be left unattended.
-* Controller is charged via USB-C.
-
-### Resources
-* Controller setup and calibration: https://youtu.be/UBjvndOpHzQ
-    * Long press Setup button on the back to enter calibration mode.  Set throttle to middle and press setup again.  Rotate the sticks several times through their maximum travel.  Center the throttle and press setup again to save.  Power off and back on.
-* Manuals: https://support.betafpv.com/hc/en-us/articles/900007036063-Manual-for-Cetus-FPV-Kit
-
-## DJI Avata
-A small, sub 250 gram drone useful for pilot development and FPV flying.  It cannot be used to fly between waypoints.
-
-<img src="https://github.com/user-attachments/assets/fbdb9773-bd44-4047-8bd5-3d320225c3ca" width="800">
-
-### Preparing to fly
-* Download and install DJI Fly.  You'll need a DJI login (free).
-* Review the DJI RC Motion 2 controls: https://www.youtube.com/watch?v=0MjFLYnJKkQ
-
-<img width="448" alt="image" src="https://github.com/user-attachments/assets/5dc0a5b0-bfa6-4712-b846-24bf235c0732">
-
-
 ### Getting Started
 * DJI drones and controllers start with a short followed by a long press on the power button.
 * Plug your phone to the goggles and start DJI Fly.
