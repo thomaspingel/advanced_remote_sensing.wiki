@@ -6,13 +6,6 @@ Check the weather carefully when planning your flight!  Some favorite sites and 
 * Sarah Macey recommends [foreflight.com](https://foreflight.com/products/foreflight-mobile/weather) and [Weather Underground](https://www.wunderground.com/).
 * Jack recommends looking at the forecast models at [Tropical Tidbits](https://www.tropicaltidbits.com/analysis/models/) directly.
 
-### Getting Started
-* DJI drones and controllers start with a short followed by a long press on the power button.
-* Plug your phone to the goggles and start DJI Fly.
-* In order, turn on the controller, goggles, then drone.  Always be sure to turn on your controller before your drone!
-* Press the "lock" button two times to arm (and disarm).  Long-press to take off to a height of 1.2 meters.  Long press again to land.
-* Pressing the Lock button once in flight freezes it in position; press again to release. Tilting the controller rotates the craft.  Trigger moves forward and back.  Joystick moves up and down, and left and right. Tilting forward in flight moves the drone up or down.  It can also move the camera gimbal up and down. Press and hold Mode button to initiate RTH.  If landing from altitude, use joystick to adjust position if needed.
-
 
 ### Other Controls
 * Mode button toggles Normal and Sport modes.
