@@ -1,3 +1,40 @@
+# 1. [UAV Piloting / Drone Flying](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs)
+## Level 1
+* 5.1.1 Create a DJI Login.  Connect DJI RC2 (or similar) controller to WiFi, and log into the controller.  
+* 5.1.2 Complete the first DJI training module on a DJI RC2 or comparable controller, plus two additional sims.  Take screenshots during your flight.  Pull the screenshots.
+* 5.1.3 Practice flying the [DJI Neo](https://www.djiusa.com/products/dji-neo-no-rc) INDOORS and complete an (a) initial pre-flight check (up/down,left/right,forward/back,yaw-right/yaw-left) (b) a flying "box" with nose-forward (c) take a selfie and retrieve it from the drone.
+* 5.1.4 Complete the free FAA [Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) exam that enables you to fly drones recreationally or for research purposes ([direct link](https://uavcoach.com/faa-recreational-drone-training/).  Credit for this if you have already done this in another class or have your Part 107 (provide proof).
+
+# Level 2
+* 5.1.3 Receive individual flight and safety briefly for outdoor flying from Dr. Pingel.
+* 5.1.4 Fly a supervised manual flight with the Autel Evo II Pro V3 or similar drone.
+* 5.1.5 With supervision, program and fly your first autonomous Structure from Motion mission.
+
+## Level 2
+* 5.2.1 Fly two autonomous SfM missions with supervision.
+* 5.2.2 Fly five autonomous SfM missions on your own.
+
+## Level 3
+* 5.3.1 Fly an additional 5 autonomous SfM missions on your own.
+* 5.3.2 Complete the training course at [mzeroa.com](https://mzeroa.com//frontend/#/courses/1/lessons).
+ * 5.3.2.1 Regulations
+ * 5.3.2.2 Airspace
+ * 5.3.2.3 Weather
+ * 5.2.2.4 Loading and Performance
+ * 5.2.2.5 Crew Resource Management
+ * 5.2.2.6 Airport / Field Ops
+ * 5.2.2.7 Radio Frequencies
+ * 5.2.2.8 Emergency Procedures
+ * 5.2.2.9 Real World Operations
+ * 5.2.2.10 Boot Camp
+ * 5.2.2.11 The Part 107 Exam
+ * 5.2.2.12 Review
+ * 5.2.2.13 Final Exam
+* 5.3.3 Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
+
+
+
+
 # 1. [TCP/IP](https://github.com/thomaspingel/advanced_remote_sensing/wiki/TCP-IP)
 ## Level 1
 * 1.1.1 Watch [Dr. Pingel's Lecture on TCP/IP for Remote Sensing](https://youtu.be/xMle868NktM).
@@ -62,39 +99,7 @@
 * 4.1.5 Use a GoPro on a pole to capture a few hundred images of a small place of interest using pole photogrammetry techniques (camera oriented down, but don't get your feet).  Run these through Drone2Map, WebODM, or Pix4D Mapper or Matic.  Pix4DMapper is strongly recommended.
 
 
-# 5. [UAV Piloting / Drone Flying](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs)
-## Level 1
-* 5.1.1 Create a DJI Login.  Connect DJI RC2 (or similar) controller to WiFi, and log into the controller.  
-* 5.1.2 Complete the first DJI training module on a DJI RC2 or comparable controller, plus two additional sims.  Take screenshots during your flight.  Pull the screenshots.
-* 5.1.3 Practice flying the [DJI Neo](https://www.djiusa.com/products/dji-neo-no-rc) INDOORS and complete an (a) initial pre-flight check (up/down,left/right,forward/back,yaw-right/yaw-left) (b) a flying "box" with nose-forward (c) take a selfie and retrieve it from the drone.
-* 5.1.4 Complete the free FAA [Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) exam that enables you to fly drones recreationally or for research purposes ([direct link](https://uavcoach.com/faa-recreational-drone-training/).  Credit for this if you have already done this in another class or have your Part 107 (provide proof).
 
-# Level 2
-* 5.1.3 Receive individual flight and safety briefly for outdoor flying from Dr. Pingel.
-* 5.1.4 Fly a supervised manual flight with the Autel Evo II Pro V3 or similar drone.
-* 5.1.5 With supervision, program and fly your first autonomous Structure from Motion mission.
-
-## Level 2
-* 5.2.1 Fly two autonomous SfM missions with supervision.
-* 5.2.2 Fly five autonomous SfM missions on your own.
-
-## Level 3
-* 5.3.1 Fly an additional 5 autonomous SfM missions on your own.
-* 5.3.2 Complete the training course at [mzeroa.com](https://mzeroa.com//frontend/#/courses/1/lessons).
- * 5.3.2.1 Regulations
- * 5.3.2.2 Airspace
- * 5.3.2.3 Weather
- * 5.2.2.4 Loading and Performance
- * 5.2.2.5 Crew Resource Management
- * 5.2.2.6 Airport / Field Ops
- * 5.2.2.7 Radio Frequencies
- * 5.2.2.8 Emergency Procedures
- * 5.2.2.9 Real World Operations
- * 5.2.2.10 Boot Camp
- * 5.2.2.11 The Part 107 Exam
- * 5.2.2.12 Review
- * 5.2.2.13 Final Exam
-* 5.3.3 Obtain your [Part 107 Remote Pilot certificate](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Part-107-Exam).
 
 # 6. Lidar
 
