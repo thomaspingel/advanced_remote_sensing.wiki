@@ -1,9 +1,9 @@
 # 1. [UAV Piloting / Drone Flying](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs)
 ## Level 1
-* 5.1.1 Create a DJI Login.  Connect DJI RC2 (or similar) controller to WiFi, and log into the controller.  
-* 5.1.2 Complete the first DJI training module on a DJI RC2 or comparable controller, plus two additional sims.  Take screenshots during your flight.  Pull the screenshots.
-* 5.1.3 Practice flying the [DJI Neo](https://www.djiusa.com/products/dji-neo-no-rc) INDOORS and complete an (a) initial pre-flight check (up/down,left/right,forward/back,yaw-right/yaw-left) (b) a flying "box" with nose-forward (c) take a selfie and retrieve it from the drone.
-* 5.1.4 Complete the free FAA [Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) exam that enables you to fly drones recreationally or for research purposes ([direct link](https://uavcoach.com/faa-recreational-drone-training/).  Credit for this if you have already done this in another class or have your Part 107 (provide proof).
+* 1.1.1 Create a DJI Login.  Connect DJI RC2 (or similar) controller to WiFi, and log into the controller.  
+* 1.1.2 Complete the first DJI training module on a DJI RC2 or comparable controller, plus two additional sims.  Take screenshots during your flight.  Pull the screenshots.
+* 1.1.3 Practice flying the [DJI Neo](https://www.djiusa.com/products/dji-neo-no-rc) INDOORS and complete an (a) initial pre-flight check (up/down,left/right,forward/back,yaw-right/yaw-left) (b) a flying "box" with nose-forward (c) take a selfie and retrieve it from the drone.
+* 1.1.4 Complete the free FAA [Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) exam that enables you to fly drones recreationally or for research purposes ([direct link](https://uavcoach.com/faa-recreational-drone-training/).  Credit for this if you have already done this in another class or have your Part 107 (provide proof).
 
 # Level 2
 * 5.1.3 Receive individual flight and safety briefly for outdoor flying from Dr. Pingel.
