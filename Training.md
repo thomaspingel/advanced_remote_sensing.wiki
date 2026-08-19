@@ -61,11 +61,13 @@
 * 4.1.4 Run the sample pole photogrammetry dataset for Owens Park using Pix4DMapper or other SfM software. Pix4DMapper strongly recommended.
 * 4.1.5 Use a GoPro on a pole to capture a few hundred images of a small place of interest using pole photogrammetry techniques (camera oriented down, but don't get your feet).  Run these through Drone2Map, WebODM, or Pix4D Mapper or Matic.  Pix4DMapper is strongly recommended.
 
+
 # 5. [UAV Piloting / Drone Flying](https://github.com/thomaspingel/advanced_remote_sensing/wiki/Drones---UAVs)
 ## Level 1
-* 5.1.1 Complete the DJI training module on a DJI RC2 or comparable controller
-* 5.1.2 Practice flying the [DJI Neo](https://www.djiusa.com/products/dji-neo-no-rc) INDOORS and complete an (a) initial pre-flight check (up/down,left/right,forward/back,yaw-right/yaw-left) (b) a flying "box" with nose-forward (c) take a selfie and retrieve it from the drone.
-* 5.1.3 Complete the free FAA [Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) exam that enables you to fly drones recreationally or for research purposes ([direct link](https://uavcoach.com/faa-recreational-drone-training/).  Credit for this if you have already done this in another class or have your Part 107 (provide proof).
+* 5.1.1 Create a DJI Login.  Connect DJI RC2 (or similar) controller to WiFi, and log into the controller.  
+* 5.1.2 Complete the first DJI training module on a DJI RC2 or comparable controller, plus two additional sims.  Take screenshots during your flight.  Pull the screenshots.
+* 5.1.3 Practice flying the [DJI Neo](https://www.djiusa.com/products/dji-neo-no-rc) INDOORS and complete an (a) initial pre-flight check (up/down,left/right,forward/back,yaw-right/yaw-left) (b) a flying "box" with nose-forward (c) take a selfie and retrieve it from the drone.
+* 5.1.4 Complete the free FAA [Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) exam that enables you to fly drones recreationally or for research purposes ([direct link](https://uavcoach.com/faa-recreational-drone-training/).  Credit for this if you have already done this in another class or have your Part 107 (provide proof).
 
 # Level 2
 * 5.1.3 Receive individual flight and safety briefly for outdoor flying from Dr. Pingel.
