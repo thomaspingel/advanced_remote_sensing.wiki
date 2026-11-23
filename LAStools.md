@@ -1,4 +1,5 @@
-<a href="https://rapidlasso.com/lastools/">LAStools</a> contains a variety of tools for point cloud processing. It can be run via the commandline (our usual case) but used within Python, ArcGIS, and QGIS, in addition to having its own simple GUI functionality.  LAStools is one of the most efficient ways to quickly reproject, compress, filter, and create DEMs out of point cloud data.  It can be downloaded for free, but requires a license to use full functionality.  Since the passing of the author in 2021, we no longer have a license, but many key functions are free to use.
+<a href="https://rapidlasso.com/lastools/">LAStools</a> contains a variety of tools for point cloud processing. It can be run via the commandline (our usual case) but used within Python, ArcGIS, and QGIS, in addition to having its own simple GUI functionality.  LAStools is one of the most efficient ways to quickly reproject, compress, filter, and create DEMs out of point cloud data.  It can be downloaded for free, but requires a license to use full functionality.  
+
 ### Installation
 * LAStools can be <a href="http://lastools.org/download/LAStools.zip">downloaded</a> for free, as a zip file.
 * Unzip this file to a directory you'll remember.  I generally unzip to c:\lastools or c:\Program Files\lastools
