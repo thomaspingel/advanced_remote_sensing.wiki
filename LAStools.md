@@ -7,6 +7,7 @@
 * It's often helpful to add LAStools to your system path, so that you can run the tools from anywhere on the command line.  To do this, right click on "This PC" -> Properties -> Advanced System Settings -> Environment Variables.  On the bottom pane ("System Variables") look for "Path" and hit "Edit".  Click "New" and then type (or paste) the path to your lastools bin directory (e.g., "c:\lastools\bin")
 
 ### Training:
+* Dr. Pingel recorded a ~30 minute intro here: https://youtu.be/1t-ESXfmoJc
 * <a href="https://m.youtube.com/playlist?fbclid=IwAR38osCFNTUXTMOUWrVjzMRqIHUvdoJQJe9Ma2swgstLvESSSY5EpWMKyFo&list=PL6_826knb0fW4a4SWESgt3Hs60Y46eLOl#menu">LAStools Workshop</a> in Brazil
 * <a href="https://www.youtube.com/watch?v=skr1ebpJsGE&t=2s">Alberta LAStools seminar</a>
 
